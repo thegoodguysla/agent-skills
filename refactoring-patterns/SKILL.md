@@ -195,7 +195,7 @@ See [references/refactoring-workflow.md](references/refactoring-workflow.md) bef
 | Can you name the smell you're fixing? | Refactoring by instinct, not catalog | Identify the smell, apply its prescribed refactoring |
 | Is each method under ~10 lines? | Long Methods likely | Extract Method into named steps |
 | Does each class have one reason to change? | Divergent Change or Large Class | Extract Class to separate responsibilities |
-| Are there duplicated code blocks? | The most expensive smell | Extract shared logic into common method/base class |
+| Is each piece of logic written once (no duplicated blocks)? | The most expensive smell | Extract shared logic into common method/base class |
 | Do conditionals use polymorphism where apt? | Switch Statements remain | Replace Conditional with Polymorphism |
 | Are you committing after each step? | Risk losing work, mixing changes | Commit after every green-to-green transformation |
 | Is the code easier to read after your change? | Refactoring added complexity | Revert and try a different approach |
