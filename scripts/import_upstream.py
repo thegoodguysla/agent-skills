@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Import the framework skills from wondelai/skills (MIT) into this library.
+
+Usage: python3 -I scripts/import_upstream.py <path-to-wondelai-skills-clone>
+
+What it does to each upstream skill folder (top-level folders that hold a SKILL.md):
+- copies SKILL.md and references/ into this repo under the same slug
+- sets metadata.author to The Good Guys and records metadata.adapted-from (MIT credit)
+- points install commands and library links at this repo and thegoodguys.la/skills
+- removes affiliate tags from book links
+
+Re-run it to pull upstream updates. TGG layers are applied afterwards by
+scripts/weave_tgg.py, so they survive a re-import.
+"""
+import pathlib
+import re
+import shutil
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SKIP = {"plugins", "docs", "scripts"}
+
+
+def transform(text: str) -> str:
+    text = re.sub(r"\?tag=wondelai00-20", "", text)
+    text = text.replace("wondelai/skills/<slug>", "thegoodguysla/agent-skills/<slug>")
+    text = re.sub(r"wondelai/skills/([a-z0-9-]+)", r"thegoodguysla/agent-skills/\1", text)
+    text = text.replace("npx skills add wondelai/skills", "npx skills add thegoodguysla/agent-skills")
+    text = text.replace("https://skills.wondel.ai/skills/", "https://thegoodguys.la/skills/")
+    return text
+
+
+def fix_frontmatter(text: str) -> str:
+    text = re.sub(r"(\n  author: )wondelai\n",
+                  r"\1The Good Guys (thegoodguys.la)\n"
+                  r"  adapted-from: 'wondelai/skills (MIT, Copyright (c) 2025 Wondel.ai sp. z o.o.)'\n",
+                  text, count=1)
+    return text
+
+
+def main(src: str) -> None:
+    src_dir = pathlib.Path(src)
+    count = 0
+    for skill in sorted(src_dir.iterdir()):
+        if not skill.is_dir() or skill.name.startswith(".") or skill.name in SKIP:
+            continue
+        if not (skill / "SKILL.md").exists():
+            continue
+        dest = ROOT / skill.name
+        if dest.exists():
+            shutil.rmtree(dest)
+        shutil.copytree(skill, dest)
+        for f in dest.rglob("*.md"):
+            t = transform(f.read_text())
+            if f.name == "SKILL.md" and f.parent == dest:
+                t = fix_frontmatter(t)
+            f.write_text(t)
+        count += 1
+    print(f"imported {count} skills")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

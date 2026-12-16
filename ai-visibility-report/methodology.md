@@ -1,0 +1,25 @@
+# Methodology: Share of AI Answer
+
+## The metric
+Share of AI Answer = (samples where the brand is mentioned as a recommendation or answer) / (total samples for that prompt set), per brand, expressed as a percentage with sample count. "Mentioned" requires the brand named in the answer body as a relevant option; appearing only in a footnote source link counts separately as "cited, not recommended".
+
+## Sampling rules
+- Minimum 3 samples per prompt per model. Never fewer.
+- Report ranges when samples disagree ("appeared in 1-2 of 3 runs" = unstable presence, say so).
+- Prompts are fixed before sampling and reported verbatim in the appendix. No prompt shopping after results.
+- Models and dates always disclosed. Answers change between model versions and weeks; the report states this plainly and offers the re-test cadence as fix #5.
+
+## Position weighting
+Named first or singularly recommended = full mention. Listed among 5+ options = half weight in the share metric (disclosed). Absent = zero. "Mentioned negatively" is reported separately and never buried.
+
+## Data layers and what each proves
+1. Mention data (`llm_ment_search`, real logged Q&As with ai_search_volume): proves DEMAND (people ask this, at volume) and PRESENCE (who appears today).
+2. Live samples (`llm_response`): proves the CURRENT answer for the client's exact buying prompts.
+3. Citation map (sources across both layers): proves the MECHANISM (models recommend whoever the cited sources recommend).
+
+## Variability caveat (verbatim in every report)
+"AI answers are probabilistic and change across runs, models, and weeks. Every number here is a sampled measurement with its sample size shown, not a permanent fact. Treat this as a photograph, not a portrait."
+
+## Honesty rules
+- Zero mentions = "not yet visible in tracked AI conversations", paired with the category's demand volumes (the opportunity framing, which is also the true framing).
+- Never imply we can guarantee AI placement. Fixes increase citation probability; the report says exactly that.

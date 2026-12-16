@@ -1,0 +1,324 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tgg-agent-skills",
+  "owner": {
+    "name": "The Good Guys",
+    "url": "https://thegoodguys.la"
+  },
+  "metadata": {
+    "description": "The Good Guys agent skills: frameworks from the best business and engineering books plus AI search, website and reporting skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "tgg-skills",
+      "description": "All 78 The Good Guys agent skills and guided journeys",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills",
+      "skills": [
+        "./37signals-way",
+        "./agency-receipts-audit",
+        "./ai-answer-check",
+        "./ai-citation-backlinks",
+        "./ai-prompt-research",
+        "./ai-visibility-report",
+        "./architecture-optimization",
+        "./blue-ocean-strategy",
+        "./clean-architecture",
+        "./clean-code",
+        "./cold-start-problem",
+        "./competitive-intel",
+        "./contagious",
+        "./content-fact-check",
+        "./continuous-discovery",
+        "./conversion-optimization",
+        "./create-app",
+        "./create-business",
+        "./create-website",
+        "./cro-methodology",
+        "./crossing-the-chasm",
+        "./ddia-systems",
+        "./design-code-architecture",
+        "./design-everyday-things",
+        "./design-sprint",
+        "./directory-blitz",
+        "./domain-driven-design",
+        "./drive-motivation",
+        "./first-90-days-plan",
+        "./get-recommended-by-ai",
+        "./good-strategy-bad-strategy",
+        "./grow-app",
+        "./grow-business",
+        "./grow-website",
+        "./harness-audit",
+        "./high-output-management",
+        "./high-perf-browser",
+        "./hooked-ux",
+        "./hundred-million-offers",
+        "./improve-app",
+        "./improve-business",
+        "./improve-code-quality",
+        "./improve-retention",
+        "./improve-website",
+        "./influence-psychology",
+        "./inspired-product",
+        "./ios-hig-design",
+        "./jobs-to-be-done",
+        "./lean-analytics",
+        "./lean-startup",
+        "./lean-ux",
+        "./made-to-stick",
+        "./microinteractions",
+        "./mom-test",
+        "./monetizing-innovation",
+        "./negotiation",
+        "./obviously-awesome",
+        "./one-page-marketing",
+        "./pragmatic-programmer",
+        "./predictable-revenue",
+        "./refactoring-patterns",
+        "./refactoring-ui",
+        "./release-it",
+        "./remove-technical-debt",
+        "./scorecard-marketing",
+        "./seo-geo-content",
+        "./software-design-philosophy",
+        "./steve-jobs-design-review",
+        "./storybrand-messaging",
+        "./system-design",
+        "./team-topologies",
+        "./technical-documentation",
+        "./top-design",
+        "./traction-eos",
+        "./ux-heuristics",
+        "./web-typography",
+        "./website-builder",
+        "./working-with-legacy-code"
+      ]
+    },
+    {
+      "name": "tgg-ai-search",
+      "description": "AI Search: Get found, named and cited by Google, ChatGPT, Perplexity and AI Overviews.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#ai-search",
+      "skills": [
+        "./ai-answer-check",
+        "./ai-citation-backlinks",
+        "./ai-prompt-research",
+        "./ai-visibility-report",
+        "./content-fact-check",
+        "./directory-blitz",
+        "./seo-geo-content"
+      ]
+    },
+    {
+      "name": "tgg-marketing",
+      "description": "Marketing: Messages people remember, repeat and act on.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#marketing",
+      "skills": [
+        "./contagious",
+        "./made-to-stick",
+        "./obviously-awesome",
+        "./one-page-marketing",
+        "./scorecard-marketing",
+        "./storybrand-messaging"
+      ]
+    },
+    {
+      "name": "tgg-sales",
+      "description": "Sales: Offers, persuasion, pipeline and pricing.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#sales",
+      "skills": [
+        "./cro-methodology",
+        "./hundred-million-offers",
+        "./influence-psychology",
+        "./monetizing-innovation",
+        "./negotiation",
+        "./predictable-revenue"
+      ]
+    },
+    {
+      "name": "tgg-design",
+      "description": "Design & UX: Interfaces and websites that look agency-made and feel effortless.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#design",
+      "skills": [
+        "./design-everyday-things",
+        "./ios-hig-design",
+        "./lean-ux",
+        "./microinteractions",
+        "./refactoring-ui",
+        "./steve-jobs-design-review",
+        "./top-design",
+        "./ux-heuristics",
+        "./web-typography",
+        "./website-builder"
+      ]
+    },
+    {
+      "name": "tgg-product",
+      "description": "Product: Find the job, test the idea, build what sticks.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#product",
+      "skills": [
+        "./37signals-way",
+        "./continuous-discovery",
+        "./design-sprint",
+        "./hooked-ux",
+        "./improve-retention",
+        "./inspired-product",
+        "./jobs-to-be-done",
+        "./lean-analytics",
+        "./lean-startup",
+        "./mom-test"
+      ]
+    },
+    {
+      "name": "tgg-strategy",
+      "description": "Strategy: Diagnose the challenge, pick the market, beat the field.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#strategy",
+      "skills": [
+        "./agency-receipts-audit",
+        "./blue-ocean-strategy",
+        "./cold-start-problem",
+        "./competitive-intel",
+        "./crossing-the-chasm",
+        "./first-90-days-plan",
+        "./good-strategy-bad-strategy"
+      ]
+    },
+    {
+      "name": "tgg-team",
+      "description": "Team: Run the business and the people who run it.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#team",
+      "skills": [
+        "./drive-motivation",
+        "./high-output-management",
+        "./team-topologies",
+        "./traction-eos"
+      ]
+    },
+    {
+      "name": "tgg-code",
+      "description": "Code: Readable, changeable code, and agents that write it well.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#code",
+      "skills": [
+        "./clean-code",
+        "./harness-audit",
+        "./pragmatic-programmer",
+        "./refactoring-patterns",
+        "./software-design-philosophy",
+        "./technical-documentation",
+        "./working-with-legacy-code"
+      ]
+    },
+    {
+      "name": "tgg-architecture",
+      "description": "Architecture: Systems that scale, survive production and stay fast.",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#architecture",
+      "skills": [
+        "./clean-architecture",
+        "./ddia-systems",
+        "./domain-driven-design",
+        "./high-perf-browser",
+        "./release-it",
+        "./system-design"
+      ]
+    },
+    {
+      "name": "tgg-journeys",
+      "description": "Guided journeys that run the library phase by phase",
+      "source": "./",
+      "strict": false,
+      "license": "MIT",
+      "author": {
+        "name": "The Good Guys",
+        "url": "https://thegoodguys.la"
+      },
+      "homepage": "https://thegoodguys.la/skills#journeys",
+      "skills": [
+        "./architecture-optimization",
+        "./conversion-optimization",
+        "./create-app",
+        "./create-business",
+        "./create-website",
+        "./design-code-architecture",
+        "./get-recommended-by-ai",
+        "./grow-app",
+        "./grow-business",
+        "./grow-website",
+        "./improve-app",
+        "./improve-business",
+        "./improve-code-quality",
+        "./improve-website",
+        "./remove-technical-debt"
+      ]
+    }
+  ]
+}

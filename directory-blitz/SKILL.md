@@ -1,0 +1,54 @@
+---
+name: directory-blitz
+description: 'List a business on dozens of free directories in one sitting from one fact kit, in a signed-in browser, after one approval of the batch. AI-cited directories first. Use when someone says "get us listed", "directory submissions", "citation building", "submit to SaaS directories", "list my agency on Clutch and G2", or "more backlinks from listings".'
+license: MIT
+metadata:
+  author: The Good Guys (thegoodguys.la)
+  version: "1.0.0"
+---
+
+# Directory blitz
+
+The repeatable version of a session that got one product listed on 39 directories in an afternoon:
+one fact kit, one approved batch, then an agent works through the forms without asking about each
+one.
+
+## Core principle
+
+**Consistency beats volume.** Most directory links are nofollow and move rankings very little. The
+real value is a handful of high-authority profiles AI assistants read to decide what a brand is,
+the directories the engines actually cite for your buyer questions, and the same name, description
+and URL everywhere.
+
+## Inputs
+
+1. **Fact kit,** the only source of copy: name, canonical URL, tagline (under 60 and under 120
+   characters), short (under 300) and long (under 750) descriptions, categories, pricing, founded,
+   team size, location policy, public email, phone policy, booking link, logo, screenshots, social
+   links. Never invent a fact the kit lacks: skip directories that require it.
+2. **Fit tags** for the business: for example `services,local,profile` or `saas,ai-tool,profile`.
+
+## Steps
+
+1. **Preflight:** search each directory for an existing listing first. Never create duplicates.
+2. **Pick the batch:** directories cited in your `ai-answer-check` first, then high authority, then
+   the long tail. 20 to 40 per batch.
+3. **One approval:** show the owner the list (name, authority, free or paid, link type) and the
+   exact copy. Approval covers that list and that copy only.
+4. **Submit** in the owner's signed-in browser. Sign in with Google where offered; never create a
+   password account without asking. Stop and mark the row instead of pushing through on a CAPTCHA,
+   a payment or "expedite" upsell, a phone check or a login wall. One blocked form never stops the
+   batch.
+5. **Hand back once:** a table of live, submitted and blocked rows, and one list of what needs a
+   human (CAPTCHAs, uploads, verification emails).
+6. **Reconcile weekly:** compare referring domains with the tracker and re-check `submitted` rows
+   older than 14 days, on the directory itself.
+
+## Rules
+
+- Free only unless the owner approves a price. No reviews written by you, no fake accounts.
+- Never put a home address or personal cell number on a listing.
+
+## About
+
+The Good Guys (https://thegoodguys.la) runs these blitzes for its own brands and clients.

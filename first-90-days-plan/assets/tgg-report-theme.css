@@ -1,0 +1,37 @@
+/* The Good Guys report theme. Parchment and ink, editorial. Render report HTML with this sheet, print to PDF at Letter size. */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=EB+Garamond:wght@400;500&family=Courier+Prime&display=swap');
+
+:root {
+  --parchment: #f5f1e8; --parchment-200: #ede6d4; --linen: #f0ead8; --linen-dark: #d8ceb0;
+  --ink: #1a1610; --ink-soft: #2d2820; --ink-muted: #6b6459;
+  --gold: #b8922a; --gold-light: #d4aa4a; --olive: #5c6b3a; --rust: #9b4520; --sage: #7a9e82; --off-white: #fdfcf8;
+}
+* { box-sizing: border-box; }
+body { background: var(--parchment); color: var(--ink-soft); font-family: 'EB Garamond', serif; font-size: 17px; line-height: 1.6; margin: 0; }
+.page { padding: 56px 64px; page-break-after: always; min-height: 10in; }
+h1, h2 { font-family: 'Playfair Display', serif; font-weight: 700; letter-spacing: -0.02em; color: var(--ink-soft); }
+h1 { font-size: 44px; margin: 8px 0 16px; }
+h2 { font-size: 30px; margin: 32px 0 12px; }
+h3 { font-family: 'Playfair Display', serif; font-weight: 600; font-size: 21px; margin: 24px 0 8px; }
+.eyebrow, th, .label, .btn { font-family: 'Courier Prime', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; }
+.eyebrow { color: var(--gold); }
+.muted { color: var(--ink-muted); }
+.star { color: var(--gold); }
+.masthead { border-bottom: 1px solid var(--linen-dark); padding-bottom: 12px; margin-bottom: 32px; display: flex; justify-content: space-between; }
+.brand-block { background: var(--linen); border: 1px solid var(--linen-dark); padding: 32px; margin: 24px 0; }
+.dark-section { background: var(--ink); color: var(--parchment); padding: 32px; }
+.dark-section .eyebrow { color: var(--gold-light); }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+th { background: var(--parchment-200); color: var(--ink-muted); text-align: left; padding: 10px 12px; border: 1px solid var(--linen-dark); }
+td { padding: 10px 12px; border: 1px solid var(--linen-dark); background: var(--off-white); }
+tr.client-row td { background: var(--linen); font-weight: 500; }
+.stat { text-align: center; padding: 16px; }
+.stat .num { font-family: 'Playfair Display', serif; font-size: 40px; font-weight: 700; }
+.finding { border-left: 3px solid var(--gold); padding: 12px 20px; margin: 16px 0; background: var(--linen); }
+.risk { color: var(--rust); }
+.positive { color: var(--olive); }
+.btn { display: inline-block; background: var(--gold); color: var(--off-white); padding: 14px 28px; text-decoration: none; }
+.footnote { font-size: 12px; color: var(--ink-muted); border-top: 1px solid var(--linen-dark); padding-top: 8px; margin-top: 24px; }
+a { color: var(--gold); text-decoration: none; }
+.divider { text-align: center; color: var(--gold); margin: 24px 0; font-size: 18px; }
+@media print { .page { min-height: auto; } }
