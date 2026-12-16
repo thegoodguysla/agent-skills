@@ -285,3 +285,14 @@ Close the tracker: every phase `done` or `skipped: reason`, and any open Next Ac
 
 - When the growth loops belong inside the product, continue with the `grow-app` skill.
 - When the site is beyond saving and a rebuild is cheaper, continue with the `create-website` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `conversion-optimization`: more traffic is arriving, so convert more of it.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

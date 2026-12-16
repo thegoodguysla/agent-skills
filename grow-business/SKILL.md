@@ -260,3 +260,14 @@ Close the tracker: every phase `done` or `skipped: reason`, and Next Actions car
 
 - When growth stalls because the fundamentals underneath it are broken — retention, churn, operational drag — continue with the `improve-business` skill.
 - When the product itself must carry the growth loops — in-app referrals, network features, instrumentation — continue with the `grow-app` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `improve-business`: growth exposes cracks, so tighten what broke.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -51,3 +51,15 @@ duplicate.
 
 The Good Guys (https://thegoodguys.la) uses this to decide where to spend listing and outreach
 time. Pairs with `directory-blitz` and `ai-answer-check`.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `get-recommended-by-ai`:** `ai-answer-check`: Weekly share of AI answers, who gets named instead, and what they cite.
+- **Run the whole path:** `get-recommended-by-ai`: Guided journey: from invisible to named and cited by AI assistants.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

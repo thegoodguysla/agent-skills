@@ -234,3 +234,15 @@ Based on BJ Fogg's behavior design research:
 ## About the Author
 
 **BJ Fogg, PhD** founded the Behavior Design Lab at Stanford University, where he has researched behavior change since 1998. He created the Fogg Behavior Model (B=MAP), coined the term "behavior design", and trained thousands of innovators — including Instagram co-founder Mike Krieger. *Tiny Habits* distills two decades of that research: lasting change comes from behaviors that are tiny, anchored, and celebrated.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `grow-app`:** `continuous-discovery`: Weekly customer touchpoints using Opportunity Solution Trees.
+- **Run the whole path:** `grow-app`: Guided journey: retention-first app growth.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -251,3 +251,14 @@ Exit checklist — every box tied to an artifact:
 - [ ] Each shipped change is an Experiment Card with a pre-committed metric and a recorded verdict (EXPERIMENTS.md).
 
 Close the tracker: remaining Next Actions carried into FUNNEL.md and EXPERIMENTS.md so nothing is lost. Then route forward: when the flow converts and needs more qualified traffic, continue with the `grow-website` skill; when the leak has moved past conversion into engagement and retention, continue with the `improve-app` skill; when the whole site — look, typography, speed, message — needs the broader pass, continue with the `improve-website` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `grow-website`: the funnel converts, so feed it more visitors.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

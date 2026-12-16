@@ -43,3 +43,15 @@ Est. $0.40-0.60 per run. Hard cap $5.
 ## Operator gate (stricter than engine default)
 
 This tool ships judgment; the operator edit pass is mandatory and should touch the diagnosis and the bet personally. Cap combined gift volume per week per funnel rules. If edit time exceeds 45 minutes, log what the rubric missed and fix the rubric, not just the report.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `improve-business`:** `agency-receipts-audit`: Public-data check of what your agency actually delivered.
+- **Run the whole path:** `improve-business`: Guided journey: diagnose and fix a plateaued business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

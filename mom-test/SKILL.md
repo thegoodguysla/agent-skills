@@ -232,3 +232,15 @@ This skill is based on Rob Fitzpatrick's Mom Test methodology:
 ## About the Author
 
 **Rob Fitzpatrick** is an entrepreneur and educator who founded multiple venture-backed startups and learned the hard way that most customer conversations produce misleading feedback. *The Mom Test* (2013) distills his evidence-based approach, has been translated into 20+ languages, and is required reading at accelerators including Y Combinator and Techstars. He also wrote *The Workshop Survival Guide* and *Write Useful Books*.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-business`:** `design-sprint`: 5-day process for validating ideas through prototyping and testing.
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -193,3 +193,16 @@ For the complete methodology, patterns, and deeper insights:
 ## About the Author
 
 **Eric Evans** is a software design consultant and the originator of Domain-Driven Design, developed through work on large-scale systems in finance, insurance, and logistics. His 2003 book *Domain-Driven Design: Tackling Complexity in the Heart of Software* is one of the most influential software architecture books ever written, and he continues to evolve DDD through his consultancy, Domain Language.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-app`:** `clean-code`: Readable, maintainable code through naming, small functions, and clean error handling.
+- **Next in `design-code-architecture`:** `system-design`: Scalable distributed systems: load balancing, caching, database scaling.
+- **Run the whole path:** `create-app`: Guided journey: idea → validated, well-architected app.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

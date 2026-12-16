@@ -211,3 +211,16 @@ The definitive guides to improving existing code:
 ## About the Author
 
 **Martin Fowler** is Chief Scientist at Thoughtworks, a signatory of the Agile Manifesto, and author of *Refactoring: Improving the Design of Existing Code* (1999; 2nd edition 2018), which introduced catalog-based, named refactorings to mainstream development. His catalog underpins the automated refactoring tools in every major IDE.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `architecture-optimization`:** `system-design`: Scalable distributed systems: load balancing, caching, database scaling.
+- **Next in `improve-code-quality`:** `software-design-philosophy`: Managing complexity through deep modules and information hiding.
+- **Run the whole path:** `architecture-optimization`: Guided journey: make a working codebase measurably faster and cleaner.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

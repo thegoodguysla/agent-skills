@@ -32,7 +32,7 @@ for d, slugs in {
     "sales": "hundred-million-offers negotiation influence-psychology predictable-revenue cro-methodology monetizing-innovation",
     "design": "website-builder top-design refactoring-ui web-typography ux-heuristics design-everyday-things lean-ux microinteractions steve-jobs-design-review ios-hig-design",
     "product": "jobs-to-be-done hooked-ux improve-retention lean-startup design-sprint continuous-discovery inspired-product mom-test 37signals-way lean-analytics",
-    "strategy": "competitive-intel first-90-days-plan agency-receipts-audit crossing-the-chasm blue-ocean-strategy cold-start-problem good-strategy-bad-strategy",
+    "strategy": "start-here competitive-intel first-90-days-plan agency-receipts-audit crossing-the-chasm blue-ocean-strategy cold-start-problem good-strategy-bad-strategy",
     "team": "traction-eos drive-motivation high-output-management team-topologies",
     "code": "clean-code pragmatic-programmer refactoring-patterns software-design-philosophy working-with-legacy-code technical-documentation harness-audit",
     "architecture": "clean-architecture domain-driven-design ddia-systems system-design release-it high-perf-browser",
@@ -62,6 +62,7 @@ TGG_TAGLINES = {
     "first-90-days-plan": "What a senior growth lead would do first, and what to stop",
     "agency-receipts-audit": "Public-data check of what your agency actually delivered",
     "get-recommended-by-ai": "Guided journey: from invisible to named and cited by AI assistants",
+    "start-here": "Not sure where to begin? Reads your project and picks the one skill or journey to run next",
 }
 TGG_BASED_ON = {
     "ai-visibility-report": "The Good Guys AI visibility method, run on live ChatGPT and Perplexity answers",
@@ -76,6 +77,7 @@ TGG_BASED_ON = {
     "first-90-days-plan": "The Good Guys growth judgment rubric",
     "agency-receipts-audit": "The Good Guys fairness rules for agency reviews",
     "get-recommended-by-ai": "Orchestrates 8 skills, from ai-visibility-report to ai-answer-check",
+    "start-here": "The Good Guys router: every skill and journey in the library, mapped to the goal it serves",
 }
 
 
@@ -148,6 +150,7 @@ def main():
     out = {
         "name": "The Good Guys Agent Skills",
         "repo": "thegoodguysla/agent-skills",
+        "start": "start-here",
         "domains": [{"slug": d, "name": n, "blurb": b} for d, n, b in DOMAINS],
         "skills": skills,
     }

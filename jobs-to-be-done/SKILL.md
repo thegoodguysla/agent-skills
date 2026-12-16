@@ -229,3 +229,16 @@ For the complete methodology, case studies, and deeper insights:
 ## About the Author
 
 **Clayton M. Christensen** (1952-2020) was the Kim B. Clark Professor of Business Administration at Harvard Business School, best known for the theory of disruptive innovation introduced in *The Innovator's Dilemma* (1997). He developed Jobs to Be Done as a practical innovation methodology in *Competing Against Luck* (2016) and was repeatedly ranked the world's #1 management thinker by Thinkers50.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-business`:** `mom-test`: Customer interview framework: talk about their life, not your idea.
+- **Next in `improve-app`:** `ux-heuristics`: Usability evaluation and principles.
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -342,3 +342,16 @@ The direct-response doctrine that underpins all nine squares -- every campaign s
 ## About the Author
 
 Allan Dib is a serial entrepreneur, marketer, and founder of Successwise, a coaching and consulting firm that helps businesses implement marketing systems for rapid growth. His international bestseller "The 1-Page Marketing Plan" is widely regarded as one of the most practical marketing books ever written; the follow-up "Lean Marketing" extends the framework with resource-efficient strategies.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-website`:** `storybrand-messaging`: Clear brand messaging using story structure.
+- **Next in `grow-business`:** `hundred-million-offers`: Grand Slam Offer creation: Value Equation, pricing, bonuses, guarantees, scarcity.
+- **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

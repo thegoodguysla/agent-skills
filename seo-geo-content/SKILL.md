@@ -59,3 +59,16 @@ questions; fact check passed.
 ## About
 
 The Good Guys (https://thegoodguys.la) writes its own service pages and client content this way.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-website`:** `steve-jobs-design-review`: Jobs-style design reviews: ruthless simplicity, focus, demo culture, binary verdicts.
+- **Next in `get-recommended-by-ai`:** `ai-citation-backlinks`: Get listed in the exact sources AI engines cite for your buyers.
+- **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

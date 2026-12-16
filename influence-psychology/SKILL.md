@@ -311,3 +311,16 @@ Based on Robert Cialdini's research and books:
 ## About the Author
 
 **Robert B. Cialdini, PhD** is Regents' Professor Emeritus of Psychology and Marketing at Arizona State University. *Influence*, the foundational text on persuasion science, has sold over 5 million copies worldwide, and he has consulted for Fortune 500 companies, government agencies, and nonprofits on ethical influence.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `conversion-optimization`:** `design-everyday-things`: Foundational design principles: affordances, signifiers, feedback.
+- **Next in `grow-business`:** `crossing-the-chasm`: Technology adoption lifecycle and go-to-market for tech products.
+- **Run the whole path:** `conversion-optimization`: Guided journey: find, fix, and prove one leaking conversion flow.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

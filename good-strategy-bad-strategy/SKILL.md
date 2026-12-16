@@ -192,3 +192,16 @@ See [references/case-studies.md](references/case-studies.md) for fully worked en
 ## About the Author
 
 **Richard Rumelt** is professor emeritus at UCLA Anderson School of Management and one of the world's most influential thinkers on strategy — McKinsey Quarterly dubbed him "the strategist's strategist," and The Economist named him among the 25 most influential living management thinkers. He distilled four decades of research and consulting into *Good Strategy Bad Strategy* (2011) and *The Crux* (2022).
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-business`:** `blue-ocean-strategy`: Create uncontested market space with value innovation.
+- **Next in `improve-business`:** `traction-eos`: Entrepreneurial Operating System for running a business.
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

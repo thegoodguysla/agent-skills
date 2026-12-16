@@ -287,3 +287,14 @@ Close the tracker: every phase `done` or `skipped: reason`, and carry each open 
 
 - When the fundamentals work again and the goal shifts to expansion, continue with the `grow-business` skill.
 - When the product itself is what drags the business down, continue with the `improve-app` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `grow-business`: the foundation is fixed, so put fuel on it.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

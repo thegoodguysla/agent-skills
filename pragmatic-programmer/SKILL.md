@@ -222,3 +222,16 @@ See: [references/estimation-portfolio.md](references/estimation-portfolio.md) wh
 ## About the Authors
 
 **Andrew Hunt** and **David Thomas** co-founded the Pragmatic Bookshelf and were among the 17 original authors of the Agile Manifesto. Thomas coined "DRY" and "Code Kata" and co-authored *Programming Ruby* (the Pickaxe book); Hunt focuses on how teams learn, communicate, and maintain quality. Together they wrote *The Pragmatic Programmer*, one of the most influential software books ever published.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-app`:** `system-design`: Scalable distributed systems: load balancing, caching, database scaling.
+- **Next in `design-code-architecture`:** `37signals-way`: Build less, shape work, ship in six-week cycles with small autonomous teams.
+- **Run the whole path:** `architecture-optimization`: Guided journey: make a working codebase measurably faster and cleaner.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

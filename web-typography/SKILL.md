@@ -296,3 +296,16 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 ## About the Author
 
 **Jason Santa Maria** is a graphic designer and educator who served as Creative Director at Typekit (now Adobe Fonts) and co-founded A Book Apart. He teaches at the School of Visual Arts in New York, and *On Web Typography* distills his bridge between traditional typographic craft and the realities of designing for screens.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-website`:** `refactoring-ui`: Practical UI design system.
+- **Next in `improve-website`:** `storybrand-messaging`: Clear brand messaging using story structure.
+- **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

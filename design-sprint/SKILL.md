@@ -238,3 +238,16 @@ For the complete methodology, exercises, and case studies:
 ## About the Author
 
 **Jake Knapp** created the Design Sprint at Google, where he ran sprints on Gmail, Chrome, and Google X, then refined the process across 100+ startup sprints as a design partner at Google Ventures. The sprint is now used at Google, Slack, Airbnb, LEGO, and thousands of companies worldwide. He is also the author of *Make Time*.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-app`:** `clean-architecture`: The Dependency Rule: dependencies point inward from frameworks to entities.
+- **Next in `create-business`:** `lean-startup`: Build-Measure-Learn methodology for startups and new products.
+- **Run the whole path:** `create-app`: Guided journey: idea → validated, well-architected app.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

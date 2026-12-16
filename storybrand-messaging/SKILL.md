@@ -276,3 +276,16 @@ For the complete methodology and worksheets:
 ## About the Author
 
 Donald Miller is the CEO of StoryBrand, which has helped over 10,000 businesses clarify their messaging. A New York Times bestselling author of *Building a StoryBrand*, *Marketing Made Simple*, and *Business Made Simple*, he distilled decades of narrative theory into the practical seven-part SB7 framework.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `conversion-optimization`:** `hundred-million-offers`: Grand Slam Offer creation: Value Equation, pricing, bonuses, guarantees, scarcity.
+- **Next in `create-website`:** `made-to-stick`: SUCCESs framework for creating memorable messaging.
+- **Run the whole path:** `conversion-optimization`: Guided journey: find, fix, and prove one leaking conversion flow.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

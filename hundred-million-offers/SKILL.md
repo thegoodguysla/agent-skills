@@ -308,3 +308,16 @@ Based on Alex Hormozi's offer creation framework:
 ## About the Author
 
 **Alex Hormozi** is an entrepreneur, investor, and founder of Acquisition.com, a portfolio of companies generating over $200 million per year. *$100M Offers*, his actionable playbook for creating irresistible offers, has become one of the most widely recommended business books among entrepreneurs and marketers.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `conversion-optimization`:** `influence-psychology`: Persuasion science and ethical influence principles.
+- **Next in `create-business`:** `monetizing-innovation`: Price-before-product: willingness-to-pay research, packaging, monetization models.
+- **Run the whole path:** `conversion-optimization`: Guided journey: find, fix, and prove one leaking conversion flow.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

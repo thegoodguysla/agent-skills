@@ -185,3 +185,16 @@ See references/case-studies.md when you want a full worked walkthrough — three
 ## About the Authors
 
 **Alistair Croll** is an entrepreneur and analyst who co-founded web performance company Coradiant, founded Solve For Interesting, and chairs Startupfest among other technology conferences. **Benjamin Yoskovitz** is a founding partner at venture studio Highline Beta and a serial founder and startup investor. They wrote *Lean Analytics* for Eric Ries's Lean Series.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `conversion-optimization`:** `cro-methodology`: Conversion rate optimization methodology.
+- **Next in `grow-app`:** `microinteractions`: Design triggers, rules, feedback, loops and modes for interaction polish.
+- **Run the whole path:** `conversion-optimization`: Guided journey: find, fix, and prove one leaking conversion flow.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

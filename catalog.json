@@ -1,6 +1,7 @@
 {
   "name": "The Good Guys Agent Skills",
   "repo": "thegoodguysla/agent-skills",
+  "start": "start-here",
   "domains": [
     {
       "slug": "ai-search",
@@ -270,8 +271,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: raw idea → validated, positioned, priced business",
-      "basedOn": "Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy, obviously-awesome, hundred-million-offers, monetizing-innovation, crossing-the-chasm, plus The Good Guys competitive-intel phase - asking the user questions at every decision point and recording results in the project docs/ folder (CUSTOMER.md, POSITIONING.md, OFFER.md, CREATE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to start a new business, validate a startup idea, find product-market fit before building, or says 'I have an idea for a company'. Do not use once the business has paying customers: use grow-business to add revenue and customers, or improve-business to fix strategy and operations. For building the product itself use create-app or create-website. For one framework in isolation, invoke that skill directly.",
       "phases": 11,
       "grid": [
@@ -287,8 +288,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: blank page → high-converting website",
-      "basedOn": "Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase - one-page-marketing, storybrand-messaging, made-to-stick, top-design, web-typography, refactoring-ui, ux-heuristics, cro-methodology, scorecard-marketing, steve-jobs-design-review, plus The Good Guys website-builder, seo-geo-content and directory-blitz phases for the build and an AI-search-ready launch - asking the user questions at every decision point and recording results in the project docs/ folder (POSITIONING.md, WEBSITE.md, CREATE-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a new website or landing page from scratch, turn a validated idea into a page that converts, or says 'build me a landing page for my SaaS'. Site already exists: use improve-website site-wide, conversion-optimization for one flow, or grow-website for traffic; building a software product, not a marketing site: create-app; no positioning yet: create-business first, or the positioning phase here. For one framework in isolation, invoke that skill directly.",
       "phases": 12,
       "grid": [
@@ -469,8 +470,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: build a repeatable growth engine",
-      "basedOn": "Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates nine skills phase by phase - one-page-marketing, hundred-million-offers, predictable-revenue, contagious, influence-psychology, crossing-the-chasm, cold-start-problem, lean-analytics, negotiation, plus The Good Guys ai-visibility-report and competitive-intel phases - asking the user questions at every decision point and recording results in the project docs/ folder (MARKETING.md, OFFER.md, METRICS.md, GROW-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to build a marketing and sales system, manufacture predictable pipeline, engineer word-of-mouth and referrals, or says 'revenue is real but lumpy and I need growth that repeats'. If the offer, retention, or operations underneath are broken, run improve-business first; with no paying customers yet, start with create-business; when the product itself must carry the growth loops, use grow-app. For one framework in isolation, invoke that skill directly.",
       "phases": 11,
       "grid": [
@@ -486,8 +487,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: convert, capture, and compound website traffic",
-      "basedOn": "Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more leads, persuades more buyers, sells a sharper offer, and earns referrals. Orchestrates eight skills phase by phase - cro-methodology, scorecard-marketing, storybrand-messaging, made-to-stick, influence-psychology, hundred-million-offers, contagious, one-page-marketing, plus The Good Guys ai-prompt-research, ai-answer-check, seo-geo-content, ai-citation-backlinks and directory-blitz phases for growth from Google and AI assistants - asking the user questions at every decision point and recording results in the project docs/ folder (WEBSITE.md, OFFER.md, MARKETING.md, GROW-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to raise conversion on a site that already has traffic, capture more leads, sharpen a weak offer, add referral loops, or says 'my site gets visitors but nobody buys'. If a broken funnel or usability friction is the real blocker, run improve-website first; if there is no site yet, use create-website; for one leaking flow, conversion-optimization. For one framework in isolation, invoke that skill directly.",
       "phases": 11,
       "grid": [
@@ -580,8 +581,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: diagnose and fix a plateaued business",
-      "basedOn": "Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates eight skills phase by phase - good-strategy-bad-strategy, traction-eos, high-output-management, team-topologies, drive-motivation, lean-analytics, negotiation, monetizing-innovation, plus The Good Guys first-90-days-plan and agency-receipts-audit phases - asking the user questions at every decision point and recording results in the project docs/ folder (STRATEGY.md, OPERATIONS.md, METRICS.md, IMPROVE-BUSINESS-PLAN.md) so the journey resumes across sessions. Use when the user wants to fix a business that has plateaued, diagnose why growth stalled, tighten strategy and execution, re-motivate a team, or says 'revenue is flat and I do not know why'. Starting from scratch with no customers: use create-business. Once the fundamentals work and the goal is expansion: use grow-business. When the product itself drags the business down: use improve-app. For one framework in isolation, invoke that skill directly.",
       "phases": 10,
       "grid": [
@@ -623,8 +624,8 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Guided journey: diagnose, fix, and prove website improvements",
-      "basedOn": "Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases",
-      "basedOnPlain": "Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases",
+      "basedOn": "Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases, plus The Good Guys phases",
+      "basedOnPlain": "Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases, plus The Good Guys phases",
       "description": "Guided journey from a live website that underperforms to a prioritized, evidence-backed backlog of conversion, usability, message, and speed fixes, plus The Good Guys ai-visibility-report and seo-geo-content phases for AEO and GEO - each shipped as a testable experiment. Orchestrates eight skills phase by phase - cro-methodology, ux-heuristics, refactoring-ui, web-typography, storybrand-messaging, high-perf-browser, made-to-stick, design-everyday-things - asking the user questions at every decision point and recording results in the project docs/ folder (WEBSITE.md, DESIGN.md, IMPROVE-WEBSITE-PLAN.md) so the journey resumes across sessions. Use when the user wants to fix a landing page that isn't converting, diagnose why visitors leave, audit for clarity and usability, or says 'the homepage feels off but a redesign didn't help'. No site yet, create-website; converts but needs traffic, grow-website; if the friction is in a product app, not the marketing site, improve-app; if one specific flow leaks, conversion-optimization. For one framework in isolation, invoke that skill directly.",
       "phases": 10,
       "grid": [
@@ -909,6 +910,18 @@
       "basedOn": "[John Ousterhout](https://x.com/JohnOusterhout)'s [*\"A Philosophy of Software Design\"*](https://www.amazon.com/Philosophy-Software-Design-2nd/dp/173210221X)",
       "basedOnPlain": "John Ousterhout's A Philosophy of Software Design",
       "description": "Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user mentions \"module design\", \"API too complex\", \"shallow class\", \"complexity budget\", \"strategic vs tactical\", \"deep module\", \"information leakage\", \"pass-through method\", \"this code is over-engineered\", or \"simplify this design\". Also trigger when reviewing an interface for simplicity, evaluating whether an abstraction is pulling its weight, deciding whether a comment is worth writing, or choosing between general-purpose and special-purpose approaches. Covers deep vs shallow modules, red flags for complexity, and comments as design documentation. For code quality, see clean-code. For architecture boundaries, see clean-architecture."
+    },
+    {
+      "slug": "start-here",
+      "name": "start-here",
+      "kind": "skill",
+      "domain": "strategy",
+      "origin": "tgg",
+      "tggLayer": false,
+      "tagline": "Not sure where to begin? Reads your project and picks the one skill or journey to run next",
+      "basedOn": "The Good Guys router: every skill and journey in the library, mapped to the goal it serves",
+      "basedOnPlain": "The Good Guys router: every skill and journey in the library, mapped to the goal it serves",
+      "description": "The front door to The Good Guys skill library. Reads what the project already has, asks at most three questions, then picks the one journey or skill that fits the goal and says exactly how to start it, plus what comes after. Use when the user just installed the library, asks \"where do I start\", \"which skill should I use\", \"what should I do next\", \"help me pick\", describes a goal without naming a skill, or switches goals mid-project. Also use when a journey or skill has finished and the user asks what is next."
     },
     {
       "slug": "steve-jobs-design-review",

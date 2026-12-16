@@ -206,3 +206,16 @@ For the complete guides with detailed diagrams and walkthroughs:
 ## About the Author
 
 **Alex Xu** is a software engineer who previously worked at Twitter, Apple, and Oracle, and the creator of ByteByteGo. His two-volume *System Design Interview* series, with over 500,000 copies sold, turned system design into a learnable, repeatable skill through structured thinking, estimation, and clear communication.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `architecture-optimization`:** `ddia-systems`: Data system design: storage engines, replication, partitioning, consistency.
+- **Next in `create-app`:** `ios-hig-design`: Native iOS app design guidelines.
+- **Run the whole path:** `architecture-optimization`: Guided journey: make a working codebase measurably faster and cleaner.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

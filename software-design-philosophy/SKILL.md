@@ -198,3 +198,16 @@ For the complete methodology with detailed examples:
 ## About the Author
 
 **John Ousterhout** is the Bosack Lerner Professor of Computer Science at Stanford and the creator of the Tcl scripting language and Tk toolkit. He developed *A Philosophy of Software Design* from his Stanford CS 190 course, distilling decades of systems-building experience into principles that apply across languages and scales.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `architecture-optimization`:** `refactoring-patterns`: Named refactoring transformations to improve code structure safely.
+- **Next in `design-code-architecture`:** `release-it`: Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic.
+- **Run the whole path:** `architecture-optimization`: Guided journey: make a working codebase measurably faster and cleaner.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -205,3 +205,16 @@ See [references/case-studies.md](references/case-studies.md) when you want a ful
 ## About the Author
 
 **Michael C. Feathers** is the founder of R7K Research & Conveyance, a consultancy focused on software design and the rehabilitation of aging systems. A long-time consultant and conference speaker on legacy code, he wrote *Working Effectively with Legacy Code* (2004) and gave the field its working definition: legacy code is simply code without tests.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `architecture-optimization`:** `clean-architecture`: The Dependency Rule: dependencies point inward from frameworks to entities.
+- **Next in `improve-code-quality`:** `clean-code`: Readable, maintainable code through naming, small functions, and clean error handling.
+- **Run the whole path:** `architecture-optimization`: Guided journey: make a working codebase measurably faster and cleaner.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

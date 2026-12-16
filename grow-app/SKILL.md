@@ -231,3 +231,14 @@ Close the tracker: every phase `done` or `skipped`, with Next Actions carried in
 
 - When engagement mechanics cannot fix a product held back by broken UX or performance, continue with the `improve-app` skill.
 - When the app is sticking and the business around it must keep pace — revenue, channels, operations — continue with the `grow-business` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `improve-app`: growth exposes friction, so fix what slows users down.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

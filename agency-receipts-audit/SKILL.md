@@ -45,3 +45,14 @@ Est. $0.50-0.80 per run. Hard cap $5.
 - Fairness rules pass (see file): limits-of-public-data note present and prominent, no agency name anywhere, at least one alternative explanation offered for the worst trend, "Unclear" used honestly.
 - Every question is answerable-by-a-good-agency.
 - Mandatory operator tone pass before delivery; this is the most reputationally sensitive tool in the library.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Run the whole path:** `improve-business`: Guided journey: diagnose and fix a plateaued business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

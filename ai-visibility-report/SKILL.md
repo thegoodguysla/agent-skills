@@ -46,3 +46,16 @@ Mentions endpoints ~$0.01-0.05 each; llm_response is the cost driver (est. $0.01
 - Methodology page states models, dates, sample counts, and the variability caveat.
 - At least one REAL user question from mention data appears with its ai_search_volume.
 - Zero-mention results framed as opportunity with the demand numbers, not as shaming.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `get-recommended-by-ai`:** `storybrand-messaging`: Clear brand messaging using story structure.
+- **Next in `grow-business`:** `competitive-intel`: A data-backed competitive report: positioning, search, authority, design.
+- **Run the whole path:** `get-recommended-by-ai`: Guided journey: from invisible to named and cited by AI assistants.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -29,6 +29,9 @@ Browse the library: **https://thegoodguys.la/skills**
 ## Install
 
 ```bash
+# Start here: one skill that reads your project and picks what to run
+npx skills add thegoodguysla/agent-skills/start-here --global
+
 # Everything
 npx skills add thegoodguysla/agent-skills --all --global
 
@@ -44,6 +47,14 @@ Claude Code plugin marketplace:
 ```
 
 Then ask in plain words, or name the skill: "Use website-builder to build my landing page."
+
+## Not sure where to start?
+
+Say "start here". The `start-here` skill reads your project's `docs/` folder, asks at most three
+questions, and recommends one journey or skill with the reason and what comes after. Every skill
+in the library also ends with a **Next Step**: when its work is done, your agent recommends the one
+move that usually follows, so you are never left wondering what to run next. Install only what the
+router recommends and your agent will pick the right skill more often.
 
 ## What's different here
 

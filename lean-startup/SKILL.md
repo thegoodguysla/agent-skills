@@ -248,3 +248,16 @@ For the complete framework, research, and case studies:
 ## About the Author
 
 **Eric Ries** is an entrepreneur and author who developed the Lean Startup methodology as co-founder and CTO of IMVU, where he pioneered the continuous deployment and customer development practices behind it. *The Lean Startup* has been translated into over 30 languages and shaped startup culture worldwide. He later created the Long-Term Stock Exchange (LTSE).
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-app`:** `design-sprint`: 5-day process for validating ideas through prototyping and testing.
+- **Next in `create-business`:** `good-strategy-bad-strategy`: Strategy kernels: diagnosis, guiding policy, coherent action — and bad-strategy detection.
+- **Run the whole path:** `create-app`: Guided journey: idea → validated, well-architected app.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

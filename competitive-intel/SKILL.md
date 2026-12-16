@@ -74,3 +74,14 @@ Setup, per-run checklist, budget tracking, fallback stack, and troubleshooting l
 ## Shared engine
 
 This tool now runs on the TGG Report Engine (`engine.md`): unified intake, client co-branding (logo on every page, brand-color accents), personalization floor, rendering pipeline, delivery via Gmail draft, the standardized closing block, and the QA gate. Engine rules apply to every run of this skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

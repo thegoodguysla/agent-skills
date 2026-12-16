@@ -203,3 +203,15 @@ See: [references/case-studies.md](references/case-studies.md)
 ## About the Authors
 
 **Matthew Skelton** is the founder of Conflux, a consultancy for fast flow in software organizations, and co-author of *Team Topologies*. **Manuel Pais** is an independent IT organizational consultant and trainer specializing in team interactions and delivery practices. Both focus on team-first organization design that optimizes for fast, sustainable flow of change.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `improve-business`:** `drive-motivation`: Intrinsic motivation science: Autonomy, Mastery, Purpose.
+- **Run the whole path:** `improve-business`: Guided journey: diagnose and fix a plateaued business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

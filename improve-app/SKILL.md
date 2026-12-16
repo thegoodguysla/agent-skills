@@ -237,3 +237,14 @@ Forward routing: when the experience holds up and the goal shifts to habit, rete
 continue with the `grow-app` skill. When the audits keep hitting code-level causes (slow queries, crashes, untestable
 modules), continue with the `improve-code-quality` or `remove-technical-debt` skill. When the marketing site is the
 next weakest surface, continue with the `improve-website` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `grow-app`: the product is sound, so grow activation and retention.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

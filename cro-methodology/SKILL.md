@@ -226,3 +226,16 @@ For the complete CRE Methodology(TM), detailed case studies, and advanced techni
 ## About the Author
 
 **Dr. Karl Blanks and Ben Jesson** are cofounders of Conversion Rate Experts, the agency whose CRE Methodology has doubled the sales of many leading websites -- clients include Google, Apple, Amazon, Facebook, and Dropbox -- and earned a Queen's Award for Enterprise (Innovation). Blanks holds a PhD and led usability teams at Hewlett-Packard; Jesson's background is direct-response marketing. Their book *Making Websites Win* distills the methodology into a repeatable, evidence-based process.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `conversion-optimization`:** `storybrand-messaging`: Clear brand messaging using story structure.
+- **Next in `create-website`:** `scorecard-marketing`: Quiz/assessment funnel lead generation.
+- **Run the whole path:** `conversion-optimization`: Guided journey: find, fix, and prove one leaking conversion flow.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

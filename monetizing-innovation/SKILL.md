@@ -220,3 +220,16 @@ See [references/case-studies.md](references/case-studies.md) to watch the whole 
 ## About the Authors
 
 **Madhavan Ramanujam** is a board member and partner at Simon-Kucher & Partners who has led hundreds of monetization projects and advised many of Silicon Valley's unicorns on pricing. **Georg Tacke** was co-CEO of Simon-Kucher, the world's largest pricing and monetization consultancy, with three decades advising executives worldwide. Together they distilled the firm's methodology into *Monetizing Innovation*.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-business`:** `crossing-the-chasm`: Technology adoption lifecycle and go-to-market for tech products.
+- **Next in `improve-business`:** `first-90-days-plan`: What a senior growth lead would do first, and what to stop.
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -309,3 +309,14 @@ them from `## Experiment Backlog` to `## Experiment Cards`, and close the tracke
 
 Forward routing: when the site converts and needs more qualified traffic, continue with the `grow-website` skill.
 When the friction lives in the product, not the marketing site, continue with the `improve-app` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `grow-website`: the site works, so bring it more of the right visitors.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

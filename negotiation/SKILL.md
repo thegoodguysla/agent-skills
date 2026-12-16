@@ -293,3 +293,16 @@ Based on Chris Voss's experience as an FBI hostage negotiator:
 ## About the Author
 
 **Chris Voss** is a former FBI lead international kidnapping negotiator who worked over 150 hostage situations in a 24-year career, and the founder of the Black Swan Group, which trains businesses in tactical negotiation. He has taught at Harvard Law School, Georgetown, and MIT Sloan; *Never Split the Difference* is one of the most widely recommended business books in the world.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `grow-business`:** `ai-visibility-report`: Does ChatGPT recommend you or a competitor? A scored, sourced report.
+- **Next in `improve-business`:** `monetizing-innovation`: Price-before-product: willingness-to-pay research, packaging, monetization models.
+- **Run the whole path:** `grow-business`: Guided journey: build a repeatable growth engine.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

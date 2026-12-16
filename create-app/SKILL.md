@@ -241,3 +241,14 @@ Close the tracker: every phase `done` or `skipped: reason`, Key Decisions captur
 
 - When the idea underneath the app turns out to be unvalidated, or is really a commercial-model question, continue with the `create-business` skill.
 - When the app grows past its first architecture and the structure itself becomes the hard problem, continue with the `design-code-architecture` skill.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Usually next:** `grow-app`: it ships, so turn first users into retained, paying ones.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

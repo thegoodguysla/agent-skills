@@ -170,3 +170,15 @@ Based on Blue Ocean Strategy by W. Chan Kim and Renée Mauborgne:
 ## About the Authors
 
 **W. Chan Kim** and **Renée Mauborgne** are professors of strategy at INSEAD and co-directors of the INSEAD Blue Ocean Strategy Institute. *Blue Ocean Strategy* has sold over 4 million copies in 46 languages, making it one of the best-selling business books of all time.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-business`:** `obviously-awesome`: Product positioning: competitive alternatives, unique value, target customers, market category.
+- **Run the whole path:** `create-business`: Guided journey: raw idea → validated, positioned, priced business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

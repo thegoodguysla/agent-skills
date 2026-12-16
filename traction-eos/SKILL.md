@@ -257,3 +257,15 @@ For the complete system:
 ## About the Author
 
 **Gino Wickman** is the creator of EOS and founder of EOS Worldwide, a community of certified Implementers. *Traction* has sold over 2 million copies, and EOS is used by more than 250,000 companies worldwide. His work focuses on the practical tools entrepreneurial leadership teams need to get real traction.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `improve-business`:** `high-output-management`: Managerial leverage, one-on-ones, OKRs, task-relevant maturity.
+- **Run the whole path:** `improve-business`: Guided journey: diagnose and fix a plateaued business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "tgg-skills",
-      "description": "All 78 The Good Guys agent skills and guided journeys",
+      "description": "All 79 The Good Guys agent skills and guided journeys",
       "source": "./",
       "strict": false,
       "license": "MIT",
@@ -89,6 +89,7 @@
         "./scorecard-marketing",
         "./seo-geo-content",
         "./software-design-philosophy",
+        "./start-here",
         "./steve-jobs-design-review",
         "./storybrand-messaging",
         "./system-design",
@@ -229,7 +230,8 @@
         "./competitive-intel",
         "./crossing-the-chasm",
         "./first-90-days-plan",
-        "./good-strategy-bad-strategy"
+        "./good-strategy-bad-strategy",
+        "./start-here"
       ]
     },
     {

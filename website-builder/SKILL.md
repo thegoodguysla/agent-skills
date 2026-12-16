@@ -93,3 +93,16 @@ Playwright passes at 3 widths; no invented proof; final review verdict recorded.
 ## About
 
 This is the flow The Good Guys (https://thegoodguys.la) uses to build its own site and client sites.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-website`:** `seo-geo-content`: Pages built to rank on Google and get quoted by AI assistants.
+- **Next in `create-website`:** `directory-blitz`: Dozens of directory listings in one sitting, from one fact kit.
+- **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -187,3 +187,15 @@ See [references/scale-ceiling-moat.md](references/scale-ceiling-moat.md) when gr
 ## About the Author
 
 **Andrew Chen** is a general partner at Andreessen Horowitz, where he invests in consumer technology, and previously led the rider growth team at Uber. His long-running essay series on growth, metrics, and network effects — read across the tech industry — became the foundation for *The Cold Start Problem*.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `grow-business`:** `lean-analytics`: One Metric That Matters, metrics by business model and stage, benchmarks.
+- **Run the whole path:** `grow-business`: Guided journey: build a repeatable growth engine.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

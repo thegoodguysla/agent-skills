@@ -212,3 +212,16 @@ For the complete system, additional examples, and advanced strategies:
 ## About the Author
 
 **Daniel Priestley** is a serial entrepreneur, founder of the accelerator Dent Global, and co-founder of ScoreApp, the platform built around the scorecard methodology that has generated millions of leads. He is the author of *Key Person of Influence*, *Oversubscribed*, and *Scorecard Marketing*.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `create-website`:** `website-builder`: Brief to agency-grade site: message first, GSAP motion, browser-tested.
+- **Next in `grow-website`:** `storybrand-messaging`: Clear brand messaging using story structure.
+- **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

@@ -205,3 +205,16 @@ Based on Ilya Grigorik's comprehensive guide to browser networking and web perfo
 ## About the Author
 
 **Ilya Grigorik** is a web performance engineer who spent over a decade at Google working on Chrome, web platform performance, and HTTP standards, and co-chaired the W3C Web Performance Working Group. His book *High Performance Browser Networking* (O'Reilly, 2013) is widely regarded as the definitive reference on how browsers interact with the network.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `improve-app`:** `steve-jobs-design-review`: Jobs-style design reviews: ruthless simplicity, focus, demo culture, binary verdicts.
+- **Next in `improve-website`:** `made-to-stick`: SUCCESs framework for creating memorable messaging.
+- **Run the whole path:** `improve-app`: Guided journey: product, UX, copy, and in-app persuasion — fix what users feel.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

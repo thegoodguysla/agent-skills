@@ -211,3 +211,15 @@ See: [references/case-studies.md](references/case-studies.md) when preparing a r
 ## About the Author
 
 **Andrew S. Grove** (1936-2016) fled Hungary at twenty, became Intel's third employee, and rose to president, CEO, and chairman, driving the company's famous pivot from memory chips to microprocessors. Time's 1997 Man of the Year, he mentored a generation of Silicon Valley leaders, and his management-by-objectives system became the OKR method now standard across tech.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `improve-business`:** `team-topologies`: Four team types, three interaction modes, Conway's law, team cognitive load.
+- **Run the whole path:** `improve-business`: Guided journey: diagnose and fix a plateaued business.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

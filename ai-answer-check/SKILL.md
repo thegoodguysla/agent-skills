@@ -67,3 +67,15 @@ named; results saved with the date.
 ## About
 
 The Good Guys (https://thegoodguys.la) runs this every Monday for its own brand and its clients.
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Next in `grow-website`:** `seo-geo-content`: Pages built to rank on Google and get quoted by AI assistants.
+- **Run the whole path:** `get-recommended-by-ai`: Guided journey: from invisible to named and cited by AI assistants.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->

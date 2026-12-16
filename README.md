@@ -1,7 +1,7 @@
 # The Good Guys Agent Skills
 
-**78 free agent skills for Claude, Claude Code, Codex, Cursor and any agent that reads
-`SKILL.md`.** 63 expert skills built on the best books in marketing, sales, design, product,
+**79 free agent skills for Claude, Claude Code, Codex, Cursor and any agent that reads
+`SKILL.md`.** 64 expert skills built on the best books in marketing, sales, design, product,
 strategy and engineering, plus the AI search, website and reporting skills The Good Guys runs every
 day, and 15 guided journeys that run them in order for you.
 
@@ -10,6 +10,9 @@ Browse the library: **https://thegoodguys.la/skills**
 ## Install
 
 ```bash
+# Start here: one skill that reads your project and picks what to run
+npx skills add thegoodguysla/agent-skills/start-here --global
+
 # Everything
 npx skills add thegoodguysla/agent-skills --all --global
 
@@ -25,6 +28,14 @@ Claude Code plugin marketplace:
 ```
 
 Then ask in plain words, or name the skill: "Use website-builder to build my landing page."
+
+## Not sure where to start?
+
+Say "start here". The `start-here` skill reads your project's `docs/` folder, asks at most three
+questions, and recommends one journey or skill with the reason and what comes after. Every skill
+in the library also ends with a **Next Step**: when its work is done, your agent recommends the one
+move that usually follows, so you are never left wondering what to run next. Install only what the
+router recommends and your agent will pick the right skill more often.
 
 ## What's different here
 
@@ -44,17 +55,17 @@ Then ask in plain words, or name the skill: "Use website-builder to build my lan
 | [architecture-optimization](https://thegoodguys.la/skills/architecture-optimization) | Guided journey: make a working codebase measurably faster and cleaner | Orchestrates 8 skills, from working-with-legacy-code to pragmatic-programmer |
 | [conversion-optimization](https://thegoodguys.la/skills/conversion-optimization) | Guided journey: find, fix, and prove one leaking conversion flow | Orchestrates 6 skills, from lean-analytics to design-everyday-things |
 | [create-app](https://thegoodguys.la/skills/create-app) | Guided journey: idea → validated, well-architected app | Orchestrates 10 skills, from lean-startup to software-design-philosophy |
-| [create-business](https://thegoodguys.la/skills/create-business) (+TGG layer) | Guided journey: raw idea → validated, positioned, priced business | Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases |
-| [create-website](https://thegoodguys.la/skills/create-website) (+TGG layer) | Guided journey: blank page → high-converting website | Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases |
+| [create-business](https://thegoodguys.la/skills/create-business) (+TGG layer) | Guided journey: raw idea → validated, positioned, priced business | Orchestrates the frameworks, from jobs-to-be-done to crossing-the-chasm, plus The Good Guys phases, plus The Good Guys phases |
+| [create-website](https://thegoodguys.la/skills/create-website) (+TGG layer) | Guided journey: blank page → high-converting website | Orchestrates the frameworks, from storybrand-messaging to steve-jobs-design-review, plus The Good Guys phases, plus The Good Guys phases |
 | [design-code-architecture](https://thegoodguys.la/skills/design-code-architecture) | Guided journey: deliberate architecture for a new system | Orchestrates 8 skills, from clean-architecture to 37signals-way |
 | [get-recommended-by-ai](https://thegoodguys.la/skills/get-recommended-by-ai) (TGG) | Guided journey: from invisible to named and cited by AI assistants | Orchestrates 8 skills, from ai-visibility-report to ai-answer-check |
 | [grow-app](https://thegoodguys.la/skills/grow-app) | Guided journey: retention-first app growth | Orchestrates 8 skills, from hooked-ux to drive-motivation |
-| [grow-business](https://thegoodguys.la/skills/grow-business) (+TGG layer) | Guided journey: build a repeatable growth engine | Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases |
-| [grow-website](https://thegoodguys.la/skills/grow-website) (+TGG layer) | Guided journey: convert, capture, and compound website traffic | Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases |
+| [grow-business](https://thegoodguys.la/skills/grow-business) (+TGG layer) | Guided journey: build a repeatable growth engine | Orchestrates the frameworks, from one-page-marketing to negotiation, plus The Good Guys phases, plus The Good Guys phases |
+| [grow-website](https://thegoodguys.la/skills/grow-website) (+TGG layer) | Guided journey: convert, capture, and compound website traffic | Orchestrates the frameworks, from cro-methodology to one-page-marketing, plus The Good Guys phases, plus The Good Guys phases |
 | [improve-app](https://thegoodguys.la/skills/improve-app) | Guided journey: product, UX, copy, and in-app persuasion — fix what users feel | Orchestrates 9 skills, from jobs-to-be-done to steve-jobs-design-review |
-| [improve-business](https://thegoodguys.la/skills/improve-business) (+TGG layer) | Guided journey: diagnose and fix a plateaued business | Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases |
+| [improve-business](https://thegoodguys.la/skills/improve-business) (+TGG layer) | Guided journey: diagnose and fix a plateaued business | Orchestrates the frameworks, from good-strategy-bad-strategy to monetizing-innovation, plus The Good Guys phases, plus The Good Guys phases |
 | [improve-code-quality](https://thegoodguys.la/skills/improve-code-quality) | Guided journey: vibe-coded prototype → production-ready code | Orchestrates 9 skills, from working-with-legacy-code to ddia-systems |
-| [improve-website](https://thegoodguys.la/skills/improve-website) (+TGG layer) | Guided journey: diagnose, fix, and prove website improvements | Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases |
+| [improve-website](https://thegoodguys.la/skills/improve-website) (+TGG layer) | Guided journey: diagnose, fix, and prove website improvements | Orchestrates the frameworks, from cro-methodology to design-everyday-things, plus The Good Guys phases, plus The Good Guys phases |
 | [remove-technical-debt](https://thegoodguys.la/skills/remove-technical-debt) | Guided journey: pay down debt in place without stopping shipping | Orchestrates 8 skills, from working-with-legacy-code to domain-driven-design |
 
 ## AI Search
@@ -144,6 +155,7 @@ Diagnose the challenge, pick the market, beat the field.
 | [crossing-the-chasm](https://thegoodguys.la/skills/crossing-the-chasm) | Technology adoption lifecycle and go-to-market for tech products | [Geoffrey Moore](https://x.com/geoffreyamoore)'s [*"Crossing the Chasm"*](https://www.amazon.com/Crossing-Chasm-3rd-Disruptive-Mainstream/dp/0062292986) |
 | [first-90-days-plan](https://thegoodguys.la/skills/first-90-days-plan) (TGG) | What a senior growth lead would do first, and what to stop | The Good Guys growth judgment rubric |
 | [good-strategy-bad-strategy](https://thegoodguys.la/skills/good-strategy-bad-strategy) | Strategy kernels: diagnosis, guiding policy, coherent action — and bad-strategy detection | Richard Rumelt's [*"Good Strategy Bad Strategy"*](https://www.amazon.com/Good-Strategy-Bad-Strategy-Difference/dp/0307886239) |
+| [start-here](https://thegoodguys.la/skills/start-here) (TGG) | Not sure where to begin? Reads your project and picks the one skill or journey to run next | The Good Guys router: every skill and journey in the library, mapped to the goal it serves |
 
 ## Team
 

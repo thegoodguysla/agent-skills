@@ -176,3 +176,14 @@ This skill adapts the open **AI Developer Toolkit** methodology (6 Software Fact
 - [Dan Shapiro — The Five Levels: From Spicy Autocomplete to the Dark Factory](https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory/)
 - [The AI Engineering Handbook & Role Books (Developer, Tech Lead, CTO)](https://developertoolkit.ai/en/books/)
 - [*"Working Effectively with Legacy Code"*](https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052) by Michael Feathers — characterization tests and seams for building trustworthy test oracles
+
+<!-- next-step:start -->
+## Next Step
+
+When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
+
+- **Make it part of a plan:** `improve-code-quality`: Guided journey: vibe-coded prototype → production-ready code.
+- **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
+
+If the recommended skill isn't installed, give the command: `npx skills add thegoodguysla/agent-skills/<slug> --global`
+<!-- next-step:end -->
