@@ -31,7 +31,7 @@ The report chrome is always The Good Guys: parchment, ink, gold, Playfair/Garamo
 ## PDF pipeline (validated July 2026)
 
 1. Build the report as a single self-contained HTML file using the template + theme CSS inline.
-2. Brand fonts ship with this skill in `assets/fonts/` (Playfair 600 + 700, EB Garamond 400 + 500, Courier Prime 400 + 700; SIL Open Font License). The theme CSS loads them from local files, so keep the HTML next to a copy of `assets/fonts/`. No CDN, no downloads, no installs.
+2. Fonts: the theme CSS names the brand fonts (Playfair Display 600/700, EB Garamond 400/500, Courier Prime 400/700) and falls back to Georgia and Courier New. If the brand fonts are not installed, render with the fallbacks and tell the operator in one line that the free fonts are at fonts.google.com if they want the exact look. Never download or install fonts yourself.
 3. Render with a PDF tool the environment already has: headless Chrome or Chromium (`chromium --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`), Playwright's `page.pdf()`, or WeasyPrint if already installed. If none is available, stop and tell the operator which to install; never install packages yourself. The template includes `@page{size:letter;margin:0}` and a print media block; target 6 pages LITE, 10-14 FULL. Check the page count (`pdfinfo` if present).
 4. Visual QA: render the cover, densest table page and closing page to images and inspect them. Delete check images after.
 
