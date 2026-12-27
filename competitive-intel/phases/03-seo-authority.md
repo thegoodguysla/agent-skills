@@ -19,8 +19,8 @@ All Labs calls: location_name "United States", language_code "en" unless the cli
 
 ## Keyword gap (once per report)
 
-4. `dataforseo_labs_google_domain_intersection` with target1 = client domain, target2 = top competitor domain, intersections false, limit 20, order_by ["keyword_data.keyword_info.search_volume,desc"]
-   - With intersections false and targets reversed (target1 = competitor, target2 = client) you get keywords the competitor ranks for and the client does not: the gap list.
+4. `dataforseo_labs_google_domain_intersection` with target1 = top competitor domain, target2 = client domain, intersections false, limit 20, order_by ["keyword_data.keyword_info.search_volume,desc"]
+   - With intersections false and the competitor as target1, you get keywords the competitor ranks for and the client does not: the gap list.
    - Read per item: `keyword_data.keyword`, `keyword_data.keyword_info.search_volume`, `first_domain_serp_element.serp_item.rank_group`
    - Est. cost: ~$0.02-0.05
 
