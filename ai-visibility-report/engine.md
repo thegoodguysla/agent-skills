@@ -52,9 +52,10 @@ Every claim: source link + pull date. Missing data: "not publicly visible". Esti
 ## 5. Rendering pipeline (validated July 2026)
 
 1. Build a single self-contained HTML file: template.md structure + `assets/tgg-report-theme.css` inlined + the print media block.
-2. Fonts in restricted sandboxes: `npm install @fontsource/playfair-display @fontsource/eb-garamond @fontsource/courier-prime`, convert needed woff2 weights (Playfair 600/700, Garamond 400/500, Courier 400/700) to TTF via fontTools (`pip install weasyprint fonttools brotli --break-system-packages`), place in `~/.fonts`, `fc-cache -f`.
-3. `python3 -m weasyprint report.html report.pdf`, check page count with `pdfinfo` against the tool's target length.
-4. Visual QA: `pdftoppm -png -r 50 report.pdf chk`, inspect cover + densest table page + closing page, then delete the check images.
+2. Fonts ship with this skill in `assets/fonts/` (Playfair Display 600/700, EB Garamond 400/500, Courier Prime 400/700; SIL Open Font License, see `assets/fonts/OFL.txt`). The theme CSS loads them with relative `@font-face` URLs, so write the HTML into a working folder next to a copy of `assets/fonts/`. Nothing is downloaded and nothing is installed.
+3. Render with a PDF tool the environment already has, in this order: headless Chrome or Chromium (`chromium --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`), Playwright's `page.pdf()`, or WeasyPrint if it is already installed (`python3 -m weasyprint report.html report.pdf`). If none of them is available, stop and tell the operator which one to install. Never install packages, fonts or tools yourself, and never use `--break-system-packages`.
+4. Check the page count against the tool's target length (`pdfinfo` if present, or the renderer's own page count).
+5. Visual QA: render the cover, the densest table page and the closing page to images (`pdftoppm -png -r 50 report.pdf chk` if present, or screenshots of the HTML at print size), inspect them, then delete the check images.
 
 ## 6. Delivery
 

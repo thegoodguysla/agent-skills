@@ -31,11 +31,9 @@ The report chrome is always The Good Guys: parchment, ink, gold, Playfair/Garamo
 ## PDF pipeline (validated July 2026)
 
 1. Build the report as a single self-contained HTML file using the template + theme CSS inline.
-2. In restricted sandboxes Google Fonts CDN is blocked. Install brand fonts locally once per environment:
-   `npm install @fontsource/playfair-display @fontsource/eb-garamond @fontsource/courier-prime`, then convert the needed woff2 weights to TTF with fontTools (`pip install weasyprint fonttools brotli --break-system-packages`), drop them in `~/.fonts`, run `fc-cache -f`.
-   Weights needed: Playfair 600 + 700, EB Garamond 400 + 500, Courier Prime 400 + 700.
-3. Render: `python3 -m weasyprint report.html report.pdf`. The template includes `@page{size:letter;margin:0}` and a print media block; target 6 pages LITE, 10-14 FULL. Check with `pdfinfo`.
-4. Visual QA: `pdftoppm -png -r 50 report.pdf check` and inspect the images. Delete check images after.
+2. Brand fonts ship with this skill in `assets/fonts/` (Playfair 600 + 700, EB Garamond 400 + 500, Courier Prime 400 + 700; SIL Open Font License). The theme CSS loads them from local files, so keep the HTML next to a copy of `assets/fonts/`. No CDN, no downloads, no installs.
+3. Render with a PDF tool the environment already has: headless Chrome or Chromium (`chromium --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`), Playwright's `page.pdf()`, or WeasyPrint if already installed. If none is available, stop and tell the operator which to install; never install packages yourself. The template includes `@page{size:letter;margin:0}` and a print media block; target 6 pages LITE, 10-14 FULL. Check the page count (`pdfinfo` if present).
+4. Visual QA: render the cover, densest table page and closing page to images and inspect them. Delete check images after.
 
 ## Delivery email template
 

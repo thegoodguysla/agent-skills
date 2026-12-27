@@ -1,5 +1,12 @@
 /* The Good Guys report theme. Parchment and ink, editorial. Render report HTML with this sheet, print to PDF at Letter size. */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=EB+Garamond:wght@400;500&family=Courier+Prime&display=swap');
+/* Brand fonts ship with this skill in fonts/ (SIL Open Font License 1.1, see fonts/OFL.txt).
+   Loaded from local files: no CDN request, no package install. */
+@font-face { font-family: 'Playfair Display'; font-weight: 600; src: url('fonts/PlayfairDisplay-SemiBold.ttf') format('truetype'); }
+@font-face { font-family: 'Playfair Display'; font-weight: 700; src: url('fonts/PlayfairDisplay-Bold.ttf') format('truetype'); }
+@font-face { font-family: 'EB Garamond'; font-weight: 400; src: url('fonts/EBGaramond-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'EB Garamond'; font-weight: 500; src: url('fonts/EBGaramond-Medium.ttf') format('truetype'); }
+@font-face { font-family: 'Courier Prime'; font-weight: 400; src: url('fonts/CourierPrime-Regular.ttf') format('truetype'); }
+@font-face { font-family: 'Courier Prime'; font-weight: 700; src: url('fonts/CourierPrime-Bold.ttf') format('truetype'); }
 
 :root {
   --parchment: #f5f1e8; --parchment-200: #ede6d4; --linen: #f0ead8; --linen-dark: #d8ceb0;
