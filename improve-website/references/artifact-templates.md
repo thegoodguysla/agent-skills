@@ -23,6 +23,8 @@ Intake answers, date started, project specifics.
 | 6 | high-perf-browser | pending | METRICS.md, WEBSITE.md, EXPERIMENTS.md | |
 | 7 | made-to-stick | pending | POSITIONING.md, EXPERIMENTS.md | |
 | 8 | design-everyday-things | pending | DESIGN.md, EXPERIMENTS.md | |
+| 9 | ai-visibility-report | pending | METRICS.md | |
+| 10 | seo-geo-content + content-fact-check | pending | WEBSITE.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions

@@ -22,6 +22,8 @@ Intake answers, date started, project specifics.
 | 7. Compounding network | cold-start-problem | pending | MARKETING.md | |
 | 8. One metric that matters | lean-analytics | pending | METRICS.md | |
 | 9. Hold the price | negotiation | pending | OFFER.md | |
+| 10. Find out whether AI assistants recommend you | ai-visibility-report | pending | METRICS.md | |
+| 11. See the competitive field with real data | competitive-intel | pending | STRATEGY.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions

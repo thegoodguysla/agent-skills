@@ -38,6 +38,17 @@ def fix_frontmatter(text: str) -> str:
     return text
 
 
+def is_upstream_import(folder: pathlib.Path) -> bool:
+    """True only for a folder this script created earlier (its SKILL.md credits wondelai).
+
+    TGG-only skills and anything else that shares an upstream slug are never deleted.
+    """
+    skill_md = folder / "SKILL.md"
+    if not skill_md.is_file():
+        return False
+    return "adapted-from: 'wondelai/skills" in skill_md.read_text()
+
+
 def main(src: str) -> None:
     src_dir = pathlib.Path(src)
     count = 0
@@ -48,6 +59,9 @@ def main(src: str) -> None:
             continue
         dest = ROOT / skill.name
         if dest.exists():
+            if not is_upstream_import(dest):
+                print(f"skipped {skill.name}: local folder is not an upstream import, left untouched")
+                continue
             shutil.rmtree(dest)
         shutil.copytree(skill, dest)
         for f in dest.rglob("*.md"):

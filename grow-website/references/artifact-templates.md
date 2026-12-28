@@ -21,6 +21,9 @@ Intake answers, date started, project specifics.
 | 6. Rebuild the offer | hundred-million-offers | pending | OFFER.md, EXPERIMENTS.md | |
 | 7. Engineer shareability | contagious | pending | MARKETING.md, WEBSITE.md | |
 | 8. Connect the lifecycle | one-page-marketing | pending | MARKETING.md, METRICS.md | |
+| 9. Track the questions buyers ask AI | ai-prompt-research + ai-answer-check | pending | AI-SEARCH.md | |
+| 10. Publish one page per winnable question | seo-geo-content | pending | AI-SEARCH.md | |
+| 11. Get listed where the answers come from | ai-citation-backlinks + directory-blitz | pending | AI-SEARCH.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions

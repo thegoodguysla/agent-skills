@@ -22,7 +22,9 @@ Intake answers, date started, project specifics.
 | 7 | ux-heuristics | pending | DESIGN.md | |
 | 8 | cro-methodology | pending | WEBSITE.md, EXPERIMENTS.md | |
 | 9 | scorecard-marketing | pending | WEBSITE.md, MARKETING.md | |
-| 10 | steve-jobs-design-review | pending | WEBSITE.md | |
+| 10 | website-builder | pending | BRIEF.md, WEBSITE.md | |
+| 11 | seo-geo-content + directory-blitz | pending | AI-SEARCH.md | |
+| 12 | steve-jobs-design-review | pending | WEBSITE.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions

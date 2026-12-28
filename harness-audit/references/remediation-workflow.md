@@ -125,7 +125,7 @@ alwaysApply: false
         "hooks": [
           {
             "type": "command",
-            "command": "sh -c 'INPUT=$(cat); echo \"$INPUT\" | grep -q \"\\\"stop_hook_active\\\":true\" && exit 0; git diff --quiet && exit 0; npm test 2>&1 | tail -n 60 >&2; exit ${PIPESTATUS:-$?}'",
+            "command": "sh -c 'INPUT=$(cat); printf %s \"$INPUT\" | grep -Eq \"\\\"stop_hook_active\\\"[[:space:]]*:[[:space:]]*true\" && exit 0; [ -z \"$(git status --porcelain)\" ] && exit 0; OUT=$(npm test 2>&1); STATUS=$?; [ $STATUS -eq 0 ] && exit 0; printf %s \"$OUT\" | tail -n 60 >&2; exit 2'",
             "timeout": 120
           }
         ]
@@ -137,8 +137,8 @@ alwaysApply: false
 
 Why the Stop hook is written this way:
 - **Checks `stop_hook_active` first:** Prevents infinite blocking loops when the suite stays red after a retry.
-- **Skips when working tree is clean:** A Stop hook fires after every turn, including a Q&A response that edited no files.
-- **Sends bounded stderr on failure:** Returning exit code 2 (or wrapping failure into exit 2) shows the tail of the failure output directly to the model so it can fix the root cause instead of guessing. Always test the exact shell snippet on your target shell (POSIX `sh` / `bash`) before committing.
+- **Skips when working tree is clean:** A Stop hook fires after every turn, including a Q&A response that edited no files. `git status --porcelain` counts staged and untracked files too, which `git diff --quiet` misses.
+- **Exits 2 on failure, with bounded stderr:** Claude Code only blocks the stop on exit code 2. The hook saves the test output and status, prints the last 60 lines to stderr and exits 2, so a red suite sends the failure back to the model. Any other non-zero code would let the agent stop with the suite red. Always test the exact shell snippet on your target shell (POSIX `sh` / `bash`) before committing.
 
 ### Valid `.codex/config.toml`
 

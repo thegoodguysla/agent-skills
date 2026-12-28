@@ -88,6 +88,8 @@ def frontmatter(text):
     d = re.search(r"^description: (.*)$", fm, flags=re.M).group(1).strip()
     if d[:1] in "'\"":
         d = d[1:-1].replace("''", "'")
+    if len(d) > 1024:
+        raise SystemExit(f"{name}: description is {len(d)} characters; the Agent Skills limit is 1024")
     return name, d
 
 
@@ -138,7 +140,10 @@ def main():
             "description": desc,
         }
         if woven and kind == "journey":
-            entry["basedOn"] = re.sub(r"Orchestrates \d+ skills", "Orchestrates the frameworks", entry["basedOn"]) + ", plus The Good Guys phases"
+            base = re.sub(r"Orchestrates \d+ skills", "Orchestrates the frameworks", entry["basedOn"])
+            while base.endswith(", plus The Good Guys phases"):
+                base = base[: -len(", plus The Good Guys phases")]
+            entry["basedOn"] = base + ", plus The Good Guys phases"
             entry["basedOnPlain"] = plain(entry["basedOn"])
         if kind == "journey":
             entry["phases"] = phases(text)

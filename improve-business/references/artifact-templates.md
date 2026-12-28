@@ -23,6 +23,8 @@ Intake answers, date started, project specifics.
 | 6 One metric that matters | lean-analytics | pending | METRICS.md | |
 | 7 Protect margin | negotiation | pending | CUSTOMER.md | |
 | 8 Reprice around value | monetizing-innovation | pending | OFFER.md | |
+| 9 Turn the diagnosis into a 90-day plan | first-90-days-plan | pending | STRATEGY.md | |
+| 10 Check what your agency actually delivered (if you use one) | agency-receipts-audit | pending | METRICS.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions

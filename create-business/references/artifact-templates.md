@@ -25,6 +25,7 @@ Intake answers, date started, project specifics.
 | 8 Grand Slam offer | hundred-million-offers | pending | OFFER.md | |
 | 9 Pricing | monetizing-innovation | pending | OFFER.md | |
 | 10 Beachhead | crossing-the-chasm | pending | STRATEGY.md | |
+| 11 See the competitive field with real data | competitive-intel | pending | STRATEGY.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions
