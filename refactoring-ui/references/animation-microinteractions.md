@@ -165,12 +165,17 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 ```css
 .modal {
   opacity: 0;
+  visibility: hidden;      /* an invisible modal must not catch clicks or focus */
+  pointer-events: none;
   transform: scale(0.95) translateY(-10px);
-  transition: opacity 200ms ease-out, transform 200ms ease-out;
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 0s linear 200ms;
 }
 .modal.open {
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
   transform: scale(1) translateY(0);
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 0s;
 }
 ```
 
@@ -178,6 +183,7 @@ transition: transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
 ```css
 .modal.closing {
   opacity: 0;
+  pointer-events: none;
   transform: scale(0.95);
   transition: opacity 150ms ease-in, transform 150ms ease-in;
 }

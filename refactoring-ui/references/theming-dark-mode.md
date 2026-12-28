@@ -265,11 +265,13 @@ module.exports = {
 ```css
 .input {
   background: white;
+  color: var(--gray-900);  /* form controls do not inherit text color */
   border: 1px solid var(--gray-300);
 }
 
 [data-theme="dark"] .input {
   background: var(--gray-900);
+  color: var(--gray-50);
   border: 1px solid var(--gray-700);
 }
 ```

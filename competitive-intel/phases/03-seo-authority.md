@@ -7,7 +7,7 @@ Goal: hard numbers per brand. Budget cap: $5 per report, tracked as you go.
 All Labs calls: location_name "United States", language_code "en" unless the client sells elsewhere.
 
 1. `dataforseo_labs_google_domain_rank_overview` with target = bare domain (no https, no www)
-   - Read: `items[0].metrics.organic.etv` (est. monthly organic traffic), `items[0].metrics.organic.count` (ranked keyword count), position buckets `pos_1_10` etc.
+   - Read: `items[0].metrics.organic.etv` (est. monthly organic traffic), `items[0].metrics.organic.count` (ranked keyword count), position buckets `pos_1`, `pos_2_3`, `pos_4_10` (top-10 count = `pos_1` + `pos_2_3` + `pos_4_10`; there is no `pos_1_10` key)
    - Est. cost: ~$0.01
 2. `dataforseo_labs_google_ranked_keywords` with target = bare domain, limit 10
    - Read per item: `keyword_data.keyword` , `keyword_data.keyword_info.search_volume`, `ranked_serp_element.serp_item.rank_group`, `ranked_serp_element.serp_item.url`

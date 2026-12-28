@@ -335,12 +335,17 @@ xl:  1280px (desktops)
 /* Fade + Scale */
 .modal {
   opacity: 0;
+  visibility: hidden;      /* closed modal must not catch clicks or focus */
+  pointer-events: none;
   transform: scale(0.95);
-  transition: opacity 200ms ease-out, transform 200ms ease-out;
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 0s linear 200ms;
 }
 .modal.open {
   opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
   transform: scale(1);
+  transition: opacity 200ms ease-out, transform 200ms ease-out, visibility 0s;
 }
 ```
 

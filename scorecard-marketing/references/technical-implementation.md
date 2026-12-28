@@ -520,14 +520,16 @@ function loadProgress() {
 const emailCaptureAt = 3; // After question 3
 
 // On abandonment
+// Set submitted = true when the quiz is completed, so finishers are not reported
 window.addEventListener('beforeunload', () => {
-  if (currentQuestion > emailCaptureAt && email) {
-    // Trigger abandonment workflow
-    navigator.sendBeacon('/api/quiz-abandoned', JSON.stringify({
+  if (!submitted && currentQuestion > emailCaptureAt && email) {
+    // Trigger abandonment workflow (send as JSON so express.json() can parse it)
+    const payload = new Blob([JSON.stringify({
       email,
       progress: answers,
       lastQuestion: currentQuestion
-    }));
+    })], { type: 'application/json' });
+    navigator.sendBeacon('/api/quiz-abandoned', payload);
   }
 });
 ```

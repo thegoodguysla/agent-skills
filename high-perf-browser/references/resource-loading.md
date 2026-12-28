@@ -342,10 +342,17 @@ Always set width and height (or use CSS `aspect-ratio`) to prevent layout shift:
 ```
 
 ```css
+/* Let each image keep its own ratio from its width/height attributes */
 img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Force a ratio only where you mean to crop */
+.thumb {
   aspect-ratio: 4 / 3;
   width: 100%;
-  height: auto;
+  object-fit: cover;
 }
 ```
 
