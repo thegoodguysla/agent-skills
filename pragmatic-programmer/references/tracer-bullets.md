@@ -114,7 +114,7 @@ from sklearn.neighbors import NearestNeighbors
 df = pd.read_csv("raw_purchases.csv")
 
 # Quick and dirty pivot
-matrix = df.pivot(index='user_id', columns='product_id', values='purchased').fillna(0)
+matrix = df.pivot_table(index='user_id', columns='product_id', values='purchased', aggfunc='max', fill_value=0)
 
 # Fit nearest neighbors
 model = NearestNeighbors(metric='cosine')

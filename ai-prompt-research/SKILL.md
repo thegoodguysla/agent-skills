@@ -46,7 +46,7 @@ answers.
    GTM engineers because our /fractional-gtm-engineer page title matches the fan-out search".
    "Builds awareness" fails.
 4. **Pick the tracked set:** 8 to 12 rows, mostly `buy` and `easy_win`, plus one trust prompt
-   ("Is <brand> (<domain>) legit?"). Mark them `track` in `notes`.
+   ("Is <brand> (<domain>) legit and worth it?", 7+ words so it passes the 5-word rule). Mark them `track` in `notes`.
 5. **Validate** the CSV against the schema in
    [references/prompts-csv-schema.md](references/prompts-csv-schema.md) and save it as
    `docs/ai-search/<brand>-prompts.csv`.

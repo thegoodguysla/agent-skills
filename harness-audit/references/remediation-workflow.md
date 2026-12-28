@@ -113,8 +113,7 @@ alwaysApply: false
       "Bash(git log *)"
     ],
     "deny": [
-      "Bash(npm run deploy)",
-      "Bash(npm run deploy:*)",
+      "Bash(npm run deploy*)",
       "Bash(wrangler deploy*)",
       "Bash(npm publish*)"
     ]

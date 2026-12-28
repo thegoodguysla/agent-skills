@@ -191,9 +191,17 @@ const revealOnScroll = (entries, observer) => {
 
 const observer = new IntersectionObserver(revealOnScroll, observerOptions);
 
-document.querySelectorAll('[data-reveal]').forEach(el => {
-  observer.observe(el);
-});
+// Call on load and again after any page transition swaps in new content
+function initReveals(root = document) {
+  root.querySelectorAll('[data-reveal]:not(.is-visible)').forEach(el => {
+    // a short last element near the page bottom may never cross the trigger line
+    const nearBottom = el.getBoundingClientRect().top + window.scrollY >
+      document.documentElement.scrollHeight - window.innerHeight;
+    if (nearBottom) el.classList.add('is-visible');
+    else observer.observe(el);
+  });
+}
+initReveals();
 ```
 
 ```css
@@ -244,7 +252,9 @@ gsap.utils.toArray('.reveal').forEach(el => {
     ease: "expo.out",
     scrollTrigger: {
       trigger: el,
+      // "top 85%", but never later than the page can scroll (short last elements)
       start: "top 85%",
+      end: "max",
       toggleActions: "play none none none"
     }
   });
@@ -477,6 +487,9 @@ document.querySelectorAll('.magnetic-btn').forEach(btn => {
 // Using Barba.js
 import barba from '@barba/core';
 
+// Barba swaps the page container, so re-run the scroll reveals on the new one
+barba.hooks.after(({ next }) => initReveals(next.container));
+
 barba.init({
   transitions: [{
     name: 'fade',
@@ -531,9 +544,11 @@ barba.init({
           duration: 0.6,
           ease: "expo.inOut"
         })
-        // fromTo, not from: the CSS reveal above already sets [data-reveal] to
-        // opacity 0, and from() would treat that 0 as the end value
-        .fromTo('[data-reveal]',
+        // Mark the new page's reveals visible so the CSS reveal above (which also
+        // hides data-reveal="stagger" children) shows them, then animate them in
+        .add(() => data.next.container.querySelectorAll('[data-reveal]')
+          .forEach(el => el.classList.add('is-visible')), 0.2)
+        .fromTo(data.next.container.querySelectorAll('[data-reveal]'),
           { y: 60, opacity: 0 },
           { y: 0, opacity: 1, stagger: 0.1, duration: 0.8, ease: "expo.out" },
           0.2);

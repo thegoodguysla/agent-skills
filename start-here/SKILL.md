@@ -80,7 +80,8 @@ Deep dives, when the goal is narrower than a whole journey:
 | Nothing | Fresh start | Ask the three questions |
 | `POSITIONING.md` but no `WEBSITE.md` | Message settled, no site plan | `create-website` (lighten phases 1 and 2) |
 | `WEBSITE.md` and `DESIGN.md`, no `AI-SEARCH.md` | Site built, not tuned for AI search | `get-recommended-by-ai` |
-| `AI-SEARCH.md` | AI search work started | `ai-answer-check` to measure, then `grow-website` |
+| `AI-SEARCH.md` with unfinished phases | AI search journey in progress | `get-recommended-by-ai` (it resumes from the file) |
+| `AI-SEARCH.md`, all phases done | AI search work in place | `ai-answer-check` to measure, then `grow-website` |
 | `EXPERIMENTS.md` with open tests | Conversion work in flight | `conversion-optimization` |
 | `PRODUCT.md`, no `CUSTOMER.md` | Building before knowing the job | `jobs-to-be-done`, then `mom-test` |
 | A finished `*-PLAN.md` (all phases done) | Journey complete | The journey's own Next Step section |

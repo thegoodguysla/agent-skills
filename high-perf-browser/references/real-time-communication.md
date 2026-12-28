@@ -380,8 +380,8 @@ async function longPoll(url, lastEventId = null) {
 
       if (response.ok) {
         const data = await response.json();
-        lastEventId = data.id;
-        handleUpdate(data);
+        handleUpdate(data);      // keep handleUpdate idempotent: a retry may replay this event
+        lastEventId = data.id;   // advance only after the event was handled
         delay = 1000;  // healthy again, reset backoff
         continue;
       }
