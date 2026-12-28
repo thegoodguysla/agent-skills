@@ -544,12 +544,20 @@ barba.init({
 ```javascript
 // Split and animate
 function animateText(element) {
-  const text = element.textContent;
-  const words = text.split(' ');
-  
-  element.innerHTML = words.map(word => 
-    `<span class="word-wrapper"><span class="word">${word}</span></span>`
-  ).join(' ');
+  const words = element.textContent.trim().split(/\s+/);
+
+  // Build the spans with textContent, never innerHTML, so CMS or user text stays text
+  element.replaceChildren();
+  words.forEach((word, i) => {
+    const wrapper = document.createElement('span');
+    wrapper.className = 'word-wrapper';
+    const inner = document.createElement('span');
+    inner.className = 'word';
+    inner.textContent = word;
+    wrapper.appendChild(inner);
+    element.appendChild(wrapper);
+    if (i < words.length - 1) element.appendChild(document.createTextNode(' '));
+  });
   
   gsap.from(element.querySelectorAll('.word'), {
     y: '100%',

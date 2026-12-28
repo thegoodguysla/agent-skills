@@ -75,13 +75,13 @@ Match SDR output to AE capacity.
 **Formula:**
 
 ```
-Qualified Opps per SDR per month / Opps an AE can handle per month = SDR:AE ratio
+SDRs per AE = Opps an AE can handle per month / Qualified opps per SDR per month
 ```
 
 **Example:**
 - SDR generates 15 qualified opps/month
 - AE can manage 8 new opps/month (given deal complexity)
-- Ratio: 15/8 = roughly 2 SDRs per AE
+- SDRs per AE: 8/15 = about 0.53, so one SDR keeps about 2 AEs busy (15/8 = 1.9 AEs per SDR)
 
 ## Benchmark Conversion Rates
 

@@ -399,14 +399,17 @@ function closeModal() {
 // Tab panels, menu items, radio groups
 function Tabs({ tabs }) {
   const [activeIndex, setActiveIndex] = useState(0);
+  const tabRefs = useRef([]);
+
+  // Move focus only when the user navigates with the keyboard, never on mount or re-render
+  const moveTo = (i) => {
+    setActiveIndex(i);
+    tabRefs.current[i]?.focus();
+  };
 
   const handleKeyDown = (e) => {
-    if (e.key === 'ArrowRight') {
-      setActiveIndex((activeIndex + 1) % tabs.length);
-    }
-    if (e.key === 'ArrowLeft') {
-      setActiveIndex((activeIndex - 1 + tabs.length) % tabs.length);
-    }
+    if (e.key === 'ArrowRight') moveTo((activeIndex + 1) % tabs.length);
+    if (e.key === 'ArrowLeft') moveTo((activeIndex - 1 + tabs.length) % tabs.length);
   };
 
   return (
@@ -417,7 +420,8 @@ function Tabs({ tabs }) {
           role="tab"
           tabIndex={i === activeIndex ? 0 : -1}
           aria-selected={i === activeIndex}
-          ref={i === activeIndex ? (el) => el?.focus() : null}
+          ref={(el) => { tabRefs.current[i] = el; }}
+          onClick={() => setActiveIndex(i)}
         >
           {tab.label}
         </button>

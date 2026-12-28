@@ -170,19 +170,19 @@ function getTier(score) {
 }
 
 // Category-specific tiers
-function getCategoryTier(categoryScore) {
+function getCategoryTier(category, categoryScore) {
+  // Each band runs from min (inclusive) up to the next band's min, so no score falls in a gap
   const tiers = {
     marketing: [
-      { min: 0, max: 40, name: 'Foundation' },
-      { min: 41, max: 70, name: 'Growing' },
-      { min: 71, max: 100, name: 'Optimized' },
+      { min: 0, name: 'Foundation' },
+      { min: 40, name: 'Growing' },
+      { min: 70, name: 'Optimized' },
     ],
     // Different tiers per category if needed
   };
 
-  return tiers[category].find(t =>
-    categoryScore >= t.min && categoryScore <= t.max
-  );
+  const bands = tiers[category] || tiers.marketing;
+  return [...bands].reverse().find(t => categoryScore >= t.min);
 }
 ```
 
@@ -255,15 +255,17 @@ const resultContent = {
   }
 };
 
-function getResultContent(scores) {
-  const tier = scores.overall < 40 ? 'low' :
-               scores.overall < 70 ? 'medium' : 'high';
+// One helper returns the content key ('low' | 'medium' | 'high') for a 0-100 score
+function contentLevel(percentage) {
+  return percentage < 40 ? 'low' : percentage < 70 ? 'medium' : 'high';
+}
 
+function getResultContent(scores) {
   return {
-    overall: resultContent.overall[tier],
+    overall: resultContent.overall[contentLevel(scores.overall)],
     categories: Object.entries(scores.categories).map(([cat, score]) => ({
       category: cat,
-      content: resultContent.categories[cat][getTier(score)]
+      content: resultContent.categories[cat][contentLevel(score.percentage)]
     }))
   };
 }

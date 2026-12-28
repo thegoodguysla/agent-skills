@@ -155,12 +155,28 @@ class HeartbeatWebSocket extends WebSocketClient {
   connect() {
     super.connect();
 
-    this.ws.onopen = () => {
+    // Wrap the parent handlers instead of replacing them, so the queue still flushes
+    // and the backoff still resets on open
+    const parentOpen = this.ws.onopen;
+    const parentClose = this.ws.onclose;
+    this.ws.onopen = (event) => {
+      parentOpen?.(event);
       this.startHeartbeat();
+    };
+    this.ws.onclose = (event) => {
+      this.stopHeartbeat();
+      parentClose?.(event);
     };
   }
 
+  stopHeartbeat() {
+    clearInterval(this.heartbeatTimer);
+    this.heartbeatTimer = null;
+    this.pongReceived = true;
+  }
+
   startHeartbeat() {
+    this.stopHeartbeat();  // never run two timers, and start each connection fresh
     this.heartbeatTimer = setInterval(() => {
       if (!this.pongReceived) {
         // Server did not respond to last ping
@@ -339,6 +355,7 @@ Long polling is the fallback when WebSocket and SSE are unavailable (restrictive
 
 ```javascript
 async function longPoll(url, lastEventId = null) {
+  let delay = 1000;
   while (true) {
     try {
       const params = lastEventId ? `?since=${lastEventId}` : '';
@@ -350,8 +367,18 @@ async function longPoll(url, lastEventId = null) {
         const data = await response.json();
         lastEventId = data.id;
         handleUpdate(data);
+        delay = 1000;  // healthy again, reset backoff
+        continue;
       }
+      if (response.status === 401 || response.status === 403) {
+        // Retrying will not fix auth: stop and let the app sign in again
+        throw new Error(`Long poll stopped: HTTP ${response.status}`);
+      }
+      // Other errors (429, 5xx): back off before retrying, never hammer the server
+      await new Promise(r => setTimeout(r, delay));
+      delay = Math.min(delay * 2, 30000);
     } catch (error) {
+      if (error.message?.startsWith('Long poll stopped')) throw error;
       if (error.name === 'TimeoutError') {
         // Normal timeout, reconnect immediately
         continue;

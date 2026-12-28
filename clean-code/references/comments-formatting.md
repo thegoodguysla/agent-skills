@@ -77,7 +77,7 @@ Mark work that needs to be done but cannot be done right now.
 ```python
 # TODO(#1234): Replace with proper caching once Redis is provisioned
 def get_user_preferences(user_id):
-    return db.query(f"SELECT * FROM preferences WHERE user_id = {user_id}")
+    return db.query("SELECT * FROM preferences WHERE user_id = %s", (user_id,))
 ```
 
 **Rules for TODOs:**

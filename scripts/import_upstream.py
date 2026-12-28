@@ -49,7 +49,17 @@ def is_upstream_import(folder: pathlib.Path) -> bool:
     return "adapted-from: 'wondelai/skills" in skill_md.read_text()
 
 
+def refuse_dirty_tree() -> None:
+    """Imports replace folders wholesale, so uncommitted edits would be lost."""
+    import subprocess
+    out = subprocess.run(["git", "status", "--porcelain", "--", str(ROOT)],
+                         capture_output=True, text=True, cwd=ROOT).stdout
+    if out.strip():
+        raise SystemExit("Commit or stash your changes first: import_upstream.py replaces imported folders.")
+
+
 def main(src: str) -> None:
+    refuse_dirty_tree()
     src_dir = pathlib.Path(src)
     count = 0
     for skill in sorted(src_dir.iterdir()):

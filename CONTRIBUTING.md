@@ -1,8 +1,8 @@
 # Maintaining this library
 
-Run these in order after any change to skill content:
+Run steps 2 to 6 in order after any change to skill content. Run step 1 only when pulling a new upstream version:
 
-1. `scripts/import_upstream.py <wondelai-skills-clone>` re-imports the framework skills (MIT). It replaces each imported folder wholesale, so local edits to an imported skill are lost: re-apply them after an import (check `git diff` before committing). TGG originals are never touched.
+1. `scripts/import_upstream.py <wondelai-skills-clone>` re-imports the framework skills (MIT). It replaces each imported folder wholesale and refuses to run on a dirty tree. Local edits to imported skills are lost: re-apply them after an import (check `git diff` before committing). TGG originals are never touched.
 2. `scripts/weave_tgg.py` re-applies The Good Guys layers (idempotent, marked `<!-- tgg-layer -->`).
 3. `scripts/build_trackers.py` rebuilds each journey's tracker table from its SKILL.md phases (`--check` fails if they differ). Journeys resume from that table, so a missing row is a skipped phase.
 4. `scripts/build_catalog.py [upstream README]` rebuilds `catalog.json` (the source for thegoodguys.la/skills). It fails on a description over 1,024 characters, or on a new skill with no domain in `DOMAIN_OF`.
