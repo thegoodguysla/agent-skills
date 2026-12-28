@@ -88,4 +88,4 @@ Append to the tool's runs.md: date, client, inputs, endpoints called, estimated 
 
 ## Account safety rule (added July 15, 2026)
 
-Before writing to ANY external system (email platform, CRM, social tool, ad account), verify the account identity belongs to The Good Guys, not a client. Call the platform account-details endpoint first and check the organization name. Client-account contamination is a fireable-agency offense; when in doubt, write to the tracker file and stop.
+Before writing to ANY external system (email platform, CRM, social tool, ad account), verify the account identity belongs to the operator running this report ({{OPERATOR_NAME}}), not the client being reported on. Call the platform account-details endpoint first and check the organization name against the operator. Client-account contamination is a fireable-agency offense; when in doubt, write to the tracker file and stop.
