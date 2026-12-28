@@ -47,7 +47,7 @@ class OrderController:
                 OrderItemRequest(
                     product_id=item["product_id"],
                     quantity=item["quantity"],
-                    unit_price=item["unit_price"],
+                    # Any price in the request body is ignored: the Use Case looks it up
                 )
                 for item in http_request["items"]
             ],
@@ -79,6 +79,10 @@ class PlaceOrderOutput(ABC):
         pass
 
     @abstractmethod
+    def present_validation_error(self, errors: list[str]) -> None:
+        pass
+
+    @abstractmethod
     def present_failure(self, message: str) -> None:
         pass
 
@@ -98,6 +102,10 @@ class JsonOrderPresenter(PlaceOrderOutput):
                 "estimated_delivery": response.estimated_delivery,
             }
         }
+
+    def present_validation_error(self, errors: list[str]) -> None:
+        self.status_code = 400
+        self.view_model = {"error": {"message": "Invalid order", "details": errors}}
 
     def present_failure(self, message: str) -> None:
         self.status_code = 400
@@ -293,6 +301,7 @@ def create_app():
 
     # Gateways (implement interfaces)
     order_repo = PostgresOrderRepository(db_pool)
+    catalog = PostgresProductCatalog(db_pool)
     email_service = SendGridEmailService(email_client)
 
     # Framework wiring: one presenter per request, so requests never share output
@@ -301,7 +310,7 @@ def create_app():
     @app.post("/orders")
     def create_order():
         presenter = JsonOrderPresenter()
-        place_order = PlaceOrderInteractor(order_repo, presenter)
+        place_order = PlaceOrderInteractor(order_repo, catalog, presenter)
         OrderController(place_order).create(request.get_json())
         return presenter.view_model, presenter.status_code
 

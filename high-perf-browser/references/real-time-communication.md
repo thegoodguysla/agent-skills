@@ -72,6 +72,7 @@ class WebSocketClient {
     this.reconnectDelay = 1000;
     this.maxReconnectDelay = 30000;
     this.messageQueue = [];
+    this.intentionallyClosed = false;
     this.connect();
   }
 
@@ -89,8 +90,10 @@ class WebSocketClient {
       this.handleMessage(data);
     };
 
-    this.ws.onclose = (event) => {
-      if (!event.wasClean) {
+    this.ws.onclose = () => {
+      // Reconnect on every close we did not ask for, clean ones too
+      // (server restarts send 1001/1012 with wasClean = true)
+      if (!this.intentionallyClosed) {
         this.scheduleReconnect();
       }
     };
@@ -98,6 +101,11 @@ class WebSocketClient {
     this.ws.onerror = () => {
       // onerror is always followed by onclose
     };
+  }
+
+  close() {
+    this.intentionallyClosed = true;
+    this.ws.close(1000);
   }
 
   send(data) {

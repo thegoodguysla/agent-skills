@@ -71,7 +71,7 @@ const questions = [
 
 // answers maps question id -> submitted option value; points come from the option
 function pointsFor(q, answers) {
-  const option = q.options.find(o => o.value === answers[q.id]);
+  const option = (q.options || []).find(o => o.value === answers[q.id]);
   return option ? option.points : 0;
 }
 
@@ -112,7 +112,7 @@ function calculateCategoryScores(answers, questions) {
       categories[q.category] = { total: 0, max: 0 };
     }
 
-    const maxPoints = Math.max(...q.options.map(o => o.points));
+    const maxPoints = Math.max(0, ...(q.options || []).map(o => o.points));
 
     categories[q.category].total += pointsFor(q, answers);
     categories[q.category].max += maxPoints;
@@ -152,7 +152,7 @@ function calculateWeightedScore(answers, questions) {
   let maxWeightedTotal = 0;
 
   questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
-    const maxPoints = Math.max(...q.options.map(o => o.points));
+    const maxPoints = Math.max(0, ...(q.options || []).map(o => o.points));
 
     weightedTotal += pointsFor(q, answers) * q.weight;
     maxWeightedTotal += maxPoints * q.weight;
@@ -203,17 +203,32 @@ const questions = [
   {
     id: 'business_type',
     text: 'What type of business are you?',
-    options: ['B2B', 'B2C', 'Both']
+    // Same {value, points} shape as every other question, so scoring and validation work
+    options: [
+      { value: 'B2B', points: 0 },
+      { value: 'B2C', points: 0 },
+      { value: 'Both', points: 0 },
+    ]
   },
   {
     id: 'b2b_sales',
     text: 'How long is your typical sales cycle?',
-    showIf: { business_type: ['B2B', 'Both'] }
+    showIf: { business_type: ['B2B', 'Both'] },
+    options: [
+      { value: 'under_30_days', points: 5 },
+      { value: '30_90_days', points: 3 },
+      { value: 'over_90_days', points: 1 },
+    ]
   },
   {
     id: 'b2c_volume',
     text: 'How many customers do you serve monthly?',
-    showIf: { business_type: ['B2C', 'Both'] }
+    showIf: { business_type: ['B2C', 'Both'] },
+    options: [
+      { value: 'under_100', points: 1 },
+      { value: '100_1000', points: 3 },
+      { value: 'over_1000', points: 5 },
+    ]
   }
 ];
 
@@ -564,6 +579,7 @@ function validateSubmission(data) {
   // Answer validation
   questions.filter(q => shouldShowQuestion(q, data.answers)).forEach(q => {
     const answer = data.answers[q.id];
+    if (!q.options) return;  // free-text questions are not scored
     if (!q.options.some(o => o.value === answer)) {
       errors.push(`Invalid answer for ${q.id}`);
     }

@@ -165,8 +165,9 @@ class PlaceOrderOutput(ABC):
 
 # Interactor -- implements Input Port, uses Output Port
 class PlaceOrderInteractor(PlaceOrderInput):
-    def __init__(self, order_repo: OrderRepository, presenter: PlaceOrderOutput):
+    def __init__(self, order_repo: OrderRepository, catalog: ProductCatalog, presenter: PlaceOrderOutput):
         self._order_repo = order_repo
+        self._catalog = catalog  # port: price_of(product_id) -> Money; prices never come from the client
         self._presenter = presenter
 
     def execute(self, request: PlaceOrderRequest) -> None:
@@ -177,7 +178,7 @@ class PlaceOrderInteractor(PlaceOrderInput):
 
         order = Order.create(
             items=[
-                OrderItem(i.product_id, quantity=i.quantity, price=Money(i.unit_price))
+                OrderItem(i.product_id, quantity=i.quantity, price=self._catalog.price_of(i.product_id))
                 for i in request.items
             ],
             customer_id=request.customer_id,
@@ -228,8 +229,9 @@ class PlaceOrderInteractor:
             return Failure(ValidationError(errors))
 
         order = Order.create(...)
+        response = self._to_response(order)  # the full OrderResponse mapping shown in PlaceOrderInteractor above, built before saving
         self._order_repo.save(order)
-        return Success(OrderResponse(order.id, order.calculate_total()))
+        return Success(response)
 ```
 
 This is simpler and often sufficient. Use the full Output Port pattern when the presentation logic is complex or when you need to support multiple presentation formats from the same use case.
@@ -258,7 +260,7 @@ class PlaceOrderRequest:
 class OrderItemRequest:
     product_id: str
     quantity: int
-    unit_price: str  # String to avoid floating-point; Use Case converts to Money
+    # No price here: the client never sets prices. The Use Case looks them up through a catalog port.
 ```
 
 ### Response Models
@@ -330,16 +332,17 @@ Sometimes one application operation involves multiple steps that could be their 
 
 ```python
 class PlaceOrderAndSendConfirmation:
-    def __init__(self, place_order: PlaceOrderInput, send_confirmation: SendConfirmationInput):
+    # Composes return-based use cases (see "Alternative: Return-Based Use Cases"),
+    # so it can read the result of the first step
+    def __init__(self, place_order: PlaceOrderUseCase, send_confirmation: SendConfirmationUseCase):
         self._place_order = place_order
         self._send_confirmation = send_confirmation
 
-    def execute(self, request: PlaceOrderRequest) -> None:
-        order_result = self._place_order.execute(request)
-        if order_result.is_success:
-            self._send_confirmation.execute(
-                SendConfirmationRequest(order_result.order_id)
-            )
+    def execute(self, request: PlaceOrderRequest) -> Result[OrderResponse, OrderError]:
+        result = self._place_order.execute(request)
+        if isinstance(result, Success):
+            self._send_confirmation.execute(SendConfirmationRequest(result.value.order_id))
+        return result
 ```
 
 **2. Domain events (loose coupling):**
@@ -368,12 +371,13 @@ Use Cases should be the most thoroughly tested part of the system because they c
 def test_place_order_calculates_total_and_saves():
     # Arrange
     mock_repo = MockOrderRepository()
+    catalog = FixedPriceCatalog({"prod-1": Money("25.00")})
     mock_presenter = MockPlaceOrderPresenter()
-    interactor = PlaceOrderInteractor(mock_repo, mock_presenter)
+    interactor = PlaceOrderInteractor(mock_repo, catalog, mock_presenter)
 
     request = PlaceOrderRequest(
         customer_id="cust-1",
-        items=[OrderItemRequest("prod-1", quantity=2, unit_price="25.00")],
+        items=[OrderItemRequest("prod-1", quantity=2)],
         shipping_address=AddressRequest("123 Main", "Springfield", "62704"),
     )
 

@@ -52,9 +52,11 @@ def is_upstream_import(folder: pathlib.Path) -> bool:
 def refuse_dirty_tree() -> None:
     """Imports replace folders wholesale, so uncommitted edits would be lost."""
     import subprocess
-    out = subprocess.run(["git", "status", "--porcelain", "--", str(ROOT)],
-                         capture_output=True, text=True, cwd=ROOT).stdout
-    if out.strip():
+    res = subprocess.run(["git", "status", "--porcelain", "--", str(ROOT)],
+                         capture_output=True, text=True, cwd=ROOT)
+    if res.returncode != 0:
+        raise SystemExit(f"git status failed, refusing to replace folders: {res.stderr.strip()}")
+    if res.stdout.strip():
         raise SystemExit("Commit or stash your changes first: import_upstream.py replaces imported folders.")
 
 

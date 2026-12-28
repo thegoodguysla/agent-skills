@@ -190,12 +190,29 @@ self.addEventListener('fetch', event => {
 Try the network; fall back to cache if offline:
 
 ```javascript
+// Only cache what is safe to share across users of this browser profile:
+// GET, successful, public, and on an allowlist of paths. Clear caches on logout.
+const CACHEABLE = [/^\/(articles|products|static)\//];
+
+function isCacheable(request, response) {
+  const url = new URL(request.url);
+  const cc = response.headers.get('Cache-Control') || '';
+  return request.method === 'GET'
+    && response.ok
+    && !request.headers.has('Authorization')
+    && !/no-store|private/.test(cc)
+    && url.origin === self.location.origin
+    && CACHEABLE.some(re => re.test(url.pathname));
+}
+
 self.addEventListener('fetch', event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const clone = response.clone();
-        caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        if (isCacheable(event.request, response)) {
+          const clone = response.clone();
+          caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        }
         return response;
       })
       .catch(() => caches.match(event.request))
@@ -203,7 +220,7 @@ self.addEventListener('fetch', event => {
 });
 ```
 
-**Best for:** HTML documents and API responses where freshness matters.
+**Best for:** HTML documents and public API responses where freshness matters. Never cache per-user responses (for example `/api/me`) in a shared cache, and call `caches.delete('dynamic')` on logout.
 
 ### Stale-while-revalidate
 
@@ -214,8 +231,10 @@ self.addEventListener('fetch', event => {
   event.respondWith(
     caches.match(event.request).then(cached => {
       const fetchPromise = fetch(event.request).then(response => {
-        const clone = response.clone();
-        caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        if (isCacheable(event.request, response)) {  // same guard as network-first
+          const clone = response.clone();
+          caches.open('dynamic').then(cache => cache.put(event.request, clone));
+        }
         return response;
       });
       return cached || fetchPromise;
