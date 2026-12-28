@@ -177,7 +177,7 @@ gsap.from(split.chars, {
 const observerOptions = {
   root: null,
   rootMargin: '0px 0px -100px 0px',
-  threshold: 0.1
+  threshold: 0  // 0, not 0.1: very tall elements may never be 10% visible
 };
 
 const revealOnScroll = (entries, observer) => {
