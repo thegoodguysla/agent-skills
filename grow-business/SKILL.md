@@ -10,7 +10,7 @@ metadata:
 
 # Grow a Business
 
-You already have the hard part: a product people pay for. Revenue is real but lumpy — a good month came from a conference you happened to attend or a referral that happened to land, and none of it repeats on demand. This journey turns that traction into a repeatable growth engine across nine phases: a marketing map, an irresistible offer, an outbound motion, engineered word-of-mouth, persuasion on every surface, a mainstream go-to-market, a compounding network, one honest metric, and the discipline to hold price. It is interactive — the agent asks before every decision — and resumable, because every decision and asset is recorded in `docs/`. Install the whole stack at once with `npx skills add thegoodguysla/agent-skills --all --global`, or let each phase pull its skill on demand.
+You already have the hard part: a product people pay for. Revenue is real but lumpy — a good month came from a conference you happened to attend or a referral that happened to land, and none of it repeats on demand. This journey turns that traction into a repeatable growth engine across eleven phases: a marketing map, an irresistible offer, an outbound motion, engineered word-of-mouth, persuasion on every surface, a mainstream go-to-market, a compounding network, one honest metric, and the discipline to hold price. It is interactive — the agent asks before every decision — and resumable, because every decision and asset is recorded in `docs/`. Install the whole stack at once with `npx skills add thegoodguysla/agent-skills --all --global`, or let each phase pull its skill on demand.
 
 ## Core Principle
 
@@ -34,7 +34,7 @@ The offer comes before every channel on purpose: sending traffic to a weak offer
 | 10 | ai-visibility-report (TGG) | Do AI assistants recommend us, or a competitor? | Extends docs/METRICS.md |
 | 11 | competitive-intel (TGG) | Who are we really up against, by the data? | Extends docs/STRATEGY.md |
 
-Four of the nine phases write to MARKETING.md — the flagship this journey creates. OFFER.md, STRATEGY.md, METRICS.md, and CUSTOMER.md are extended, so files a prior create-business journey already owns are reused and augmented, never overwritten.
+Four of the eleven phases write to MARKETING.md — the flagship this journey creates. OFFER.md, STRATEGY.md, METRICS.md, and CUSTOMER.md are extended, so files a prior create-business journey already owns are reused and augmented, never overwritten.
 
 The tracker `docs/GROW-BUSINESS-PLAN.md` is private to this journey and never shared with another; it is the resume point that carries state across sessions.
 

@@ -99,8 +99,7 @@ This is the flow The Good Guys (https://thegoodguys.la) uses to build its own si
 
 When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
 
-- **Next in `create-website`:** `seo-geo-content`: Pages built to rank on Google and get quoted by AI assistants.
-- **Next in `create-website`:** `directory-blitz`: Dozens of directory listings in one sitting, from one fact kit.
+- **Next in `create-website`:** `steve-jobs-design-review`: Jobs-style design reviews: ruthless simplicity, focus, demo culture, binary verdicts.
 - **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
 - **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
 

@@ -23,8 +23,8 @@ Intake answers, date started, project specifics.
 | 8 | cro-methodology | pending | WEBSITE.md, EXPERIMENTS.md | |
 | 9 | scorecard-marketing | pending | WEBSITE.md, MARKETING.md | |
 | 10 | website-builder | pending | BRIEF.md, WEBSITE.md | |
-| 11 | seo-geo-content + directory-blitz | pending | AI-SEARCH.md | |
-| 12 | steve-jobs-design-review | pending | WEBSITE.md | |
+| 11 | steve-jobs-design-review | pending | WEBSITE.md | |
+| 12 | seo-geo-content + directory-blitz | pending | AI-SEARCH.md | |
 Statuses: pending · in-progress · awaiting-evidence · done · deferred: <reason> · skipped: <reason>
 
 ## Key Decisions
@@ -95,7 +95,7 @@ Character · Problem (external/internal/philosophical) · Guide · Plan · Call 
 
 ## docs/WEBSITE.md
 
-Created in Phase 2 (Sitemap, Page Briefs); Conversion Elements added in Phase 8, Lead Capture in Phase 9, Audit Findings in Phases 7 and 10.
+Created in Phase 2 (Sitemap, Page Briefs); Conversion Elements added in Phase 8, Lead Capture in Phase 9, Audit Findings in Phases 7 and 11.
 
 ```markdown
 # Website

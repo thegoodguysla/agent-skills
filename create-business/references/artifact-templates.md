@@ -4,7 +4,7 @@ Skeletons this metaskill creates in the user's `docs/` folder. Extend-only artif
 
 ## docs/CREATE-BUSINESS-PLAN.md (tracker)
 
-The Phase Status table is pre-filled with this journey's ten phases.
+The Phase Status table is pre-filled with this journey's eleven phases.
 
 ```markdown
 # Create a Business Plan

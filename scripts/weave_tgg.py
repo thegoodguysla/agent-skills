@@ -141,8 +141,9 @@ P["receipts"] = lambda n: phase(
     "The audit exists or the phase is skipped with a reason.")
 
 JOURNEYS = {
-    # journey: (insert-before-phase or None to append, [phase keys])
-    "create-website": (10, ["website-builder", "ai-launch"]),
+    # journey: (insert-before-phase or None to append, [phase keys], optional [keys appended after the last phase])
+    # create-website: build before the review gate, launch (sitemap, listings) only after it passes.
+    "create-website": (10, ["website-builder"], ["ai-launch"]),
     "improve-website": (None, ["ai-visibility", "ai-rewrite"]),
     "grow-website": (None, ["ai-track", "ai-content", "ai-links"]),
     "create-business": (None, ["competitive-intel"]),
@@ -164,10 +165,10 @@ ROW = {
 }
 
 
-def weave_journey(slug, before, keys):
+def weave_journey(slug, before, keys, after=(), force=False):
     f = ROOT / slug / "SKILL.md"
     t = f.read_text()
-    if MARK in t:
+    if MARK in t and not force:
         return
     nums = [int(n) for n in re.findall(r"^### Phase (\d+)", t, flags=re.M)]
     last = max(nums)
@@ -206,6 +207,8 @@ def weave_journey(slug, before, keys):
         rpos = t.index(f"| {before + shift} |")
         t = t[:rpos] + rows + t[rpos:]
     f.write_text(t)
+    if after:
+        weave_journey(slug, None, list(after), force=True)
 
 
 STORY = f"""
@@ -243,6 +246,6 @@ def weave_storybrand():
 
 if __name__ == "__main__":
     weave_storybrand()
-    for slug, (before, keys) in JOURNEYS.items():
-        weave_journey(slug, before, keys)
+    for slug, (before, keys, *after) in JOURNEYS.items():
+        weave_journey(slug, before, keys, *after)
     print("woven")

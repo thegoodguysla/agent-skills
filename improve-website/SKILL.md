@@ -11,7 +11,7 @@ metadata:
 # Improve a Website
 
 An interactive, resumable journey that turns a live-but-underperforming website into a ranked backlog of
-defensible fixes. Across eight phases it diagnoses why visitors don't convert, then fixes usability,
+defensible fixes. Across ten phases it diagnoses why visitors don't convert, then fixes usability,
 hierarchy, typography, message, speed, memory, and errors — asking you at each decision point and
 recording results in `docs/`. Each change is tied to a reason; the big ones ship as tests.
 

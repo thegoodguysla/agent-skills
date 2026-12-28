@@ -10,7 +10,7 @@ metadata:
 
 # Create a Website
 
-A blank page becomes a live, high-converting website through twelve phases run in one dependency-respecting order: message, then design, then conversion, then a brutal review. This journey is interactive — the agent asks before every decision and never designs before the message is settled — and resumable, because every decision and artifact lives in the project's `docs/` folder. You drive the phases; the constituent skills carry the method.
+A blank page becomes a live, high-converting website through twelve phases run in one dependency-respecting order: message, then design, then conversion, then a brutal review, then the launch. This journey is interactive — the agent asks before every decision and never designs before the message is settled — and resumable, because every decision and artifact lives in the project's `docs/` folder. You drive the phases; the constituent skills carry the method.
 
 ## Core Principle
 
@@ -30,8 +30,8 @@ A blank page becomes a live, high-converting website through twelve phases run i
 | 8 | cro-methodology | Why don't visitors convert, and what answers them? | Extends docs/WEBSITE.md, docs/EXPERIMENTS.md |
 | 9 | scorecard-marketing | How do we capture the not-ready-to-buy majority? | Extends docs/WEBSITE.md, docs/MARKETING.md |
 | 10 | website-builder (TGG) | How do we build it so it looks agency-made and works everywhere? | Creates docs/BRIEF.md; extends docs/WEBSITE.md |
-| 11 | seo-geo-content + directory-blitz (TGG) | Will Google and AI assistants find and quote it? | Creates docs/AI-SEARCH.md |
-| 12 | steve-jobs-design-review | Is it insanely great, or not done? | Extends docs/WEBSITE.md — GATE |
+| 11 | steve-jobs-design-review | Is it insanely great, or not done? | Extends docs/WEBSITE.md — GATE |
+| 12 | seo-geo-content + directory-blitz (TGG) | Will Google and AI assistants find and quote it? | Creates docs/AI-SEARCH.md |
 
 ## Operating Rules
 
@@ -202,21 +202,7 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Done when:** Every launch page is built in the real stack, Playwright passes at three widths with no console errors, and reduced-motion mode works.
 
-### Phase 11 — Launch so Google and AI assistants can find you (seo-geo-content + directory-blitz) <!-- tgg-layer -->
-
-**Purpose:** Make the new site the answer when buyers ask Google, ChatGPT or Perplexity about your category.
-
-**Brief (fallback):** Each page: title and H1 in the buyer's words, a 40 to 60 word answer block, schema, sitemap, AI crawlers allowed, llms.txt. Then list the business on the directories AI engines cite, from one consistent fact kit.
-
-**Invoke:** Use `ai-prompt-research` for the buyer questions, `seo-geo-content` for each page's answer block and schema, and `directory-blitz` for the first listing batch.
-
-**Decide with the user:** Which 8 to 12 buyer questions do we track? Approve the fact kit and the first directory batch.
-
-**Artifact:** Create docs/AI-SEARCH.md with `## Tracked Prompts`, `## Page Map` and `## Listings`. Update the tracker.
-
-**Done when:** Every launch page has an answer block and schema, the sitemap is submitted, and the first directory batch is live or submitted.
-
-### Phase 12 — Hold it to an insanely-great bar (steve-jobs-design-review) — GATE
+### Phase 11 — Hold it to an insanely-great bar (steve-jobs-design-review) — GATE
 
 **Purpose:** Subject the finished site to one brutal, honest review before a single visitor sees it.
 
@@ -230,6 +216,19 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Done when:** the verdict is INSANELY GREAT (not "pretty good"), the cut list is applied, the back of the fence is checked, and blocking fixes are closed — only then does the site launch.
 
+### Phase 12 — Launch so Google and AI assistants can find you (seo-geo-content + directory-blitz) <!-- tgg-layer -->
+
+**Purpose:** Make the new site the answer when buyers ask Google, ChatGPT or Perplexity about your category.
+
+**Brief (fallback):** Each page: title and H1 in the buyer's words, a 40 to 60 word answer block, schema, sitemap, AI crawlers allowed, llms.txt. Then list the business on the directories AI engines cite, from one consistent fact kit.
+
+**Invoke:** Use `ai-prompt-research` for the buyer questions, `seo-geo-content` for each page's answer block and schema, and `directory-blitz` for the first listing batch.
+
+**Decide with the user:** Which 8 to 12 buyer questions do we track? Approve the fact kit and the first directory batch.
+
+**Artifact:** Create docs/AI-SEARCH.md with `## Tracked Prompts`, `## Page Map` and `## Listings`. Update the tracker.
+
+**Done when:** Every launch page has an answer block and schema, the sitemap is submitted, and the first directory batch is live or submitted.
 ## Optional Phases
 
 | Skill | Add when | Artifact |

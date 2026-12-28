@@ -266,6 +266,8 @@ This skill is based on documented accounts of Steve Jobs' product and design rev
 
 When this skill's work is done, close with **one** recommended next step and a one-line reason tied to what the user just finished. Don't list every option.
 
+- **Next in `create-website`:** `seo-geo-content`: Pages built to rank on Google and get quoted by AI assistants.
+- **Next in `create-website`:** `directory-blitz`: Dozens of directory listings in one sitting, from one fact kit.
 - **Run the whole path:** `create-website`: Guided journey: blank page → high-converting website.
 - **Goal changed, or not sure:** `start-here` reads the project's docs/ and picks the right skill.
 
