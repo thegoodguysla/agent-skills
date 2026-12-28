@@ -229,7 +229,7 @@ ALTER TABLE users RENAME COLUMN name TO full_name;
 | 4. Switch | No schema change | Reads and writes only `full_name` |
 | 5. Contract | `ALTER TABLE users DROP COLUMN name;` | Only uses `full_name` |
 
-Each step is a separate deployment. Steps 1 to 4 can be rolled back; step 5 (DROP COLUMN) cannot, so take it only after step 4 has run cleanly in production and you have a backup.
+Each step is a separate deployment. Steps 1 to 3 can be rolled back freely. Step 4 can only be rolled back to step 3 code: before going further back, reverse-sync `full_name` into `name` while dual-writing again, and never re-run the step 2 backfill after step 4 (it would overwrite newer `full_name` values). Step 5 (DROP COLUMN) cannot be rolled back, so take it only after step 4 has run cleanly in production and you have a backup.
 
 ### Example: Adding a NOT NULL Column
 

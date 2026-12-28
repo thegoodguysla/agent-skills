@@ -105,6 +105,16 @@ When you have multiple copies of the same customer, changing the phone number on
 ### Example
 
 ```javascript
+// Reference objects are created from an id
+class Customer {
+  constructor(id) { this.id = id; }
+}
+
+// Order stores the instance it is given (no copying)
+class Order {
+  constructor(customer) { this.customer = customer; }
+}
+
 // Registry pattern:
 class CustomerRepository {
   constructor() {

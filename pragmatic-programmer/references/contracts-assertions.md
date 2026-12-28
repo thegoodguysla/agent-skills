@@ -51,12 +51,13 @@ A precondition defines what must be true when a function is called. It is the **
 **Python:**
 ```python
 def transfer_funds(from_account, to_account, amount):
-    # Preconditions
-    assert amount > 0, f"Transfer amount must be positive, got {amount}"
-    assert from_account.balance >= amount, (
-        f"Insufficient funds: balance={from_account.balance}, amount={amount}"
-    )
-    assert from_account.id != to_account.id, "Cannot transfer to same account"
+    # Preconditions on caller input: raise, never assert (python -O strips asserts)
+    if not amount > 0:  # also rejects NaN
+        raise ValueError(f"Transfer amount must be positive, got {amount}")
+    if from_account.balance < amount:
+        raise ValueError(f"Insufficient funds: balance={from_account.balance}, amount={amount}")
+    if from_account.id == to_account.id:
+        raise ValueError("Cannot transfer to same account")
 
     # Implementation
     from_account.balance -= amount
@@ -158,26 +159,28 @@ An invariant is a condition that must be true for every instance of a class at a
 ```python
 class BankAccount:
     def __init__(self, owner: str, initial_balance: float = 0):
-        assert initial_balance >= 0, "Initial balance cannot be negative"
+        if initial_balance < 0:
+            raise ValueError("Initial balance cannot be negative")
         self.owner = owner
         self._balance = initial_balance
         self._check_invariant()
 
     def _check_invariant(self):
-        """Class invariant: balance is never negative."""
+        """Class invariant: balance is never negative. An internal check, so assert is fine
+        here; caller input is validated with exceptions because python -O strips asserts."""
         assert self._balance >= 0, (
             f"Invariant violated: balance={self._balance} for account {self.owner}"
         )
 
     def deposit(self, amount: float):
-        assert amount > 0, f"Deposit must be positive: {amount}"  # precondition
+        if not amount > 0:  # precondition on caller input: raise, not assert
+            raise ValueError(f"Deposit must be positive: {amount}")
         self._balance += amount
         self._check_invariant()
 
     def withdraw(self, amount: float):
-        assert 0 < amount <= self._balance, (  # precondition
-            f"Invalid withdrawal: amount={amount}, balance={self._balance}"
-        )
+        if not 0 < amount <= self._balance:  # precondition: raise, not assert
+            raise ValueError(f"Invalid withdrawal: amount={amount}, balance={self._balance}")
         self._balance -= amount
         self._check_invariant()
 

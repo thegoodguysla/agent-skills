@@ -116,7 +116,7 @@ A polished entrance with a hostile exit reveals the company's actual values — 
 ## Running the end-to-end audit
 
 1. Build the touchpoint map (owner / designed? / consistency / quality per touchpoint).
-2. Cold-walk the *entire journey* as a new customer, including buying with a real card and later cancelling. Note every seam.
+2. Cold-walk the *entire journey* as a new customer, including checkout and cancellation, using a sandbox or test-mode checkout and a disposable account. Make a real purchase or cancel a live account only after the user explicitly approves it. Note every seam.
 3. Grade each touchpoint against the hero bar — the quality of your best screen. Not "fine for an invoice"; one bar.
 4. For each below-bar touchpoint: assign an owner, add to the fix list with specificity (what, where, why, fix direction).
 5. Re-run quarterly; the map is never done because the journey keeps growing new surfaces.

@@ -13,7 +13,7 @@ Share of AI Answer = (samples where the brand is mentioned as a recommendation o
 The headline Share of AI Answer is unweighted (the formula above), so every report gives one number. Position is reported beside it, not inside it: note for each mention whether the brand was named first or singly, or listed among 5+ options. Absent = zero. "Mentioned negatively" is reported separately and never buried.
 
 ## Data layers and what each proves
-1. Mention data (`llm_ment_search`, real logged Q&As with ai_search_volume): proves DEMAND (people ask this, at volume) and PRESENCE (who appears today).
+1. Mention data (`llm_ment_search`: questions with AI answers and DataForSEO's ai_search_volume estimate): indicates DEMAND (an estimate of how often this is asked) and shows PRESENCE (who appears today). Never call these logged user chats.
 2. Live samples (`llm_response`): proves the CURRENT answer for the client's exact buying prompts.
 3. Citation map (sources across both layers): proves the MECHANISM (models recommend whoever the cited sources recommend).
 
