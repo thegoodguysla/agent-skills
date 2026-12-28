@@ -117,8 +117,8 @@ Users must be able to perceive content.
 
 | Content Type | Minimum Ratio | Tool |
 |--------------|---------------|------|
-| Normal text (<18px) | 4.5:1 | WebAIM Contrast Checker |
-| Large text (≥18px or ≥14px bold) | 3:1 | |
+| Normal text (below the large-text size) | 4.5:1 | WebAIM Contrast Checker |
+| Large text (≥18pt / 24px, or ≥14pt / about 18.7px bold) | 3:1 | |
 | UI components & graphics | 3:1 | |
 
 **Common contrast fixes:**

@@ -250,11 +250,11 @@ FEATURE-RICH
 └── Heavier than Lenis
 
 INSTALLATION
-npm install locomotive-scroll
+npm install locomotive-scroll@4   # this sample uses the v4 API; v5 is a Lenis-based rewrite
 ```
 
 ```javascript
-import LocomotiveScroll from 'locomotive-scroll';
+import LocomotiveScroll from 'locomotive-scroll';  // locomotive-scroll@4
 
 const scroll = new LocomotiveScroll({
   el: document.querySelector('[data-scroll-container]'),

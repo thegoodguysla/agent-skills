@@ -296,6 +296,10 @@ person.courses = [];                   // replaces internal state
 **After:**
 ```javascript
 class Person {
+  constructor() {
+    this._courses = [];
+  }
+
   get courses() {
     return [...this._courses]; // return a copy
   }

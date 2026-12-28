@@ -120,9 +120,8 @@ function calculateCategoryScores(answers, questions) {
 
   // Convert to percentages
   Object.keys(categories).forEach(cat => {
-    categories[cat].percentage = Math.round(
-      (categories[cat].total / categories[cat].max) * 100
-    );
+    const { total, max } = categories[cat];
+    categories[cat].percentage = max > 0 ? Math.round((total / max) * 100) : 0;  // no NaN for unscored categories
   });
 
   return categories;
@@ -167,9 +166,13 @@ function calculateWeightedScore(answers, questions) {
 Map scores to meaningful tiers.
 
 ```javascript
+// Use the same cutoffs everywhere (tiers, result copy, emails) so a score never
+// gets one tier's label and another tier's advice
+const TIER_CUTOFFS = { high: 70, medium: 40 };
+
 function getTier(score) {
-  if (score >= 80) return { name: 'Advanced', level: 3 };
-  if (score >= 50) return { name: 'Intermediate', level: 2 };
+  if (score >= TIER_CUTOFFS.high) return { name: 'Advanced', level: 3 };
+  if (score >= TIER_CUTOFFS.medium) return { name: 'Intermediate', level: 2 };
   return { name: 'Beginner', level: 1 };
 }
 
@@ -275,8 +278,9 @@ const resultContent = {
 };
 
 // One helper returns the content key ('low' | 'medium' | 'high') for a 0-100 score
+// (TIER_CUTOFFS is defined under Tier Assignment above)
 function contentLevel(percentage) {
-  return percentage < 40 ? 'low' : percentage < 70 ? 'medium' : 'high';
+  return percentage < TIER_CUTOFFS.medium ? 'low' : percentage < TIER_CUTOFFS.high ? 'medium' : 'high';
 }
 
 function getResultContent(scores) {

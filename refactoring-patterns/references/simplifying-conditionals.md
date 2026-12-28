@@ -240,6 +240,10 @@ class Bird:
 **After:**
 ```python
 class Bird:
+    def __init__(self, voltage=0, coconut_count=0):
+        self.voltage = voltage
+        self.coconut_count = coconut_count
+
     def speed(self):
         raise NotImplementedError
 

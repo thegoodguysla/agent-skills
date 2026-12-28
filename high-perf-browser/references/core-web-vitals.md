@@ -151,8 +151,10 @@ async function processAllItems(items) {
 **Defer non-urgent work:**
 
 ```javascript
-// Use requestIdleCallback for work that does not need to happen immediately
-requestIdleCallback(() => {
+// Use requestIdleCallback for work that does not need to happen immediately.
+// Safari does not ship it by default, so fall back to a short timeout.
+const idle = window.requestIdleCallback ?? (cb => setTimeout(cb, 1));
+idle(() => {
   analytics.track('page_view');
   prefetchNextPage();
 });

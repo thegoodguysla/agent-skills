@@ -113,7 +113,7 @@ See [references/advanced-patterns.md](references/advanced-patterns.md) when desi
 - Each color needs 5-9 shades from near-white to near-black (50-900); darkest is not pure black — use `#111827`, not `#000000`
 - Pure grays look lifeless — tint them (cool UI: blue like `#64748b`; warm UI: yellow/brown like `#78716c`)
 - HSL: lighter = raise lightness, lower saturation, hue toward 60°; darker = the reverse, hue toward 0°/240°
-- Contrast minimums: 4.5:1 body text, 3:1 large text (18px+); use `#374151` (gray-700) on white, not lighter grays
+- Contrast minimums: 4.5:1 body text, 3:1 large text (24px+, or about 18.7px+ bold); use `#374151` (gray-700) on white, not lighter grays
 
 **Product applications:**
 

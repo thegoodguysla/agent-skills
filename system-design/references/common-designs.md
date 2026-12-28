@@ -233,7 +233,7 @@ Brief overviews of frequently encountered system designs. Each section covers th
 - **5-bit datacenter ID:** Up to 32 datacenters
 - **5-bit machine ID:** Up to 32 machines per datacenter
 - **12-bit sequence:** Up to 4,096 IDs per millisecond per machine
-- **Total capacity:** 4,096 x 32 x 32 = ~4 million IDs/second system-wide
+- **Total capacity:** 4,096 x 32 x 32 = ~4 million IDs per millisecond system-wide (~4 billion per second)
 
 ### Design Decisions
 - **Clock sync:** Use NTP; if clock goes backward, wait or reject (never generate duplicate)
