@@ -64,8 +64,11 @@ public class DeviceController {
     }
 
     private void tryToShutDown() throws DeviceShutDownError {
-        DeviceHandle handle = getHandle(DEV1);
+        DeviceHandle handle = getHandle(DEV1);  // throws DeviceShutDownError on an invalid handle
         DeviceRecord record = retrieveDeviceRecord(handle);
+        if (record.getStatus() == DEVICE_SUSPENDED) {
+            throw new DeviceShutDownError("Device suspended. Unable to shut down.");
+        }
         pauseDevice(handle);
         clearDeviceWorkQueue(handle);
         closeDevice(handle);

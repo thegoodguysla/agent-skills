@@ -145,9 +145,15 @@ gsap.from(split.chars, {
   ease: "expo.out",
   stagger: 0.02
 });
+```
 
-// CSS approach (manual splitting)
+```css
+/* CSS approach (manual splitting) */
 /* HTML: <span class="char">H</span><span class="char">e</span>... */
+@keyframes charReveal {
+  to { opacity: 1; transform: none; }
+}
+
 .char {
   display: inline-block;
   opacity: 0;
@@ -452,6 +458,7 @@ document.querySelectorAll('.magnetic-btn').forEach(btn => {
     transparent 50%
   );
   opacity: 0;
+  pointer-events: none;  /* never block clicks on links inside the card */
   transition: opacity 0.3s;
 }
 

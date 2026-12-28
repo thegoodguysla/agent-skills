@@ -75,9 +75,11 @@ Sometimes a simple number is better:
   fill: var(--primary-dark);
 }
 
-/* Spacing */
-.bar-gap: 8px;
-.bar-width: 32px;
+/* Spacing (custom properties; `.bar-gap: 8px` is invalid and breaks the next rule) */
+:root {
+  --bar-gap: 8px;
+  --bar-width: 32px;
+}
 ```
 
 ---

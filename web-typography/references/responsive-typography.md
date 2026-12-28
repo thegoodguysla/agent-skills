@@ -185,7 +185,8 @@ p {
 /* Fluid approach - ties line-height to container width */
 .prose {
   /* Wider = more line height */
-  line-height: calc(1.5 + 0.2 * (100vw - 320px) / (1200 - 320));
+  /* 1.5em at 320px wide, rising to 1.7em at 1200px (a unitless number plus a length is invalid CSS) */
+  line-height: clamp(1.5em, 1.427em + 0.364vw, 1.7em);
 }
 ```
 

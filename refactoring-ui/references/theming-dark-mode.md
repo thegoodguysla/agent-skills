@@ -192,11 +192,19 @@ body {
 ```
 
 ```css
+/* Set every variable in both themes, or a forced theme can pair dark text with a dark background */
 [data-theme="light"] {
   --bg: #ffffff;
+  --text: #18181b;
 }
 [data-theme="dark"] {
   --bg: #18181b;
+  --text: #fafafa;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
 }
 ```
 

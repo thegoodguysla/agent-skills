@@ -217,6 +217,7 @@ const lenis = new Lenis({
   infinite: false,
 });
 
+// Option A: no GSAP. Drive Lenis from its own requestAnimationFrame loop.
 function raf(time) {
   lenis.raf(time);
   requestAnimationFrame(raf);
@@ -224,7 +225,8 @@ function raf(time) {
 
 requestAnimationFrame(raf);
 
-// GSAP integration
+// Option B: with GSAP. Use ONLY gsap.ticker (drop the rAF loop above):
+// two drivers with different time origins make scrolling stall and jump.
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
