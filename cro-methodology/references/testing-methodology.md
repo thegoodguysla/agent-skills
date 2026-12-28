@@ -82,7 +82,7 @@ For 2 variants with 5% conversion: 10,000-20,000 visitors needed
 ```
 Combinations = (Options for Element 1) × (Options for Element 2) × ...
 Example: 3 headlines × 3 images × 2 CTAs = 18 combinations
-Each combination needs 250+ conversions = 90,000+ conversions total
+Each combination needs 250+ conversions = 4,500+ conversions total (90,000+ visitors at 5% conversion)
 ```
 
 **Recommendation:** Start with A/B tests. Only move to MVT when you have:

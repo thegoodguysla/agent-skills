@@ -296,7 +296,7 @@ Now you have their real concern.
 
 ## 15. Ackerman Bargaining Method
 
-Step-by-step monetary negotiation system:
+Step-by-step monetary negotiation system. The steps below are for the party paying (buyer, employer). If you are selling or are the candidate, mirror them: open about 35% above target, then step down to about 115%, 105% and 100%.
 
 | Step | Action | Rationale |
 |------|--------|-----------|

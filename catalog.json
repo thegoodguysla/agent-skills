@@ -355,7 +355,7 @@
       "origin": "framework",
       "tggLayer": false,
       "tagline": "Foundational design principles: affordances, signifiers, feedback",
-      "basedOn": "[Don Norman](https://x.com/jabornik)'s [*\"The Design of Everyday Things\"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654)",
+      "basedOn": "Don Norman's [*\"The Design of Everyday Things\"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654)",
       "basedOnPlain": "Don Norman's The Design of Everyday Things",
       "description": "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\", \"affordance\", \"error prevention\", \"discoverability\", \"human-centered design\", \"mental model\", \"mapping\", \"seven stages of action\", \"users keep making mistakes\", \"this is unintuitive\", or \"people cant figure out how to use it\". Also trigger when reducing product complexity or feature creep. Covers the gulfs of execution and evaluation. For usability scoring, see ux-heuristics. For iOS-specific patterns, see ios-hig-design."
     },
@@ -540,7 +540,7 @@
       "origin": "framework",
       "tggLayer": false,
       "tagline": "Habit-forming product design",
-      "basedOn": "[Nir Eyal](https://x.com/naboreeyal)'s [*\"Hooked\"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788)",
+      "basedOn": "Nir Eyal's [*\"Hooked\"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788)",
       "basedOnPlain": "Nir Eyal's Hooked",
       "description": "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users arent coming back\", \"habit formation\", \"engagement loops\", \"habit zone\", or \"the manipulation matrix\". Also trigger when designing notification or re-engagement strategies, building streaks or progress systems, or analyzing why users stop after signup. Covers ethics evaluation and onboarding for habits. For friction reduction and B=MAP, see improve-retention. For viral sharing, see contagious."
     },
@@ -653,7 +653,7 @@
       "origin": "framework",
       "tggLayer": false,
       "tagline": "Empowered product teams with discovery and delivery dual-track",
-      "basedOn": "[Marty Cagan](https://x.com/caborez)'s [*\"Inspired\"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507)",
+      "basedOn": "Marty Cagan's [*\"Inspired\"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507)",
       "basedOnPlain": "Marty Cagan's Inspired",
       "description": "Build empowered product teams using discovery and delivery dual-track. Use when the user mentions \"product discovery\", \"empowered teams\", \"feature factory\", \"opportunity assessment\", \"product vision\", \"product strategy\", \"what should we build\", or \"our roadmap is just a feature list\". Also trigger when restructuring teams away from output-driven models, or deciding what to build next based on outcomes. Covers discovery techniques, team structure, opportunity assessment, vision/strategy, and continuous delivery. For customer interviews, see mom-test. For ongoing discovery systems, see continuous-discovery."
     },
@@ -943,7 +943,7 @@
       "origin": "framework",
       "tggLayer": true,
       "tagline": "Clear brand messaging using story structure",
-      "basedOn": "[Donald Miller](https://x.com/donlonemiller)'s [*\"Building a StoryBrand\"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329)",
+      "basedOn": "Donald Miller's [*\"Building a StoryBrand\"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329)",
       "basedOnPlain": "Donald Miller's Building a StoryBrand",
       "description": "Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions \"brand message\", \"website copy\", \"elevator pitch\", \"one-liner\", \"brand script\", \"StoryBrand framework\", \"customer as hero\", or \"my messaging isnt resonating\". Also trigger when rewriting homepage copy, crafting email nurture sequences, or creating consistent messaging across sales and marketing collateral. Covers landing page copy, marketing collateral, and consistent communication. For memorable messaging, see made-to-stick. For product positioning, see obviously-awesome."
     },
@@ -955,7 +955,7 @@
       "origin": "framework",
       "tggLayer": false,
       "tagline": "Scalable distributed systems: load balancing, caching, database scaling",
-      "basedOn": "[Alex Xu](https://x.com/aleaborysov)'s [*\"System Design Interview\"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)",
+      "basedOn": "Alex Xu's [*\"System Design Interview\"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF)",
       "basedOnPlain": "Alex Xu's System Design Interview",
       "description": "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"system design\", \"scale this\", \"high availability\", \"rate limiter\", \"design a URL shortener\", \"design Twitter\", \"design Uber\", \"design a news feed\", \"system design interview\", \"capacity planning\", or \"distributed architecture\". Also trigger when estimating infrastructure requirements, choosing between microservices and monoliths, or designing for millions of concurrent users. Covers common system designs (TinyURL, feeds, chat) and back-of-the-envelope estimation. For data fundamentals, see ddia-systems. For resilience, see release-it."
     },

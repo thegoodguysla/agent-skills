@@ -119,7 +119,7 @@ Opportunities Needed ÷ SDR Conversion = Prospects Needed
 Prospects Needed ÷ Response Rate = Emails Needed
 ```
 
-**Example:** $1M ARR ÷ $20K deals = 50 deals; ÷ 25% win rate = 200 opportunities; at 10% response rate and 10% response-to-qualified conversion = 20,000 emails ≈ 2-3 SDRs (each sends 300-500/month).
+**Example:** $1M ARR ÷ $20K deals = 50 deals; ÷ 25% win rate = 200 opportunities; at 10% response rate and 10% response-to-qualified conversion = 20,000 emails a year ≈ 4-6 SDRs (each sends 300-500/month, 3,600-6,000 a year).
 
 | Metric | Benchmark |
 |--------|-----------|

@@ -93,7 +93,7 @@ Messages people remember, repeat and act on.
 | [obviously-awesome](https://thegoodguys.la/skills/obviously-awesome) | Product positioning: competitive alternatives, unique value, target customers, market category | [April Dunford](https://x.com/aprildunford)'s [*"Obviously Awesome"*](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005) |
 | [one-page-marketing](https://thegoodguys.la/skills/one-page-marketing) | End-to-end marketing plan: 9-square grid from prospect to raving fan | [Allan Dib](https://x.com/successwise)'s [*"The 1-Page Marketing Plan"*](https://www.amazon.com/1-Page-Marketing-Plan-Customers-Money/dp/1989025013) |
 | [scorecard-marketing](https://thegoodguys.la/skills/scorecard-marketing) | Quiz/assessment funnel lead generation | [Daniel Priestley](https://x.com/DanielPriestley)'s [*"Scorecard Marketing"*](https://www.amazon.com/Scorecard-Marketing-four-step-playbook-getting/dp/1781337195) |
-| [storybrand-messaging](https://thegoodguys.la/skills/storybrand-messaging) (+TGG layer) | Clear brand messaging using story structure | [Donald Miller](https://x.com/donlonemiller)'s [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329) |
+| [storybrand-messaging](https://thegoodguys.la/skills/storybrand-messaging) (+TGG layer) | Clear brand messaging using story structure | Donald Miller's [*"Building a StoryBrand"*](https://www.amazon.com/Building-StoryBrand-Clarify-Message-Customers/dp/0718033329) |
 
 ## Sales
 
@@ -114,7 +114,7 @@ Interfaces and websites that look agency-made and feel effortless.
 
 | Skill | What it does | Based on |
 |---|---|---|
-| [design-everyday-things](https://thegoodguys.la/skills/design-everyday-things) | Foundational design principles: affordances, signifiers, feedback | [Don Norman](https://x.com/jabornik)'s [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654) |
+| [design-everyday-things](https://thegoodguys.la/skills/design-everyday-things) | Foundational design principles: affordances, signifiers, feedback | Don Norman's [*"The Design of Everyday Things"*](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654) |
 | [ios-hig-design](https://thegoodguys.la/skills/ios-hig-design) | Native iOS app design guidelines | [Apple](https://x.com/Apple)'s [*Human Interface Guidelines*](https://developer.apple.com/design/human-interface-guidelines/) |
 | [lean-ux](https://thegoodguys.la/skills/lean-ux) | Hypothesis-driven UX design with rapid experiments | [Jeff Gothelf](https://x.com/jboogie)'s [*"Lean UX"*](https://www.amazon.com/Lean-UX-Applying-Principles-Experience/dp/1098116305) |
 | [microinteractions](https://thegoodguys.la/skills/microinteractions) | Design triggers, rules, feedback, loops and modes for interaction polish | [Dan Saffer](https://x.com/odannyboy)'s [*"Microinteractions"*](https://www.amazon.com/Microinteractions-Full-Color-Designing-Details/dp/1491945923) |
@@ -134,9 +134,9 @@ Find the job, test the idea, build what sticks.
 | [37signals-way](https://thegoodguys.la/skills/37signals-way) | Build less, shape work, ship in six-week cycles with small autonomous teams | [Jason Fried](https://x.com/jasonfried) & [DHH](https://x.com/dhh)'s [*"Getting Real"*](https://www.amazon.com/Getting-Real-Smarter-Successful-Application/dp/0578012812), [*"Rework"*](https://www.amazon.com/Rework-Jason-Fried/dp/0307463745) & [Ryan Singer](https://x.com/rjs)'s [*"Shape Up"*](https://basecamp.com/shapeup) |
 | [continuous-discovery](https://thegoodguys.la/skills/continuous-discovery) | Weekly customer touchpoints using Opportunity Solution Trees | [Teresa Torres](https://x.com/ttorres)'s [*"Continuous Discovery Habits"*](https://www.amazon.com/Continuous-Discovery-Habits-Discover-Products/dp/1736633309) |
 | [design-sprint](https://thegoodguys.la/skills/design-sprint) | 5-day process for validating ideas through prototyping and testing | [Jake Knapp](https://x.com/jakek)'s [*"Sprint"*](https://www.amazon.com/Sprint-Solve-Problems-Test-Ideas/dp/150112174X) |
-| [hooked-ux](https://thegoodguys.la/skills/hooked-ux) | Habit-forming product design | [Nir Eyal](https://x.com/naboreeyal)'s [*"Hooked"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788) |
+| [hooked-ux](https://thegoodguys.la/skills/hooked-ux) | Habit-forming product design | Nir Eyal's [*"Hooked"*](https://www.amazon.com/Hooked-How-Build-Habit-Forming-Products/dp/1591847788) |
 | [improve-retention](https://thegoodguys.la/skills/improve-retention) | Behavior design for user retention using B=MAP | [BJ Fogg](https://x.com/bjfogg)'s [*"Tiny Habits"*](https://www.amazon.com/Tiny-Habits-Small-Changes-Everything/dp/0358003326) |
-| [inspired-product](https://thegoodguys.la/skills/inspired-product) | Empowered product teams with discovery and delivery dual-track | [Marty Cagan](https://x.com/caborez)'s [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507) |
+| [inspired-product](https://thegoodguys.la/skills/inspired-product) | Empowered product teams with discovery and delivery dual-track | Marty Cagan's [*"Inspired"*](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507) |
 | [jobs-to-be-done](https://thegoodguys.la/skills/jobs-to-be-done) | JTBD framework for product innovation | [Clayton Christensen](https://x.com/claychristensen)'s [*"Competing Against Luck"*](https://www.amazon.com/Competing-Against-Luck-Innovation-Customer/dp/0062435612) |
 | [lean-analytics](https://thegoodguys.la/skills/lean-analytics) | One Metric That Matters, metrics by business model and stage, benchmarks | [Alistair Croll](https://x.com/acroll) & [Ben Yoskovitz](https://x.com/byosko)'s [*"Lean Analytics"*](https://www.amazon.com/Lean-Analytics-Better-Startup-Faster/dp/1449335675) |
 | [lean-startup](https://thegoodguys.la/skills/lean-startup) | Build-Measure-Learn methodology for startups and new products | [Eric Ries](https://x.com/ericries)'s [*"The Lean Startup"*](https://www.amazon.com/Lean-Startup-Entrepreneurs-Continuous-Innovation/dp/0307887898) |
@@ -193,7 +193,7 @@ Systems that scale, survive production and stay fast.
 | [domain-driven-design](https://thegoodguys.la/skills/domain-driven-design) | Model software around business domains with bounded contexts and aggregates | [Eric Evans](https://x.com/ericevans0)'s [*"Domain-Driven Design"*](https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215) |
 | [high-perf-browser](https://thegoodguys.la/skills/high-perf-browser) | Web performance: network protocols, resource loading, browser rendering | [Ilya Grigorik](https://x.com/igrigorik)'s [*"High Performance Browser Networking"*](https://www.amazon.com/High-Performance-Browser-Networking-performance/dp/1449344763) |
 | [release-it](https://thegoodguys.la/skills/release-it) | Production-ready systems: circuit breakers, bulkheads, timeouts, retry logic | [Michael Nygard](https://x.com/mtnygard)'s [*"Release It!"*](https://www.amazon.com/Release-Design-Deploy-Production-Ready-Software/dp/1680502395) |
-| [system-design](https://thegoodguys.la/skills/system-design) | Scalable distributed systems: load balancing, caching, database scaling | [Alex Xu](https://x.com/aleaborysov)'s [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) |
+| [system-design](https://thegoodguys.la/skills/system-design) | Scalable distributed systems: load balancing, caching, database scaling | Alex Xu's [*"System Design Interview"*](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) |
 
 ## Work with us
 

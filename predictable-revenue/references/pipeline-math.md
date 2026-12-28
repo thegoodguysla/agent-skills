@@ -160,7 +160,7 @@ Never rely on a single forecast. Build three scenarios to bracket your expectati
 | Average deal size | $20K | $25K | $30K |
 | SDR ramp time | 4 months | 3 months | 2 months |
 
-### Scenario Output (Goal: $2M ARR, 4 SDRs)
+### Scenario Output (Goal: $2M ARR, 8 SDRs at 6,000 emails a year each)
 
 | Metric | Conservative | Realistic | Optimistic |
 |--------|-------------|-----------|------------|
@@ -175,7 +175,7 @@ This example shows how small improvements in each conversion rate compound into 
 
 ### How to Use Scenarios
 
-1. **Plan headcount to the conservative scenario** so you do not over-hire.
+1. **Plan headcount to the conservative scenario** so you do not under-hire.
 2. **Set quotas to the realistic scenario** so targets feel achievable.
 3. **Share the optimistic scenario to motivate** and show what excellent execution produces.
 4. **Update scenarios monthly** as you gather actual conversion data.

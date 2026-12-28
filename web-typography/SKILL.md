@@ -266,7 +266,7 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
 |---------|-------------|-----|
 | Text feels cramped | Tight line height fatigues readers | Increase line-height to 1.6+; add paragraph spacing |
 | Lines too long | Beyond 75 chars the eye loses the return sweep | `max-width: 65ch` on text containers |
-| Headings look disconnected | Excess space above breaks association with content | Reduce space above heading; keep space below |
+| Headings look disconnected | Equal or extra space below detaches the heading from its section | Put more space above the heading than below it (e.g. `margin: 1.5em 0 0.5em`) |
 | Text looks blurry | Font-smoothing or subpixel rendering issues | Check font-smoothing; try different weight; increase size |
 | Fonts loading slowly | Unoptimized files block rendering | Subset; `font-display: swap`; preload critical fonts |
 | Body text too small | Phones held farther than assumed; strains older eyes | Increase to 18px; test at real distance |

@@ -315,9 +315,13 @@ Results appear in Spotlight:
 Respect user's Focus mode:
 
 ```swift
-UNUserNotificationCenter.current().getNotificationSettings { settings in
-    if settings.notificationCenterSetting == .disabled {
-        // User has notifications silenced
+import Intents
+
+// Needs the Communication Notifications capability and the user's permission.
+INFocusStatusCenter.default.requestAuthorization { status in
+    guard status == .authorized else { return }
+    if INFocusStatusCenter.default.focusStatus.isFocused == true {
+        // A Focus is on: hold non-urgent notifications
     }
 }
 ```

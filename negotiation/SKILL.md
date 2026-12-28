@@ -187,7 +187,8 @@ For the three types of Yes (counterfeit, confirmation, commitment) and the Rule 
 **Why it works:** Decreasing increments signal you're approaching your limit, and precise numbers ($47,235 vs $47,000) feel calculated and final. The closing non-monetary gift signals generosity at the limit, making it psychologically harder to ask for more.
 
 **Key insights:**
-- Set your target price first, then open at 65% and raise in decreasing increments: 85% -> 95% -> 100%
+- When you are the one paying: set your target price first, then open at 65% and raise in decreasing increments: 85% -> 95% -> 100%
+- When you are selling or are the candidate: mirror it. Open above your target (about 135%), then come down in shrinking steps (115% -> 105% -> 100%)
 - Use precise, non-round numbers on the final offer ($10,230 not $10,000)
 - Attach a non-monetary bonus to the final offer ("...and I'll include X")
 - Never make a concession without getting something in return
@@ -196,7 +197,8 @@ For the three types of Yes (counterfeit, confirmation, commitment) and the Rule 
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| **Salary negotiation** | Structure counter-offers systematically | Target $120K: open at $78K, move to $102K, $114K, final $120,350 + extra PTO |
+| **Salary negotiation (candidate)** | Structure counter-offers systematically, mirrored for the seller side | Target $120K: ask $162K, then $138K, $126K, final $120,350 + extra PTO |
+| **Salary negotiation (employer)** | Paying side, standard sequence | Target $120K: offer $78K, then $102K, $114K, final $119,850 + signing bonus |
 | **Vendor pricing** | Methodical price reduction | Target $50K: start $32.5K, move to $42.5K, $47.5K, final $49,850 + extended payment terms |
 | **SaaS enterprise deals** | Multi-year pricing negotiations | Decreasing discount increments across contract years |
 
