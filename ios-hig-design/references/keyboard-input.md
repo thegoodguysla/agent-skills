@@ -259,13 +259,16 @@ struct ContentView: View {
     }
 }
 
-// For custom shortcuts in list items
+// For custom shortcuts in list items (onDeleteCommand is macOS-only)
 List {
     ForEach(items) { item in
         ItemRow(item: item)
     }
 }
-.onDeleteCommand(perform: deleteSelected)  // ⌘⌫
+.toolbar {
+    Button("Delete", role: .destructive, action: deleteSelected)
+        .keyboardShortcut(.delete, modifiers: .command)  // ⌘⌫
+}
 ```
 
 ### Keyboard Shortcut Discoverability
@@ -435,12 +438,25 @@ struct RegistrationForm: View {
         }
         .toolbar {
             ToolbarItemGroup(placement: .keyboard) {
-                Button("Previous") { moveFocus(-.previous) }
+                Button("Previous") { moveFocus(.previous) }
                 Button("Next") { moveFocus(.next) }
                 Spacer()
                 Button("Done") { focusedField = nil }
             }
         }
+    }
+
+    private enum Direction { case previous, next }
+
+    private func moveFocus(_ direction: Direction) {
+        let order: [Field] = [.email, .password, .confirmPassword]
+        guard let current = focusedField, let i = order.firstIndex(of: current) else { return }
+        let j = direction == .next ? min(i + 1, order.count - 1) : max(i - 1, 0)
+        focusedField = order[j]
+    }
+
+    private func register() {
+        // Placeholder: validate and submit the form
     }
 }
 ```

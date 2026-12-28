@@ -133,9 +133,9 @@ Rate your offer on each lever (1-10) and calculate the composite:
 | Time Delay (invert: 10 = fast) | ___ | Denominator (divide) |
 | Effort & Sacrifice (invert: 10 = easy) | ___ | Denominator (divide) |
 
-**Composite formula:** (Dream Outcome x Perceived Likelihood) / (Time Delay inverted x Effort inverted)
+**Composite formula:** (Dream Outcome x Perceived Likelihood) / ((11 - Time Delay) x (11 - Effort))
 
-Where "inverted" means: if your Time Delay score is 8 (fast), use 8. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. A poor score yields (2 x 2) / (8 x 8) = 0.06.
+Time Delay and Effort are scored so that 10 means fast and easy, so the formula divides by 11 minus the score: a Time Delay score of 8 (fast) becomes 3 in the denominator. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. A poor offer scored Dream 2, Likelihood 2, Time Delay 3 (slow) and Effort 3 (hard) yields (2 x 2) / (8 x 8) = 0.06.
 
 **Interpretation:**
 - 50-100: Grand Slam Offer territory. You can charge premium prices.

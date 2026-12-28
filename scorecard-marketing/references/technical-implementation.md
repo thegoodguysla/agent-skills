@@ -69,10 +69,16 @@ const questions = [
   }
 ];
 
-function calculateScore(answers) {
-  return Object.values(answers).reduce((total, answer) => {
-    return total + answer.points;
-  }, 0);
+// answers maps question id -> submitted option value; points come from the option
+function pointsFor(q, answers) {
+  const option = q.options.find(o => o.value === answers[q.id]);
+  return option ? option.points : 0;
+}
+
+function calculateScore(answers, questions) {
+  return questions
+    .filter(q => shouldShowQuestion(q, answers))  // hidden questions have no answer
+    .reduce((total, q) => total + pointsFor(q, answers), 0);
 }
 ```
 
@@ -101,15 +107,14 @@ const questions = [
 function calculateCategoryScores(answers, questions) {
   const categories = {};
 
-  questions.forEach(q => {
+  questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
     if (!categories[q.category]) {
       categories[q.category] = { total: 0, max: 0 };
     }
 
-    const answer = answers[q.id];
     const maxPoints = Math.max(...q.options.map(o => o.points));
 
-    categories[q.category].total += answer.points;
+    categories[q.category].total += pointsFor(q, answers);
     categories[q.category].max += maxPoints;
   });
 
@@ -146,11 +151,10 @@ function calculateWeightedScore(answers, questions) {
   let weightedTotal = 0;
   let maxWeightedTotal = 0;
 
-  questions.forEach(q => {
-    const answer = answers[q.id];
+  questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
     const maxPoints = Math.max(...q.options.map(o => o.points));
 
-    weightedTotal += answer.points * q.weight;
+    weightedTotal += pointsFor(q, answers) * q.weight;
     maxWeightedTotal += maxPoints * q.weight;
   });
 
@@ -558,7 +562,7 @@ function validateSubmission(data) {
   }
 
   // Answer validation
-  questions.forEach(q => {
+  questions.filter(q => shouldShowQuestion(q, data.answers)).forEach(q => {
     const answer = data.answers[q.id];
     if (!q.options.some(o => o.value === answer)) {
       errors.push(`Invalid answer for ${q.id}`);

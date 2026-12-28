@@ -162,11 +162,11 @@ LIGHTWEIGHT ALTERNATIVE
 └── Good for simpler projects
 
 INSTALLATION
-npm install animejs
+npm install animejs@3   # v4 has no default export; these samples use the v3 API
 ```
 
 ```javascript
-import anime from 'animejs';
+import anime from 'animejs';  // animejs@3
 
 anime({
   targets: '.element',

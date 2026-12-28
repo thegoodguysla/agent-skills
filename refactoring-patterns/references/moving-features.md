@@ -324,9 +324,11 @@ A utility method that "should" be on the server class but can't be added there. 
 # date = Date(year, month, day)
 
 # Foreign method in client:
+from datetime import timedelta
+
 def next_day(date):
     """Foreign method -- should be on Date class."""
-    return Date(date.year, date.month, date.day + 1)
+    return date + timedelta(days=1)  # day + 1 would fail on the last day of a month
 ```
 
 ---

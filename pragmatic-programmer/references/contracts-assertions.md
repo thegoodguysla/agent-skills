@@ -128,7 +128,8 @@ func Divide(a, b float64) float64 {
     result := a / b
 
     // Postcondition
-    if math.Abs(result*b - a) > 1e-10 {
+    // Relative tolerance: an absolute one fails on correct results from float rounding
+    if math.Abs(result*b-a) > 1e-9*math.Max(1, math.Abs(a)) {
         panic(fmt.Sprintf("postcondition failed: %f * %f != %f", result, b, a))
     }
 

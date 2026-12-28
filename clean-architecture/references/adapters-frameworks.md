@@ -127,11 +127,14 @@ class PostgresOrderRepository(OrderRepository):
         self._pool = connection_pool
 
     def save(self, order: Order) -> None:
-        with self._pool.connection() as conn:
+        # Upsert, so saving an order loaded earlier updates it instead of failing on the key
+        with self._pool.connection() as conn, conn.transaction():
             conn.execute(
-                "INSERT INTO orders (id, customer_id, total, status) VALUES (%s, %s, %s, %s)",
+                "INSERT INTO orders (id, customer_id, total, status) VALUES (%s, %s, %s, %s) "
+                "ON CONFLICT (id) DO UPDATE SET total = EXCLUDED.total, status = EXCLUDED.status",
                 (order.id, order.customer_id, str(order.calculate_total()), order.status.value),
             )
+            conn.execute("DELETE FROM order_items WHERE order_id = %s", (order.id,))
             for item in order.items:
                 conn.execute(
                     "INSERT INTO order_items (order_id, product_id, quantity, price) VALUES (%s, %s, %s, %s)",
@@ -148,8 +151,14 @@ class PostgresOrderRepository(OrderRepository):
 
     def _to_domain(self, row, item_rows) -> Order:
         # Map database rows back to domain entity
-        items = [OrderItem(r["product_id"], r["quantity"], Money(r["price"])) for r in item_rows]
-        return Order(order_id=row["id"], items=items, customer_id=row["customer_id"])
+        items = [OrderItem(r["product_id"], quantity=r["quantity"], price=Money(r["price"])) for r in item_rows]
+        # Rehydrate the saved state: a new Order starts PENDING, a loaded one keeps its status
+        return Order.rehydrate(
+            order_id=row["id"],
+            items=items,
+            customer_id=row["customer_id"],
+            status=OrderStatus(row["status"]),
+        )
 ```
 
 Notice the `_to_domain` method: it maps between the persistence format (database rows) and the domain format (entity objects). This mapping is the gateway's core responsibility.
@@ -275,6 +284,8 @@ Main is the dirtiest, most concrete component in the system. It knows about ever
 
 ```python
 # main.py -- the composition root
+from flask import Flask, request
+
 def create_app():
     # Concrete infrastructure
     db_pool = create_connection_pool(os.environ["DATABASE_URL"])
@@ -284,20 +295,21 @@ def create_app():
     order_repo = PostgresOrderRepository(db_pool)
     email_service = SendGridEmailService(email_client)
 
-    # Presenters
-    order_presenter = JsonOrderPresenter()
-
-    # Use Cases (wired with concrete dependencies)
-    place_order = PlaceOrderInteractor(order_repo, order_presenter)
-    cancel_order = CancelOrderInteractor(order_repo, email_service, order_presenter)
-
-    # Controllers (wired with use cases)
-    order_controller = OrderController(place_order, cancel_order)
-
-    # Framework wiring
+    # Framework wiring: one presenter per request, so requests never share output
     app = Flask(__name__)
-    app.route("/orders", methods=["POST"])(order_controller.create)
-    app.route("/orders/<id>/cancel", methods=["POST"])(order_controller.cancel)
+
+    @app.post("/orders")
+    def create_order():
+        presenter = JsonOrderPresenter()
+        place_order = PlaceOrderInteractor(order_repo, presenter)
+        OrderController(place_order).create(request.get_json())
+        return presenter.view_model, presenter.status_code
+
+    @app.post("/orders/<order_id>/cancel")
+    def cancel_order(order_id):
+        presenter = JsonOrderPresenter()
+        CancelOrderInteractor(order_repo, email_service, presenter).execute(order_id)
+        return presenter.view_model, presenter.status_code
 
     return app
 ```

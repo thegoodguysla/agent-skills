@@ -257,6 +257,7 @@ gsap.to('.parallax-bg', {
 });
 
 // Horizontal scroll section
+const panels = gsap.utils.toArray('.horizontal-panels > *');
 gsap.to('.horizontal-panels', {
   xPercent: -100 * (panels.length - 1),
   ease: "none",
@@ -317,6 +318,7 @@ gsap.ticker.lagSmoothing(0);
 /* Magnetic button effect */
 .magnetic-btn {
   position: relative;
+  isolation: isolate;  /* keeps the ::before fill behind the label */
   transition: transform 0.3s var(--ease-out-expo);
 }
 
@@ -326,6 +328,7 @@ gsap.ticker.lagSmoothing(0);
   position: absolute;
   inset: 0;
   background: var(--color-accent);
+  z-index: -1;
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 0.5s var(--ease-out-expo);

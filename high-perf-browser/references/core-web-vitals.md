@@ -170,11 +170,13 @@ button.addEventListener('click', () => {
 // GOOD: Show immediate feedback, defer heavy work
 button.addEventListener('click', () => {
   showLoadingState();                      // 5ms - immediate feedback
-  requestAnimationFrame(() => {
+  // requestAnimationFrame runs BEFORE the next paint, so yield past it with setTimeout
+  // (or `await scheduler.yield()` where supported) to let the loading state paint first
+  requestAnimationFrame(() => setTimeout(() => {
     const result = expensiveCalculation();
     updateDOM(result);
     hideLoadingState();
-  });
+  }, 0));
 });
 ```
 

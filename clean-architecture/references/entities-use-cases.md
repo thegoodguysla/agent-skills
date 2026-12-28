@@ -41,6 +41,34 @@ class Order:
         self._customer_id = customer_id
         self._status = OrderStatus.PENDING
 
+    @classmethod
+    def create(cls, items: list[OrderItem], customer_id: str) -> "Order":
+        # A brand-new order: fresh id, starts PENDING
+        return cls(order_id=str(uuid4()), items=items, customer_id=customer_id)
+
+    @classmethod
+    def rehydrate(cls, order_id: str, items: list[OrderItem], customer_id: str, status: OrderStatus) -> "Order":
+        # Rebuild a saved order with its stored status (used by repositories, not by callers)
+        order = cls(order_id=order_id, items=items, customer_id=customer_id)
+        order._status = status
+        return order
+
+    @property
+    def id(self) -> str:
+        return self._id
+
+    @property
+    def status(self) -> OrderStatus:
+        return self._status
+
+    @property
+    def items(self) -> list[OrderItem]:
+        return list(self._items)
+
+    @property
+    def customer_id(self) -> str:
+        return self._customer_id
+
     def calculate_total(self) -> Money:
         subtotal = sum(item.price * item.quantity for item in self._items)
         return subtotal + self._calculate_tax(subtotal)
@@ -148,17 +176,31 @@ class PlaceOrderInteractor(PlaceOrderInput):
             return
 
         order = Order.create(
-            items=[OrderItem(i.product_id, i.quantity, i.price) for i in request.items],
+            items=[
+                OrderItem(i.product_id, quantity=i.quantity, price=Money(i.unit_price))
+                for i in request.items
+            ],
             customer_id=request.customer_id,
         )
 
-        self._order_repo.save(order)
-
+        # Build the complete response before saving, so a mapping error cannot
+        # leave a saved order the caller never hears about (and retries into a duplicate)
         response = OrderResponse(
             order_id=order.id,
-            total=order.calculate_total(),
+            total=str(order.calculate_total()),
             status=order.status.value,
+            estimated_delivery=None,  # filled by a delivery-estimate policy when one exists
+            items=[
+                OrderItemResponse(
+                    product_name=item.product_id,
+                    quantity=item.quantity,
+                    line_total=str(item.price * item.quantity),
+                )
+                for item in order.items
+            ],
         )
+
+        self._order_repo.save(order)
         self._presenter.present_success(response)
 ```
 

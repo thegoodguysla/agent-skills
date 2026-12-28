@@ -329,7 +329,7 @@ Code that is designed to be compact at the expense of clarity.
 
 ```python
 # BAD: What does this do?
-def m(a):return sum(1 for c in a if c.s=='A'and c.d<dt.now()-td(30))
+def m(a):return sum(1 for c in a if c.s=='A'and c.d>=dt.now()-td(30))
 
 # GOOD: Clear intent
 def count_recently_active_customers(customers):
@@ -337,7 +337,7 @@ def count_recently_active_customers(customers):
     return sum(
         1 for customer in customers
         if customer.status == 'ACTIVE'
-        and customer.last_active_date < thirty_days_ago
+        and customer.last_active_date >= thirty_days_ago
     )
 ```
 
