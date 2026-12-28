@@ -86,7 +86,7 @@ Hooks that are banned: urgency, fear framing, withheld findings, "imagine if", s
 
 ## 9. Run log
 
-Append to the tool's runs.md: date, client, inputs, endpoints called, estimated spend, judgment calls made, delivery status, and any template friction found. The log is where the product improves.
+Append to a runs.md in the operator's own working folder (never inside this skill folder or any repo you might publish; it holds client names): date, client, inputs, endpoints called, estimated spend, judgment calls made, delivery status, and any template friction found. The log is where the product improves.
 
 ## Account safety rule (added July 15, 2026)
 

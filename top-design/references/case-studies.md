@@ -234,7 +234,7 @@ gsap.utils.toArray('[data-reveal]').forEach(el => {
     ease: "power2.out",
     scrollTrigger: {
       trigger: el,
-      start: "top 85%"
+      start: "clamp(top 85%)"  // clamp: short last elements still fire at max scroll
     }
   });
 });

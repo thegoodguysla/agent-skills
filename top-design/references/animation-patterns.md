@@ -252,9 +252,8 @@ gsap.utils.toArray('.reveal').forEach(el => {
     ease: "expo.out",
     scrollTrigger: {
       trigger: el,
-      // "top 85%", but never later than the page can scroll (short last elements)
-      start: "top 85%",
-      end: "max",
+      // clamp(): never later than the page can scroll, so short last elements still fire
+      start: "clamp(top 85%)",
       toggleActions: "play none none none"
     }
   });
