@@ -10,7 +10,7 @@ Share of AI Answer = (samples where the brand is mentioned as a recommendation o
 - Models and dates always disclosed. Answers change between model versions and weeks; the report states this plainly and offers the re-test cadence as fix #5.
 
 ## Position weighting
-Named first or singularly recommended = full mention. Listed among 5+ options = half weight in the share metric (disclosed). Absent = zero. "Mentioned negatively" is reported separately and never buried.
+The headline Share of AI Answer is unweighted (the formula above), so every report gives one number. Position is reported beside it, not inside it: note for each mention whether the brand was named first or singly, or listed among 5+ options. Absent = zero. "Mentioned negatively" is reported separately and never buried.
 
 ## Data layers and what each proves
 1. Mention data (`llm_ment_search`, real logged Q&As with ai_search_volume): proves DEMAND (people ask this, at volume) and PRESENCE (who appears today).

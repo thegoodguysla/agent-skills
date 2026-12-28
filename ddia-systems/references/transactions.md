@@ -68,11 +68,11 @@ COMMIT;
 
 **How it works:** Each transaction sees a consistent snapshot of the database as of the transaction's start time. Implemented with Multi-Version Concurrency Control (MVCC): the database maintains multiple versions of each row, and each transaction sees the version that was committed before the transaction started.
 
-**Default in:** MySQL (InnoDB calls it "repeatable read"), PostgreSQL (as "repeatable read", which is actually snapshot isolation).
+**Default in:** MySQL InnoDB (which calls it "repeatable read"). PostgreSQL offers it as "repeatable read" but defaults to read committed, so you must ask for it.
 
 ```sql
 -- Transaction 1 sees a frozen snapshot
-BEGIN;
+BEGIN ISOLATION LEVEL REPEATABLE READ;  -- PostgreSQL syntax; a plain BEGIN is enough on InnoDB
 SELECT balance FROM accounts WHERE id = 1;  -- returns 100
 -- Even if another transaction changes balance to 200 and commits,
 -- Transaction 1 still sees 100 for the rest of its lifetime
