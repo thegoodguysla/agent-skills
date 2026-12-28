@@ -475,8 +475,12 @@ What do you want to show?
 }
 
 /* Data */
-.bar, .line, .point {
+.bar, .point {
   fill: #3b82f6;
+  stroke: #3b82f6;
+}
+.line {
+  fill: none;  /* a filled path would render the line chart as a solid shape */
   stroke: #3b82f6;
 }
 

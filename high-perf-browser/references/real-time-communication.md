@@ -77,6 +77,7 @@ class WebSocketClient {
   }
 
   connect() {
+    if (this.intentionallyClosed) return;
     this.ws = new WebSocket(this.url);
 
     this.ws.onopen = () => {
@@ -105,6 +106,7 @@ class WebSocketClient {
 
   close() {
     this.intentionallyClosed = true;
+    clearTimeout(this.reconnectTimer);  // a pending reconnect must not reopen the socket
     this.ws.close(1000);
   }
 
@@ -123,7 +125,8 @@ class WebSocketClient {
   }
 
   scheduleReconnect() {
-    setTimeout(() => this.connect(), this.reconnectDelay);
+    clearTimeout(this.reconnectTimer);
+    this.reconnectTimer = setTimeout(() => this.connect(), this.reconnectDelay);
     this.reconnectDelay = Math.min(
       this.reconnectDelay * 2,
       this.maxReconnectDelay
@@ -338,13 +341,17 @@ async function streamWithHeaders(url, headers) {
   const response = await fetch(url, { headers });
   const reader = response.body.getReader();
   const decoder = new TextDecoder();
+  let buffer = '';
 
   while (true) {
     const { done, value } = await reader.read();
     if (done) break;
-    const text = decoder.decode(value);
-    // Parse SSE format manually
-    processSSEText(text);
+    // stream: true keeps multibyte characters that are split across chunks intact
+    buffer += decoder.decode(value, { stream: true });
+    // SSE events end with a blank line; pass on only complete events
+    const events = buffer.split(/\r?\n\r?\n/);
+    buffer = events.pop();
+    events.forEach(processSSEText);
   }
 }
 ```
@@ -502,6 +509,16 @@ class ResilientConnection {
     while (this.queue.length > 0) {
       this.transport.send(this.queue.shift());
     }
+  }
+
+  onDisconnect() {
+    this.connected = false;  // queue from now on instead of writing to a dead transport
+  }
+
+  attach(transport) {
+    this.transport = transport;
+    transport.addEventListener('open', () => this.onReconnect());
+    transport.addEventListener('close', () => this.onDisconnect());
   }
 }
 ```

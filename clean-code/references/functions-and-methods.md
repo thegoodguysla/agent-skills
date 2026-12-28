@@ -225,10 +225,11 @@ function processOrders(orders: Order[]) {
       let total = 0;
       for (const item of order.items) {
         if (item.inStock) {
-          total += item.price * item.quantity;
+          let line = item.price * item.quantity;
           if (item.quantity > 10) {
-            total *= 0.9; // bulk discount
+            line *= 0.9; // bulk discount on this line
           }
+          total += line;
         }
       }
       if (total > 0) {
@@ -261,10 +262,13 @@ function calculateOrderTotal(order: Order): number {
     .reduce((sum, item) => sum + calculateItemPrice(item), 0);
 }
 
+const BULK_DISCOUNT_THRESHOLD = 10;
+const BULK_DISCOUNT_MULTIPLIER = 0.9; // pay 90%, i.e. 10% off
+
 function calculateItemPrice(item: Item): number {
   const basePrice = item.price * item.quantity;
   return item.quantity > BULK_DISCOUNT_THRESHOLD
-    ? basePrice * BULK_DISCOUNT_RATE
+    ? basePrice * BULK_DISCOUNT_MULTIPLIER
     : basePrice;
 }
 

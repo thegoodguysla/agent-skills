@@ -467,14 +467,18 @@ const HeavyComponent = lazy(() => import('./HeavyComponent'));
 // Route-based splitting (Next.js automatic)
 // Each page is a separate chunk
 
-// Manual chunk with Vite
+// Manual chunk with Vite. The object form of manualChunks only works on older
+// Vite majors; the function form below is the portable one. Check your Vite
+// version's build docs, since newer majors move chunking to their own config.
 // vite.config.js
 export default {
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          vendor: ['gsap', 'three'],
+        manualChunks(id) {
+          if (id.includes('node_modules/gsap') || id.includes('node_modules/three')) {
+            return 'vendor';
+          }
         },
       },
     },

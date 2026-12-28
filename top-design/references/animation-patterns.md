@@ -524,13 +524,12 @@ barba.init({
           duration: 0.6,
           ease: "expo.inOut"
         })
-        .from('[data-reveal]', {
-          y: 60,
-          opacity: 0,
-          stagger: 0.1,
-          duration: 0.8,
-          ease: "expo.out"
-        }, 0.2);
+        // fromTo, not from: the CSS reveal above already sets [data-reveal] to
+        // opacity 0, and from() would treat that 0 as the end value
+        .fromTo('[data-reveal]',
+          { y: 60, opacity: 0 },
+          { y: 0, opacity: 1, stagger: 0.1, duration: 0.8, ease: "expo.out" },
+          0.2);
       
       return tl;
     }

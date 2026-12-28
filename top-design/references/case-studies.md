@@ -225,9 +225,11 @@ SIGNATURE TECHNIQUES
 
 // Simple fade up on scroll
 gsap.utils.toArray('[data-reveal]').forEach(el => {
-  gsap.from(el, {
-    y: 40,
-    opacity: 0,
+  // fromTo with an explicit end state, so a CSS opacity: 0 on [data-reveal]
+  // cannot leave the element invisible
+  gsap.fromTo(el, { y: 40, opacity: 0 }, {
+    y: 0,
+    opacity: 1,
     duration: 0.8,
     ease: "power2.out",
     scrollTrigger: {

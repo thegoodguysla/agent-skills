@@ -358,9 +358,10 @@ class EnhancedDate {
 
   // New methods
   nextDay() {
-    return new EnhancedDate(
-      new Date(this._original.getTime() + 86400000)
-    );
+    // Calendar arithmetic, not +24h: a day is 23 or 25 hours across DST changes
+    const d = new Date(this._original);
+    d.setDate(d.getDate() + 1);
+    return new EnhancedDate(d);
   }
 
   isWeekend() {
