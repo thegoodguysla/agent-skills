@@ -204,8 +204,13 @@ Weaknesses: Low-level, hard to compose, high latency.
 In all models, renaming or removing fields requires backward-compatible migration:
 
 1. **Expand:** Add new field alongside old
-2. **Migrate:** Backfill new field from old
-3. **Contract:** Remove old field once all readers use new field
+2. **Dual-write:** Deploy code that writes both fields on every write path
+3. **Migrate:** Backfill new field from old, then verify they match
+4. **Switch reads:** Move every reader to the new field
+5. **Stop old writes:** Deploy code that no longer writes the old field
+6. **Contract:** Take a backup, then remove the old field
+
+Skipping the dual-write step loses every value old writers store after the backfill. (Same order as release-it/references/deployment-strategies.md.)
 
 This expand-migrate-contract pattern works regardless of data model.
 

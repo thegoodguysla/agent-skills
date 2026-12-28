@@ -75,6 +75,7 @@ Hooks that are banned: urgency, fear framing, withheld findings, "imagine if", s
 
 ## 8. QA gate (before anything renders to PDF)
 
+- No unfilled placeholders: search the report HTML for `{{` and stop if any remain (for example `{{OPERATOR_NAME}}`).
 - No em dashes anywhere. No AI cliches. No emojis.
 - Every metric has source + date; every quote is verbatim with a link.
 - "not publicly visible" used wherever data is gated; no estimated follower counts, ever.
