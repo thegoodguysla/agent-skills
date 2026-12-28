@@ -295,7 +295,7 @@ Use this table to audit any existing offer:
 | Does the guarantee reverse the prospect's risk? | Fear blocks the sale | Add a guarantee that makes yes feel safe |
 | Are there at least 3 named bonuses with dollar values? | Offer feels thin | Create objection-killing bonuses |
 | Is there a real reason to act now? | "I'll think about it" | Add ethical scarcity/urgency with a real deadline |
-| Could a competitor offer the exact same thing? | Commodity; price war | Bundle elements that defy comparison |
+| Is the offer impossible for a competitor to match exactly? | Commodity; price war | Bundle elements that defy comparison |
 | Does the name say who it's for and what they get? | No self-selection | Rename using MAGIC |
 
 ## Further Reading

@@ -235,7 +235,7 @@ Audit any product development plan:
 | What's the riskiest assumption? | Building on shaky ground | Map leap-of-faith assumptions |
 | How will you test it? | You're guessing | Design MVP to test the assumption |
 | What metric will validate/invalidate? | You won't learn | Define actionable metrics |
-| Can you test with less than this? | Over-building | Shrink the MVP further |
+| Is this the smallest test that still gives a decision? | Over-building | Shrink the MVP further |
 | What will you do if the experiment fails? | No pivot criteria | Define pivot triggers upfront |
 
 ## Further Reading

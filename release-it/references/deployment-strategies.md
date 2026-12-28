@@ -236,7 +236,10 @@ Each step is a separate deployment. Steps 1 to 4 can be rolled back; step 5 (DRO
 **Wrong (locks table, breaks old code):**
 ```sql
 ALTER TABLE orders ADD COLUMN status VARCHAR(20) NOT NULL DEFAULT 'pending';
--- On large tables, this locks the table for minutes/hours
+-- On PostgreSQL 10 and older (and on any engine where adding a defaulted NOT NULL
+-- column rewrites the table), this locks large tables for minutes or hours.
+-- PostgreSQL 11+ with a constant default makes it metadata-only and fast; the phased
+-- approach below is for older versions, volatile defaults, or code that must not see the column yet.
 ```
 
 **Right (phased approach):**
@@ -246,7 +249,7 @@ ALTER TABLE orders ADD COLUMN status VARCHAR(20) NOT NULL DEFAULT 'pending';
 | 1 | Add column as nullable: `ALTER TABLE orders ADD COLUMN status VARCHAR(20);` |
 | 2 | Deploy code that writes `status` on all new rows |
 | 3 | Backfill existing rows: `UPDATE orders SET status = 'pending' WHERE status IS NULL;` (in batches) |
-| 4 | Add NOT NULL constraint: `ALTER TABLE orders ALTER COLUMN status SET NOT NULL;` |
+| 4 | Add NOT NULL without a long lock, each statement in its own transaction: `ALTER TABLE orders ADD CONSTRAINT orders_status_nn CHECK (status IS NOT NULL) NOT VALID;` then `ALTER TABLE orders VALIDATE CONSTRAINT orders_status_nn;` then `ALTER TABLE orders ALTER COLUMN status SET NOT NULL;` (PostgreSQL 12+ uses the validated check and skips the scan) then `ALTER TABLE orders DROP CONSTRAINT orders_status_nn;`. A plain SET NOT NULL scans the whole table under an ACCESS EXCLUSIVE lock. |
 
 ### Migration Safety Checklist
 
