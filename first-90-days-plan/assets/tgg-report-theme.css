@@ -36,4 +36,6 @@ tr.client-row td { background: var(--linen); font-weight: 500; }
 .footnote { font-size: 12px; color: var(--ink-muted); border-top: 1px solid var(--linen-dark); padding-top: 8px; margin-top: 24px; }
 a { color: var(--gold); text-decoration: none; }
 .divider { text-align: center; color: var(--gold); margin: 24px 0; font-size: 18px; }
+@page { size: letter; margin: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; } /* keep the parchment backgrounds in the PDF */
 @media print { .page { min-height: auto; } }

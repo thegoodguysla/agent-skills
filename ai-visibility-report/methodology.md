@@ -1,7 +1,7 @@
 # Methodology: Share of AI Answer
 
 ## The metric
-Share of AI Answer = (samples where the brand is mentioned as a recommendation or answer) / (total samples for that prompt set), per brand, expressed as a percentage with sample count. "Mentioned" requires the brand named in the answer body as a relevant option; appearing only in a footnote source link counts separately as "cited, not recommended".
+Share of AI Answer = (samples where the brand is mentioned as a recommendation or answer) / (total samples), counted only over unbranded prompts (category and problem-first; comparison and trust prompts name the client and are reported separately), per brand, expressed as a percentage with sample count. "Mentioned" requires the brand named in the answer body as a relevant option; appearing only in a footnote source link counts separately as "cited, not recommended".
 
 ## Sampling rules
 - Minimum 3 samples per prompt per model. Never fewer.

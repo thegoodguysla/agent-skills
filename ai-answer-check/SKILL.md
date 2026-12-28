@@ -43,7 +43,7 @@ prompts) and stop when you reach it.
    answer, the other firms named, the cited URLs, and the search queries the engine ran.
 2. Match the brand only on its real name together with its domain or founder, never on a
    look-alike name.
-3. Summarize: share of answers (named in X of Y samples, always with the sample count), the top
+3. Summarize: share of answers over the unbranded prompts only (named in X of Y samples, always with the sample count; the branded trust prompt is reported on its own line), the top
    cited domains, the firms named most, and new fan-out queries.
 4. Compare with last week and write three lines at the top: what moved, the most winnable cited
    source next, and the real cost.

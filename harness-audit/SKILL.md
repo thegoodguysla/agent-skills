@@ -30,7 +30,7 @@ Two framing rules govern every audit and remediation:
 - **5–6:** Level 2 paired ceiling — consolidate instructions, harden permissions/hooks/MCP hygiene, and establish a single fast verification loop before scaling agent autonomy.
 - **≤4:** Level 0–1 ad-hoc state — establish canonical `AGENTS.md`, deterministic local `typecheck` + `lint` + `test`, and PR-triggered CI before delegating multi-file tasks.
 
-**Hard gating caps (blocking regardless of raw score):** hardcoded credentials or retired/bypassed permission policies cap a repo at **Level 2**; missing CI or tautological/broken tests cap it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**.
+**Hard gating caps (blocking regardless of raw score):** hardcoded credentials or retired/bypassed permission policies cap a repo at **Level 2**; failing unit tests or a failing CI pipeline cap it at **Level 2**; weak verification (score under 70, a test-quality scan failure, or CI that is not passing) caps it at **Level 3**; unprotected test/CI oracles cap it at **Level 4**.
 
 ## Framework
 

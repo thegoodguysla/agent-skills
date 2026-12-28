@@ -3,7 +3,7 @@
 Render per engine.md pipeline with assets/tgg-report-theme.css. Client logo in masthead every page.
 
 ## Page 1: Cover + TLDR
-Masthead: "The Good Guys ✦ AI Visibility" + client logo. Client brand block (logo, name, URL, descriptor, their homepage headline quoted, brand-color left border). TLDR: their Share of AI Answer vs the category leader, the single most-asked buyer question and its monthly AI volume, whether they appeared in it, and the one-line diagnosis. End with the cover number: "You are the answer in X% of sampled buyer questions. [Leader] is the answer in Y%."
+Masthead: "The Good Guys ✦ AI Visibility" + client logo. Client brand block (logo, name, URL, descriptor, their homepage headline quoted, brand-color left border). TLDR: their Share of AI Answer vs the category leader, the single most-asked buyer question and its monthly AI volume, whether they appeared in it, and the one-line diagnosis. End with the cover number, from unbranded prompts only (category and problem-first): "You are the answer in X% of sampled buyer questions that name no brand. [Leader] is the answer in Y%."
 
 ## Page 2: What your buyers ask AI (demand)
 Table of 5-8 REAL questions from mention data: question, monthly AI search volume, trend arrow, who appears in the answer today. One paragraph: this is not hypothetical, these are logged conversations with volumes.
@@ -12,7 +12,7 @@ Table of 5-8 REAL questions from mention data: question, monthly AI search volum
 2-3 quote blocks of actual sampled answers to their buying prompts, competitor names bolded, client absence visible. Each block: the prompt, the model, the date, sample consistency note. This page carries the report; do not dilute it with commentary beyond one sentence per block.
 
 ## Page 4: Share of AI Answer scoreboard
-Bar table: each brand's share % with sample counts, split by prompt type (category / problem / comparison / trust). Client row tinted in their brand color. Footnote: methodology + variability caveat verbatim.
+Bar table: each brand's share % with sample counts, split by prompt type (category / problem / comparison / trust); the headline share uses only the category and problem rows. Client row tinted in their brand color. Footnote: methodology + variability caveat verbatim.
 
 ## Page 5: Why the winners win (citation map)
 Table of top cited domains across all samples: domain, times cited, winnable/owned/structural tag. Paragraph: the mechanism (models recommend whoever the cited sources recommend) and where the client is absent from winnable sources.
