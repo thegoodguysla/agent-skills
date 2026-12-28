@@ -192,13 +192,31 @@ SwiftUI automatically adjusts for keyboard in most cases:
 
 ### Manual Keyboard Handling
 
+Only for content SwiftUI does not already move (it avoids the keyboard by default; add
+`.ignoresSafeArea(.keyboard)` where you use this, or the padding is applied twice).
+
 ```swift
+import Combine
+import UIKit
+
+extension Publishers {
+    // Not built in: merge the system keyboard notifications into a height publisher
+    static var keyboardHeight: AnyPublisher<CGFloat, Never> {
+        let willShow = NotificationCenter.default.publisher(for: UIResponder.keyboardWillShowNotification)
+            .map { ($0.userInfo?[UIResponder.keyboardFrameEndUserInfoKey] as? CGRect)?.height ?? 0 }
+        let willHide = NotificationCenter.default.publisher(for: UIResponder.keyboardWillHideNotification)
+            .map { _ in CGFloat(0) }
+        return MergeMany(willShow, willHide).eraseToAnyPublisher()
+    }
+}
+
 struct KeyboardAdaptive: ViewModifier {
     @State private var keyboardHeight: CGFloat = 0
 
     func body(content: Content) -> some View {
         content
             .padding(.bottom, keyboardHeight)
+            .ignoresSafeArea(.keyboard)
             .onReceive(Publishers.keyboardHeight) { height in
                 withAnimation(.easeOut(duration: 0.25)) {
                     keyboardHeight = height

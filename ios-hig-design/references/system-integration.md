@@ -343,14 +343,16 @@ content.interruptionLevel = .timeSensitive
 
 ### Adding Quick Note Capability
 
-Allow highlighting content for Quick Note:
+Quick Note links back to what the user was viewing through the current `NSUserActivity`.
+There is no button to add: publish an activity for the screen and the system offers it.
 
 ```swift
-Text(content)
-    .contextMenu {
-        Button("Add to Quick Note") {
-            // System handles this
-        }
+ArticleView(article: article)
+    .userActivity("com.example.viewArticle") { activity in
+        activity.title = article.title
+        activity.webpageURL = article.url            // or a persistent identifier
+        activity.isEligibleForHandoff = true
+        activity.becomeCurrent()
     }
 ```
 

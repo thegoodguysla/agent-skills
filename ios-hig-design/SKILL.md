@@ -266,7 +266,7 @@ Audit any iOS interface design:
 | Question | If No | Action |
 |----------|-------|--------|
 | Does the layout respect safe areas on all device sizes? | Content hidden behind hardware | Audit on iPhone SE and Pro Max; fix insets |
-| Are all touch targets at least 44 x 44pt? | Mis-taps and accessibility failures | Increase tap areas; `.frame(minWidth: 44, minHeight: 44)` |
+| Are all touch targets at least 44 x 44pt? | Mis-taps and accessibility failures | Increase tap areas: put `.frame(minWidth: 44, minHeight: 44)` and `.contentShape(Rectangle())` on the button's label |
 | Does the app work fully in Dark Mode? | Broken/unreadable UI for Dark Mode users | Replace hardcoded colors with semantic system colors |
 | Does text scale properly with Dynamic Type? | Excludes low-vision users | Use semantic text styles; test at largest setting |
 | Can a VoiceOver user complete every task? | App inaccessible to blind users | Add labels, values, hints to all interactive elements |

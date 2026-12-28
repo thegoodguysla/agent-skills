@@ -91,10 +91,13 @@ Menu("Options") {
 **44 × 44 points** — This is non-negotiable for all interactive elements.
 
 ```swift
-Button("Tap") {
+Button {
     // Action
+} label: {
+    Text("Tap")
+        .frame(minWidth: 44, minHeight: 44)  // size the label, so the tappable area grows
+        .contentShape(Rectangle())           // make the whole frame hittable
 }
-.frame(minWidth: 44, minHeight: 44)
 ```
 
 ### Standard Spacing Values

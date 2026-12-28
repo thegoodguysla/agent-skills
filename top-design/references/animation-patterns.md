@@ -550,6 +550,12 @@ barba.init({
 
 ### Word-by-Word Reveal
 
+```css
+/* Transforms do not apply to inline boxes, so the spans must be inline-block */
+.word-wrapper { display: inline-block; overflow: hidden; }
+.word { display: inline-block; }
+```
+
 ```javascript
 // Split and animate
 function animateText(element) {
