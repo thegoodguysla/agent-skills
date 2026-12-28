@@ -102,12 +102,14 @@ Checkout → Purchase:    50%
 
 **Step 4: Prioritize by impact**
 
-Impact = Traffic Volume × Conversion Gap
+Impact = Traffic Volume × Conversion Gap × downstream conversion to purchase (so every stage is counted in purchases)
 
 ```
-Cart → Checkout: 600 × (0.65 - 0.50) = 90 potential conversions
-Checkout → Purchase: 300 × (0.75 - 0.50) = 75 potential conversions
+Cart → Checkout: 600 × (0.65 - 0.50) = 90 extra checkout starts × 0.50 checkout rate = 45 extra purchases
+Checkout → Purchase: 300 × (0.75 - 0.50) = 75 extra purchases
 ```
+
+Fix Checkout → Purchase first: it is worth 75 purchases against 45.
 
 ### Common Blocked Arteries
 

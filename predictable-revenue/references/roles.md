@@ -251,7 +251,9 @@ Note: These are US-based benchmarks. Adjust for geography, company stage, and ma
 
 ### General Guidelines
 
-| Deal Size | Recommended SDR:AE Ratio | Rationale |
+These are industry rules of thumb only. Your real ratio comes from capacity (opportunities one SDR creates versus opportunities one AE can work), as computed in pipeline-math.md, where the worked example gives about 1 SDR per 2 AEs. When the two disagree, use the formula.
+
+| Deal Size | Rule-of-thumb SDR:AE Ratio | Rationale |
 |-----------|--------------------------|-----------|
 | < $10K ACV | 3:1 | High volume, AEs need lots of pipeline |
 | $10K-$50K ACV | 2:1 | Balanced volume and deal complexity |

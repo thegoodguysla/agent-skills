@@ -168,7 +168,7 @@ Negative social proof happens when you accidentally communicate that the undesir
 
 ### The Rule
 
-Never frame the undesired behavior as common. Always frame the desired behavior as the norm, even if statistically it isn't.
+Never frame the undesired behavior as common. Frame the desired behavior positively using true numbers. If it is not yet the norm, cite real growth ("more people every month") or the benefit, and never imply a majority that does not exist.
 
 ## Real-Time Social Proof Techniques
 

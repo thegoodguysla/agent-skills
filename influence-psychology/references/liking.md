@@ -239,7 +239,7 @@ This means design investment directly impacts perceived product quality and user
 
 | Before (Low Liking) | After (High Liking) |
 |---------------------|---------------------|
-| "Your subscription expires in 3 days" | "Heads up: your plan renews in 3 days. Everything's looking good on your end." |
+| "Your subscription expires in 3 days" | "Heads up: your plan ends in 3 days. Renew here to keep your access." (For a real auto-renewal, state the amount, the date and how to cancel.) |
 | "Complete your profile" | "A quick tip: teams with complete profiles get 40% more responses. Want to add a photo?" |
 | "New feature available" | "Something new you might like: we just launched [feature] based on feedback from people like you." |
 

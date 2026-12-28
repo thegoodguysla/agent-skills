@@ -168,7 +168,7 @@ Revenue closed, win rate, average deal size, sales cycle length, customer acquis
 
 ### Efficiency Metrics
 
-Cost per qualified opportunity, SDR:AE ratio (typically 2-3 SDRs per AE), LTV:CAC (target >3:1), payback period.
+Cost per qualified opportunity, SDR:AE ratio (compute it from capacity with references/pipeline-math.md; its worked example gives about 1 SDR per 2 AEs), LTV:CAC (target >3:1), payback period.
 
 **Cadence:** daily activity metrics → weekly pipeline → monthly revenue → quarterly efficiency.
 

@@ -212,7 +212,7 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ #1 problem:    │ "You know how     │ Budget: $3K/month       │
 │ Finding a      │ busy professionals│                         │
 │ reliable,      │ can never find    │ Target CAC: $150        │
-│ trustworthy,   │ cleaning that is  │ (LTV $4,800 = 32:1)    │
+│ trustworthy,   │ cleaning that is  │ (LTV $13,000 = 87:1)   │
 │ consistent     │ reliable AND      │                         │
 │ cleaning       │ thorough? We use  │ Tracking: Call          │
 │ service that   │ our 50-Point      │ tracking numbers per    │
@@ -263,14 +263,14 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │                │ VALUE             │                         │
 │                │                   │                         │
 │ Moments of     │ Current LTV:      │ Trigger: After 3rd      │
-│ truth:         │ $4,800 (avg $200/ │ clean if rating is 5/5  │
+│ truth:         │ $13,000 (avg $250/│ clean if rating is 5/5  │
 │ 1. First clean │ visit x biweekly  │ OR after any 5-star     │
 │ (team intro,   │ x 24 mo)          │ Google review           │
 │ walkthrough,   │                   │                         │
 │ checklist      │ Ascension:        │ Referrer gets: $50      │
 │ review)        │ Entry: Single $250│ credit per referral     │
 │ 2. Post-clean  │ Core: Biweekly    │ (stacks unlimited)      │
-│ quality check  │ $200/visit        │                         │
+│ quality check  │ $250/visit        │                         │
 │ (same-day      │ Premium: Weekly   │ Referred gets: First    │
 │ text: "How'd   │ $200 + quarterly  │ clean free (up to $250  │
 │ we do? 1-5")   │ deep clean        │ value)                  │
@@ -278,7 +278,7 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ recovery (if   │ laundry + fridge  │ Partnerships: 3         │
 │ below 4, mgr   │ $350/visit        │ (real estate agents,    │
 │ calls within   │                   │ interior designers,     │
-│ 2 hours)       │ LTV:CAC = 32:1    │ property managers)      │
+│ 2 hours)       │ LTV:CAC = 87:1    │ property managers)      │
 │                │                   │                         │
 │ NPS target: 70+│ Retention target: │ Tracking: Referral      │
 │                │ 88% annual        │ cards with QR codes +   │

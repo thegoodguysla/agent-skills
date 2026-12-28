@@ -140,10 +140,10 @@ Before testing, calculate required sample size:
 **Rule of thumb:**
 ```
 For 5% baseline, 20% relative lift detection:
-~25,000 visitors per variant needed
+~8,200 visitors per variant needed (80% power, 95% confidence)
 
 For 5% baseline, 50% relative lift detection:
-~4,000 visitors per variant needed
+~1,500 visitors per variant needed
 ```
 
 **Key insight:** The smaller the effect you want to detect, the more traffic you need. This is why bold changes are better—they're detectable with less traffic.

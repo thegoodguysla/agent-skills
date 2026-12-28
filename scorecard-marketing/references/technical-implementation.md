@@ -107,7 +107,7 @@ const questions = [
 function calculateCategoryScores(answers, questions) {
   const categories = {};
 
-  questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
+  questions.filter(q => q.category && shouldShowQuestion(q, answers)).forEach(q => {
     if (!categories[q.category]) {
       categories[q.category] = { total: 0, max: 0 };
     }
@@ -286,10 +286,12 @@ function contentLevel(percentage) {
 function getResultContent(scores) {
   return {
     overall: resultContent.overall[contentLevel(scores.overall)],
-    categories: Object.entries(scores.categories).map(([cat, score]) => ({
-      category: cat,
-      content: resultContent.categories[cat][contentLevel(score.percentage)]
-    }))
+    categories: Object.entries(scores.categories)
+      .map(([cat, score]) => ({
+        category: cat,
+        content: resultContent.categories[cat]?.[contentLevel(score.percentage)]
+      }))
+      .filter(entry => entry.content) // categories with no copy yet are left off the page
   };
 }
 ```
