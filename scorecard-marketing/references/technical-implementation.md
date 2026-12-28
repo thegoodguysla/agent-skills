@@ -153,11 +153,11 @@ function calculateWeightedScore(answers, questions) {
   questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
     const maxPoints = Math.max(0, ...(q.options || []).map(o => o.points));
 
-    weightedTotal += pointsFor(q, answers) * q.weight;
-    maxWeightedTotal += maxPoints * q.weight;
+    weightedTotal += pointsFor(q, answers) * (q.weight ?? 1);
+    maxWeightedTotal += maxPoints * (q.weight ?? 1);
   });
 
-  return Math.round((weightedTotal / maxWeightedTotal) * 100);
+  return maxWeightedTotal > 0 ? Math.round((weightedTotal / maxWeightedTotal) * 100) : 0;
 }
 ```
 

@@ -177,7 +177,7 @@ Identify every business invariant. Group objects that participate in the same in
 | "An order total must equal the sum of its lines" | Order, OrderLineItem | Order aggregate |
 | "A product must have at least one category" | Product, Category | Product aggregate (Category is a value object or ID reference) |
 | "An account balance must never go below the overdraft limit" | Account | Account aggregate (single entity) |
-| "A reservation cannot overlap with another for the same room" | Reservation | Reservation aggregate (overlap check is a domain service or repository query, not a cross-aggregate invariant) |
+| "A reservation cannot overlap with another for the same room" | Reservation | Reservation aggregate. A repository query is only a friendly pre-check: two concurrent requests can both pass it (write skew). Enforce the rule in the database with an exclusion constraint (`EXCLUDE USING gist`), SERIALIZABLE isolation with retry, or a lock on the room row |
 
 #### The Transaction Boundary Test
 

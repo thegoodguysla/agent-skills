@@ -39,10 +39,11 @@ class OrderController:
     def __init__(self, place_order: PlaceOrderInput):
         self._place_order = place_order
 
-    def create(self, http_request: dict) -> None:
-        # Translate HTTP data to Use Case request
+    def create(self, http_request: dict, customer_id: str) -> None:
+        # Translate HTTP data to Use Case request. The customer comes from the
+        # authenticated session, never from the request body.
         request = PlaceOrderRequest(
-            customer_id=http_request["customer_id"],
+            customer_id=customer_id,
             items=[
                 OrderItemRequest(
                     product_id=item["product_id"],
@@ -311,13 +312,16 @@ def create_app():
     def create_order():
         presenter = JsonOrderPresenter()
         place_order = PlaceOrderInteractor(order_repo, catalog, presenter)
-        OrderController(place_order).create(request.get_json())
+        OrderController(place_order).create(request.get_json(), customer_id=current_user_id())
         return presenter.view_model, presenter.status_code
 
     @app.post("/orders/<order_id>/cancel")
     def cancel_order(order_id):
         presenter = JsonOrderPresenter()
-        CancelOrderInteractor(order_repo, email_service, presenter).execute(order_id)
+        # Pass the actor so the use case can check that this customer owns the order
+        CancelOrderInteractor(order_repo, email_service, presenter).execute(
+            CancelOrderRequest(order_id=order_id, actor_id=current_user_id())
+        )
         return presenter.view_model, presenter.status_code
 
     return app

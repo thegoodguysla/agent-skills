@@ -65,6 +65,7 @@ Data crosses boundaries as simple data structures -- DTOs, structs, or primitive
 # Controller creates a simple DTO and passes it inward
 @dataclass(frozen=True)
 class TransferFundsRequest:
+    actor_id: str  # the authenticated user; the use case checks they own the source account
     source_account_id: str
     destination_account_id: str
     amount: str  # String to avoid float precision issues
@@ -72,8 +73,10 @@ class TransferFundsRequest:
 
 # Controller
 class TransferController:
-    def handle(self, http_body: dict) -> None:
+    def handle(self, http_body: dict, actor_id: str) -> None:
+        # actor_id comes from the authenticated session, never from the body
         request = TransferFundsRequest(
+            actor_id=actor_id,
             source_account_id=http_body["from"],
             destination_account_id=http_body["to"],
             amount=http_body["amount"],

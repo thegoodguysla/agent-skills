@@ -224,11 +224,12 @@ ALTER TABLE users RENAME COLUMN name TO full_name;
 | Step | Migration | Application Code |
 |------|-----------|-----------------|
 | 1. Expand | `ALTER TABLE users ADD COLUMN full_name VARCHAR(255);` | Writes to both `name` and `full_name` |
-| 2. Backfill | `UPDATE users SET full_name = name WHERE full_name IS NULL;` | Reads from `full_name`, falls back to `name` |
-| 3. Switch | No schema change | Reads and writes only `full_name` |
-| 4. Contract | `ALTER TABLE users DROP COLUMN name;` | Only uses `full_name` |
+| 2. Backfill | Only after every instance dual-writes, in batches: `UPDATE users SET full_name = name WHERE full_name IS DISTINCT FROM name AND id BETWEEN :lo AND :hi;` (or keep the columns in sync with a trigger) | Reads from `full_name`, falls back to `name`; still writes both |
+| 3. Read new | `ALTER TABLE users ALTER COLUMN name DROP NOT NULL;` (if it was NOT NULL) | Reads only `full_name`, still writes both |
+| 4. Switch | No schema change | Reads and writes only `full_name` |
+| 5. Contract | `ALTER TABLE users DROP COLUMN name;` | Only uses `full_name` |
 
-Each step is a separate deployment. Each step is individually rollback-safe.
+Each step is a separate deployment. Steps 1 to 4 can be rolled back; step 5 (DROP COLUMN) cannot, so take it only after step 4 has run cleanly in production and you have a backup.
 
 ### Example: Adding a NOT NULL Column
 
