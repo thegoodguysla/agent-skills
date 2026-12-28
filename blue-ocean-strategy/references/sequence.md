@@ -225,8 +225,8 @@ Cost Breakdown:
 Achievable Cost:                     $___________
 Gap (Target - Achievable):           $___________
 
-If gap > 0: Revisit ERRC or pricing model
-If gap <= 0: Proceed to Gate 4
+If gap < 0 (achievable cost is above target): Revisit ERRC or pricing model
+If gap >= 0: Proceed to Gate 4
 ```
 
 ## Gate 4: Adoption Hurdles

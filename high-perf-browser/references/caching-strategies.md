@@ -276,7 +276,8 @@ self.addEventListener('activate', event => {
     caches.keys().then(keys =>
       Promise.all(
         keys
-          .filter(key => key !== CACHE_NAME)
+          // only this app's old versions; never another app's caches on the same origin
+          .filter(key => key.startsWith('app-shell-') && key !== CACHE_NAME)
           .map(key => caches.delete(key))
       )
     )
