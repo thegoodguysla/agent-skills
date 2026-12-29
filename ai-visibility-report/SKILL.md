@@ -34,7 +34,7 @@ Diagnose WHY winners win (their presence in cited sources, structured comparison
 
 ## Budget
 
-Mentions endpoints can cost about $0.10 per call plus a fraction of a cent per returned row (check DataForSEO's current pricing and the cost field each response returns; cap `limit`); llm_response is the cost driver (est. $0.01-0.05 per sample; 10-15 prompts x 3 samples x 2 models = 60-90 calls). Keep total under $3.00 estimated; if sampling would exceed it, cut to 10 prompts x 3 x 1 model and say so in methodology. Hard cap $5. Log estimated spend per engine rules.
+Mentions endpoints can cost about $0.10 per call plus a fraction of a cent per returned row (use a response cost field if one is present, otherwise estimate from DataForSEO's published pricing; cap `limit`); llm_response is the cost driver (est. $0.01-0.05 per sample; 10-15 prompts x 3 samples x 2 models = 60-90 calls). Keep total under $3.00 estimated; if sampling would exceed it, cut to 10 prompts x 3 x 1 model and say so in methodology. Hard cap $5. Log estimated spend per engine rules.
 
 ## Output
 
