@@ -235,7 +235,7 @@ Retries are necessary because transient failures are real -- network blips, mome
 
 ### Retry Budget
 
-A retry budget limits the total percentage of retried requests across your entire fleet. Without a budget, a fleet of 100 instances each retrying 3 times can amplify load on a struggling downstream by 300x.
+A retry budget limits the total percentage of retried requests across your entire fleet. Without a budget, every client retrying 3 times can multiply load on a struggling downstream by up to 4x (and retries at several layers multiply: 3 layers of 3 retries is up to 64x).
 
 **Implementation:**
 - Track the ratio of retries to original requests over a sliding window (e.g., 1 minute)

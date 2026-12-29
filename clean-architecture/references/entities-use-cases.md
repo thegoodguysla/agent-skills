@@ -70,7 +70,7 @@ class Order:
         return self._customer_id
 
     def calculate_total(self) -> Money:
-        subtotal = sum(item.price * item.quantity for item in self._items)
+        subtotal = sum((item.price * item.quantity for item in self._items), Money("0"))
         return subtotal + self._calculate_tax(subtotal)
 
     def _calculate_tax(self, subtotal: Money) -> Money:
@@ -84,6 +84,8 @@ The methods on an entity enforce business invariants. They are not getters and s
 ```python
 class BankAccount:
     def withdraw(self, amount: Money) -> None:
+        if not amount > Money("0"):
+            raise InvalidAmountError(amount)
         if amount > self._balance:
             raise InsufficientFundsError(self._balance, amount)
         if self._is_frozen:
@@ -92,7 +94,7 @@ class BankAccount:
         self._record_transaction(TransactionType.WITHDRAWAL, amount)
 ```
 
-The `withdraw` method encapsulates business rules: you cannot withdraw more than the balance, and you cannot withdraw from a frozen account. These rules exist regardless of whether the system is a web app, a mobile app, or a batch process.
+The `withdraw` method encapsulates business rules: the amount must be positive, you cannot withdraw more than the balance, and you cannot withdraw from a frozen account. These rules exist regardless of whether the system is a web app, a mobile app, or a batch process.
 
 **3. Stable over time:**
 Entities change only when business rules change. A decision to migrate from PostgreSQL to DynamoDB should not require any entity modifications. A decision to change the web framework should not affect entities.

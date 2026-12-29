@@ -68,7 +68,7 @@ def transfer_funds(from_account, to_account, amount):
 ```typescript
 function transferFunds(from: Account, to: Account, amount: number): void {
   // Preconditions
-  if (amount <= 0) throw new PreconditionError(`Amount must be positive: ${amount}`);
+  if (!(amount > 0)) throw new PreconditionError(`Amount must be positive: ${amount}`); // also rejects NaN
   if (from.balance < amount) throw new PreconditionError(`Insufficient funds`);
   if (from.id === to.id) throw new PreconditionError(`Cannot self-transfer`);
 

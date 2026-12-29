@@ -178,9 +178,9 @@ Feature: User Authentication
 └── Documentation
     └── API docs (0.5 days)
 
-Subtotal: 10 days
-Buffer (20%): 2 days
-Total estimate: 12 days
+Subtotal: 10.5 days
+Buffer (20%): 2.1 days
+Total estimate: about 13 days
 ```
 
 ### The Rule of Small Tasks
