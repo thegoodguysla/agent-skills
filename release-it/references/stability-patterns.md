@@ -92,32 +92,54 @@ class CircuitBreaker:
     state = CLOSED
     failure_count = 0
     last_failure_time = null
+    generation = 0          # bumps on every state change
+    probes_in_flight = 0
+    max_probes = 1          # half-open trial requests allowed at once
 
     function call(operation):
-        if state == OPEN:
-            if now() - last_failure_time > recovery_timeout:
-                state = HALF_OPEN
-            else:
-                raise CircuitOpenException()
+        with lock:          # state checks and changes are atomic
+            if state == OPEN:
+                if now() - last_failure_time > recovery_timeout:
+                    set_state(HALF_OPEN)
+                else:
+                    raise CircuitOpenException()
+            if state == HALF_OPEN:
+                if probes_in_flight >= max_probes:
+                    raise CircuitOpenException()   # everyone else waits for the probe
+                probes_in_flight += 1
+            my_generation = generation
 
         try:
             result = operation()
-            on_success()
+            on_result(my_generation, success=true)
             return result
         catch Exception:
-            on_failure()
+            on_result(my_generation, success=false)
             raise
 
-    function on_success():
-        if state == HALF_OPEN:
-            state = CLOSED
-        failure_count = 0
+    function on_result(my_generation, success):
+        with lock:
+            if my_generation != generation:
+                return      # late result from before a state change: ignore it
+            if state == HALF_OPEN:
+                probes_in_flight -= 1
+                set_state(CLOSED if success else OPEN)   # any failed probe reopens
+                return
+            if success:
+                failure_count = 0
+            else:
+                failure_count += 1
+                last_failure_time = now()
+                if failure_count >= threshold:
+                    set_state(OPEN)
 
-    function on_failure():
-        failure_count += 1
-        last_failure_time = now()
-        if failure_count >= threshold:
-            state = OPEN
+    function set_state(new_state):
+        state = new_state
+        generation += 1
+        failure_count = 0
+        probes_in_flight = 0
+        if new_state == OPEN:
+            last_failure_time = now()
 ```
 
 ---

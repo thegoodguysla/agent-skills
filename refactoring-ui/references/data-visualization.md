@@ -405,11 +405,12 @@ Revenue ──────────────────────
 ### Screen Reader Support
 
 ```html
-<figure role="img" aria-label="Bar chart showing monthly revenue">
-  <figcaption class="sr-only">
+<figure aria-describedby="revenue-summary">
+  <svg role="img" aria-label="Bar chart showing monthly revenue">...</svg>
+  <!-- role="img" sits on the svg, not the figure, so the caption stays readable -->
+  <figcaption id="revenue-summary" class="sr-only">
     Revenue by month: January $10,000, February $12,000...
   </figcaption>
-  <svg>...</svg>
 </figure>
 ```
 
