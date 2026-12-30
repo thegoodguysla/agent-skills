@@ -281,7 +281,7 @@ Exit checklist:
 - [ ] MARKETING.md's Before / During / After grid has no empty AFTER squares (Experience, Lifetime Value, Referrals).
 - [ ] At least one bold experiment is running to significance with pre-committed metrics.
 
-Close the tracker: every phase `done` or `skipped: reason`, and any open Next Actions carried into the artifacts they belong to. Then route forward:
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, and any open Next Actions carried into the artifacts they belong to. Then route forward:
 
 - When the growth loops belong inside the product, continue with the `grow-app` skill.
 - When the site is beyond saving and a rebuild is cheaper, continue with the `create-website` skill.

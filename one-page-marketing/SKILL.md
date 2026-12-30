@@ -332,6 +332,9 @@ The direct-response doctrine that underpins all nine squares -- every campaign s
 | Do you know your CAC per channel? | Flying blind on media spend | Set up per-channel tracking; calculate CAC weekly |
 | Do you have a lead magnet converting at 20%+ on its landing page? | Lead capture is underperforming | Test new lead magnets; optimize the opt-in page |
 | Do you have an automated 5+ email sequence for new leads? | Leads go cold without nurture | Build a welcome sequence from the nurture templates |
+| Does every new lead hear back within minutes, and do you know your lead-to-customer conversion rate? | Leads leak before the sale | Set a speed-to-lead target and track conversion weekly |
+| Do new customers get a defined onboarding experience that makes them feel looked after? | Buyers' remorse and churn | Map the first 30 days and add one moment that delights |
+| Do you know customer lifetime value and have one planned way to raise it (upsell, ascension, renewal)? | Revenue stops at the first sale | Add one offer for existing customers and track LTV |
 | Do you proactively ask for referrals with a script and system? | Your best channel is left to chance | Design a referral program from the referral frameworks |
 
 ## Further Reading

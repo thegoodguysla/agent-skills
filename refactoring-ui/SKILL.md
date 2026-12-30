@@ -119,13 +119,13 @@ See [references/advanced-patterns.md](references/advanced-patterns.md) when desi
 
 | Context | Color Strategy | Example |
 |---------|---------------|---------|
-| **Primary palette** | 9 shades (50-900) of brand color | Blue-500 buttons, Blue-100 backgrounds |
+| **Primary palette** | 9 shades (50-900) of brand color | Blue-600 buttons with white text (Blue-500 is under 4.5:1), Blue-100 backgrounds |
 | **Semantic colors** | Success/warning/error with shade ranges | Green-500 success, Red-500 errors |
-| **Text colors** | Three levels: dark, medium, light | `text-gray-900`, `text-gray-600`, `text-gray-400` |
+| **Text colors** | Three levels: dark, medium, light | `text-gray-900`, `text-gray-600`, `text-gray-500` (gray-400 fails 4.5:1 on white; use it only for disabled or decorative text) |
 
 **CSS patterns:**
-- `text-gray-900`(dark) `text-gray-600`(medium) `text-gray-400`(light)
-- `bg-blue-50` for subtle backgrounds, `bg-blue-500` for primary actions
+- `text-gray-900`(dark) `text-gray-600`(medium) `text-gray-500`(light, still 4.5:1 on white)
+- `bg-blue-50` for subtle backgrounds, `bg-blue-600` with white text for primary actions
 - `border-gray-200` for subtle borders, `border-gray-300` for stronger
 
 See [references/theming-dark-mode.md](references/theming-dark-mode.md) when building a dark theme — hex shade scales, why darkest is `#111827` not black (halation), and conveying elevation via lightness instead of shadow. See [references/accessibility-depth.md](references/accessibility-depth.md) when contrast, focus rings, keyboard nav, or screen-reader support is in scope — full WCAG 2.1 AA checklist and fixes.

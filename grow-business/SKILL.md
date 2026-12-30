@@ -254,9 +254,9 @@ Exit checklist:
 - [ ] OFFER.md: a scored Grand Slam Offer, a persuasion audit, and the price-holding playbook
 - [ ] STRATEGY.md names a beachhead with a whole-product checklist; CUSTOMER.md records the pragmatist segment
 - [ ] METRICS.md names the OMTM, its counter-metric, and the line in the sand
-- [ ] GROW-BUSINESS-PLAN.md: every phase `done` or `skipped: reason`, with Key Decisions logged
+- [ ] GROW-BUSINESS-PLAN.md: every phase `done`, `deferred: reason` or `skipped: reason`, with Key Decisions logged
 
-Close the tracker: every phase `done` or `skipped: reason`, and Next Actions carried into the artifacts as owned checkboxes. Growth without retention is a leaky bucket — before pouring more pipeline in, confirm Phase 8's stickiness metric is holding. Then route forward:
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, and Next Actions carried into the artifacts as owned checkboxes. Growth without retention is a leaky bucket — before pouring more pipeline in, confirm Phase 8's stickiness metric is holding. Then route forward:
 
 - When growth stalls because the fundamentals underneath it are broken — retention, churn, operational drag — continue with the `improve-business` skill.
 - When the product itself must carry the growth loops — in-app referrals, network features, instrumentation — continue with the `grow-app` skill.

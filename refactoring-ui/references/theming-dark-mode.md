@@ -286,8 +286,11 @@ module.exports = {
 }
 
 [data-theme="dark"] .btn-primary {
-  /* Often same or slightly adjusted */
-  background: var(--primary-dark);
+  /* Light text needs a dark enough fill: #2563eb with white text is about 5.2:1.
+     If the dark theme uses a lighter blue such as #60a5fa, switch the text to a dark ink
+     (#0f172a on #60a5fa is about 7:1) instead of keeping white */
+  background: #2563eb;
+  color: white;
 }
 
 /* Secondary button */

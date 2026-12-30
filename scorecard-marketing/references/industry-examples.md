@@ -244,7 +244,11 @@ It'll only take another [X] minutes, and you'll get:
 - [Bonus if applicable]
 
 [Signature]
+[Company, postal address]
+Unsubscribe: [one-click link]
 ```
+
+Send this only when the person agreed to email when they gave their address on the quiz, and never again after they unsubscribe.
 
 ### Follow-Up Sequence (3-email minimum)
 

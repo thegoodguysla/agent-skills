@@ -84,7 +84,7 @@ See [references/four-failures.md](references/four-failures.md) when a product is
 
 **Core concept:** Customers differ in what they need and what they will pay, so a single offer at a single price overcharges some and undercharges the rest. Segment by needs, value, and WTP — not by demographics or firmographics — and design a distinct offer for each segment worth serving.
 
-**Why it works:** Averages lie: a market with average WTP of $50 may contain nobody who would pay $50 — half value the product at $20, half at $100. One $50 product loses both halves. Segment-specific offers recover the high end's money and the low end's volume, and the segmentation tells sales who they are talking to before the demo starts.
+**Why it works:** Averages lie: a market with average WTP of $60 may contain nobody who values the product at $60. Half value it at $20, half at $100. One $60 product loses the whole low half and leaves $40 a head on the table with the high half. Segment-specific offers recover the high end's money and the low end's volume, and the segmentation tells sales who they are talking to before the demo starts.
 
 **Key insights:**
 - Segment on WTP and needs first, then find observable markers (size, industry, use case) that identify each segment — never the reverse

@@ -94,8 +94,8 @@ P["ai-rewrite"] = lambda n: phase(
     "Answer block under the H1, two more liftable passages, a table, sourced numbers, date in view, "
     "schema. Fact check every link and statistic before it ships.",
     "Use `seo-geo-content` on the top 3 pages from the visibility report, then `content-fact-check`.",
-    "Which three pages first? Approve each rewrite.",
-    "Extend docs/WEBSITE.md `## Page Briefs` with the rewrites and their fact-check reports. Update the tracker.",
+    "Which three pages first? Approve each rewrite, then give an explicit go-ahead before each one is published.",
+    "Extend docs/WEBSITE.md `## Page Briefs` with the rewrites and their fact-check reports. Log each published change in docs/EXPERIMENTS.md (Rule 8). Update the tracker.",
     "Three pages are rewritten, fact checked and live.")
 
 P["ai-track"] = lambda n: phase(

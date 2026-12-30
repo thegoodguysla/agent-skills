@@ -247,7 +247,7 @@ Exit checklist — every box tied to an artifact that must exist:
 - [ ] POSITIONING.md one-liner passes the 30-second outsider test
 - [ ] OFFER.md holds a priced Grand Slam offer backed by willingness-to-pay evidence and a price metric
 
-Close the tracker: every phase `done` or `skipped: reason`, and any open Next Actions carried into the relevant artifacts. Forward routing: when the beachhead is chosen and first customers are paying, continue with the `grow-business` skill to add revenue and customers. When the validated idea needs a software product built, continue with the `create-app` skill.
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, and any open Next Actions carried into the relevant artifacts. Forward routing: when the beachhead is chosen and first customers are paying, continue with the `grow-business` skill to add revenue and customers. When the validated idea needs a software product built, continue with the `create-app` skill.
 
 <!-- next-step:start -->
 ## Next Step

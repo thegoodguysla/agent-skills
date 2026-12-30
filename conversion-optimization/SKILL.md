@@ -75,7 +75,7 @@ Phases run in the listed order — each assumes the previous phase's artifact ex
 **Brief (fallback):** A good metric is a comparative ratio that changes what you do next; totals and
 cumulative charts are vanity. Express each step of the flow as a conversion rate, compare against your
 own history and published benchmarks (e-commerce converts ~1-3% of visitors; landing pages on paid
-traffic low single digits), and find the biggest absolute drop on the highest-value path. Pick the One
+traffic low single digits), and find the leak with the most recoverable value (gap to benchmark × downstream conversion × value), not the biggest raw drop, on the highest-value path. Pick the One
 Metric That Matters for this journey, pair it with a counter-metric so it can't be gamed (signup rate
 × 30-day retention), and draw a line in the sand: target, date, pre-committed miss response. Cohort
 and segment (channel, device, plan) — one collapsing segment hides inside a flat average.
@@ -250,7 +250,7 @@ Exit checklist — every box tied to an artifact:
 - [ ] The flow's forms and steps carry no severity-4 friction without an owner (FUNNEL.md Flow Friction Audit).
 - [ ] Each shipped change is an Experiment Card with a pre-committed metric and a recorded verdict (EXPERIMENTS.md).
 
-Close the tracker: remaining Next Actions carried into FUNNEL.md and EXPERIMENTS.md so nothing is lost. Then route forward: when the flow converts and needs more qualified traffic, continue with the `grow-website` skill; when the leak has moved past conversion into engagement and retention, continue with the `improve-app` skill; when the whole site — look, typography, speed, message — needs the broader pass, continue with the `improve-website` skill.
+Close the tracker: remaining Next Actions carried into FUNNEL.md and EXPERIMENTS.md so nothing is lost. Then route forward: when the flow converts and needs more qualified traffic, continue with the `grow-website` skill; when the leak has moved past conversion into engagement and retention, continue with the `grow-app` skill; when the whole site — look, typography, speed, message — needs the broader pass, continue with the `improve-website` skill.
 
 <!-- next-step:start -->
 ## Next Step

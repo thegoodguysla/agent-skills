@@ -227,7 +227,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 - [ ] At least one lean-ux experiment has resolved with a recorded verdict, and invalidated ideas are out of the backlog.
 - [ ] The retention bar set at intake is met — or the remaining gap is quantified — before any acquisition phase runs.
 
-Close the tracker: every phase `done` or `skipped`, with Next Actions carried into PRODUCT.md, METRICS.md, and EXPERIMENTS.md. Then route forward:
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, with Next Actions carried into PRODUCT.md, METRICS.md, and EXPERIMENTS.md. Then route forward:
 
 - When engagement mechanics cannot fix a product held back by broken UX or performance, continue with the `improve-app` skill.
 - When the app is sticking and the business around it must keep pace — revenue, channels, operations — continue with the `grow-business` skill.

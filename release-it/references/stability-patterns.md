@@ -113,11 +113,20 @@ class CircuitBreaker:
             result = operation()
             on_result(my_generation, success=true)
             return result
+        catch Cancelled:
+            # A cancelled call says nothing about the dependency: neutral, just free the probe slot
+            on_cancel(my_generation)
+            raise
         catch Exception as e:
             # Only infrastructure failures (timeouts, connection errors, 5xx) trip the breaker;
-            # 4xx, validation errors and cancellations count as a healthy dependency
+            # 4xx and validation errors count as a healthy dependency
             on_result(my_generation, success=not counts_as_failure(e))
             raise
+
+    function on_cancel(my_generation):
+        with lock:
+            if my_generation == generation and state == HALF_OPEN:
+                probes_in_flight -= 1   # stay HALF_OPEN; the next call becomes the probe
 
     function on_result(my_generation, success):
         with lock:

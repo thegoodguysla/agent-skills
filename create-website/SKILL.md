@@ -261,7 +261,7 @@ Exit checklist:
 - [ ] The Steve Jobs review returned INSANELY GREAT — not "pretty good" — and the cut list is applied
 - [ ] Every scarcity claim, testimonial, and guarantee on the page is true
 
-Close the tracker: every phase `done` or `skipped: reason`, with any remaining Next Actions carried into the artifacts as checkboxes. Then route forward: when the site is live and conversion data starts arriving, continue with the `improve-website` skill to turn today's assumptions into tested wins. When the website sells a product that now needs building, continue with the `create-app` skill.
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, with any remaining Next Actions carried into the artifacts as checkboxes. Then route forward: when the site is live and conversion data starts arriving, continue with the `improve-website` skill to turn today's assumptions into tested wins. When the website sells a product that now needs building, continue with the `create-app` skill.
 
 <!-- next-step:start -->
 ## Next Step

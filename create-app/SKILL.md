@@ -237,7 +237,7 @@ Exit checklist:
 - [ ] TESTING.md shows the core use case tested with no infrastructure and the tracer bullet running end-to-end.
 - [ ] STRATEGY.md's No-List and a shaped next feature exist if shipping continues.
 
-Close the tracker: every phase `done` or `skipped: reason`, Key Decisions captured, and Next Actions carried into the artifacts (not left in the tracker). Forward routing:
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, Key Decisions captured, and Next Actions carried into the artifacts (not left in the tracker). Forward routing:
 
 - When the idea underneath the app turns out to be unvalidated, or is really a commercial-model question, continue with the `create-business` skill.
 - When the app grows past its first architecture and the structure itself becomes the hard problem, continue with the `design-code-architecture` skill.

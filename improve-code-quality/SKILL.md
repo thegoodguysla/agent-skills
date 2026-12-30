@@ -273,7 +273,7 @@ Exit checklist — every box tied to an artifact:
 - [ ] Database isolation level known and read-then-write paths locked (ARCHITECTURE.md Data & Storage Decisions).
 - [ ] No untracked hacks remain; every deferred item is a Debt Ledger row with priority (TECH-DEBT.md).
 
-Close the tracker: every phase `done` or `skipped: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the codebase is old and large rather than young and messy, continue with the `remove-technical-debt` skill; when the next system deserves deliberate structure from day one, continue with the `design-code-architecture` skill.
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, with remaining Next Actions carried into the TECH-DEBT.md Debt Ledger so nothing is lost. Then route forward: when the codebase is old and large rather than young and messy, continue with the `remove-technical-debt` skill; when the next system deserves deliberate structure from day one, continue with the `design-code-architecture` skill.
 
 <!-- next-step:start -->
 ## Next Step

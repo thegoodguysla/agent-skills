@@ -1,6 +1,6 @@
 # Phase 1: Discovery
 
-Goal: map the category and land on a final competitor set of 4-8 brands (client + provided competitors + 3-5 recommended).
+Goal: map the category and land on a final competitor set of 4-8 brands (client + provided competitors + recommended ones, never above the cap below).
 
 ## Steps
 
@@ -21,7 +21,7 @@ Goal: map the category and land on a final competitor set of 4-8 brands (client 
 
 ## Output
 
-A table: brand, URL, source (provided / search / DataForSEO), one-line rationale ("competes for X positioning with Y ICP"). Recommend 3-5 beyond any provided. Flag one as "top competitor" (closest positioning + strongest visible traction). The top competitor is used for the Phase 3 keyword gap.
+A table: brand, URL, source (provided / search / DataForSEO), one-line rationale ("competes for X positioning with Y ICP"). Recommend up to 3-5 beyond any provided, only as many as fit under the cap (LITE: 5 competitors in all; FULL: 7). With 5 provided on LITE, recommend none and note who else you would have added. Flag one as "top competitor" (closest positioning + strongest visible traction). The top competitor is used for the Phase 3 keyword gap.
 
 ## Judgment rules
 

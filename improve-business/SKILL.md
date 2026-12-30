@@ -283,7 +283,7 @@ Exit checklist:
 - [ ] docs/METRICS.md names one OMTM, a counter-metric, and a line in the sand
 - [ ] docs/OFFER.md is repriced from validated WTP, and docs/CUSTOMER.md records the real drivers surfaced in renewals
 
-Close the tracker: every phase `done` or `skipped: reason`, and carry each open Next Action into the relevant artifact as a checkbox or table row with an owner. Then route forward:
+Close the tracker: every phase `done`, `deferred: reason` or `skipped: reason`, and carry each open Next Action into the relevant artifact as a checkbox or table row with an owner. Then route forward:
 
 - When the fundamentals work again and the goal shifts to expansion, continue with the `grow-business` skill.
 - When the product itself is what drags the business down, continue with the `improve-app` skill.

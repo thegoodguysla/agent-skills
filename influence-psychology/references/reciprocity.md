@@ -138,6 +138,8 @@ opportunity you might not have seen.
 If you want, I can share 2-3 more ideas like this. Just let me know.
 
 [Signature]
+[Company, postal address]
+If you'd rather not hear from me, reply "no thanks" and I won't write again.
 ```
 
 ### The Post-Purchase Surprise

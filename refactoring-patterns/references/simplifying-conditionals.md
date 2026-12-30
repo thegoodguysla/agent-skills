@@ -34,7 +34,7 @@ A long `if` statement with a compound condition and multi-line branches forces t
 ```javascript
 function calculateCharge(date, quantity, plan) {
   let charge;
-  if (date.getMonth() >= 6 && date.getMonth() <= 8) {
+  if (date.getMonth() >= 5 && date.getMonth() <= 7) {
     charge = quantity * plan.summerRate;
   } else {
     charge = quantity * plan.regularRate + plan.regularServiceCharge;
@@ -71,7 +71,7 @@ function regularCharge(quantity, plan) {
 
 | Condition Expression | Good Name |
 |---------------------|-----------|
-| `date.getMonth() >= 6 && date.getMonth() <= 8` | `isSummer(date)` |
+| `date.getMonth() >= 5 && date.getMonth() <= 7` | `isSummer(date)` |
 | `user.age >= 18 && user.hasConsent` | `isEligible(user)` |
 | `cart.total > 100 && !cart.hasPromo` | `qualifiesForDiscount(cart)` |
 | `retries < MAX && !response.ok` | `shouldRetry(retries, response)` |
