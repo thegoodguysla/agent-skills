@@ -233,10 +233,16 @@ function initTheme() {
 ```
 
 ```javascript
-// tailwind.config.js
+// Tailwind v3: tailwind.config.js
 module.exports = {
   darkMode: 'class', // or 'media' for system preference only
 }
+```
+
+```css
+/* Tailwind v4: no config file; in your main CSS (v4 follows the system preference by default) */
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 ```
 
 ---

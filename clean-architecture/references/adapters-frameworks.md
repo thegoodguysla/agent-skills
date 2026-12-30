@@ -133,6 +133,8 @@ class OrderRepository(ABC):
 # Gateway in the Adapters circle
 class PostgresOrderRepository(OrderRepository):
     def __init__(self, connection_pool):
+        # The pool must return dict rows (psycopg: ConnectionPool(url, kwargs={"row_factory": dict_row}))
+        # so row["id"] works below
         self._pool = connection_pool
 
     def save(self, order: Order) -> None:
@@ -305,7 +307,7 @@ from flask import Flask, request
 
 def create_app():
     # Concrete infrastructure
-    db_pool = create_connection_pool(os.environ["DATABASE_URL"])
+    db_pool = create_connection_pool(os.environ["DATABASE_URL"])  # configured to return dict rows
     email_client = SendGridClient(os.environ["SENDGRID_API_KEY"])
 
     # Gateways (implement interfaces)

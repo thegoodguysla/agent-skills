@@ -105,6 +105,8 @@ A postcondition defines what the function guarantees upon successful completion.
 
 **Python:**
 ```python
+from collections import Counter
+
 def sort_list(items: list) -> list:
     result = sorted(items)
 
@@ -113,7 +115,7 @@ def sort_list(items: list) -> list:
     assert all(result[i] <= result[i+1] for i in range(len(result)-1)), (
         "Result must be sorted"
     )
-    assert set(result) == set(items), "Sort must preserve elements"
+    assert Counter(result) == Counter(items), "Sort must preserve elements and their counts"
 
     return result
 ```
@@ -294,7 +296,8 @@ def get_day_name(day_number):
         case 6: return "Saturday"
         case 7: return "Sunday"
         case _:
-            assert False, f"Invalid day number: {day_number}"  # "can't happen"
+            # raise, not assert False: python -O strips asserts
+            raise AssertionError(f"Invalid day number: {day_number}")  # "can't happen"
 ```
 
 ### Assertion Placement Guide

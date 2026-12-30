@@ -63,7 +63,7 @@ THE INDUSTRY STANDARD
 ├── Power: Most capable animation library
 ├── Performance: Optimized for 60fps
 ├── Ecosystem: ScrollTrigger, SplitText, MorphSVG
-└── License: Free for most uses, paid for some plugins
+└── License: Free for everyone, including every plugin (since Webflow's 2025 change)
 
 INSTALLATION
 npm install gsap
@@ -74,7 +74,7 @@ CORE PLUGINS (free)
 ├── Draggable - drag interactions
 └── MotionPath - animate along SVG paths
 
-CLUB PLUGINS (paid)
+BONUS PLUGINS (formerly paid Club plugins, now free)
 ├── SplitText - text splitting for animation
 ├── MorphSVG - shape morphing
 ├── DrawSVG - line drawing effects

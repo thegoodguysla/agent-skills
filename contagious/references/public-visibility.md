@@ -165,7 +165,7 @@ A systematic approach to designing products and features for public visibility.
 
 | Decision | Invisible Option | Visible Option | Choose |
 |----------|-----------------|----------------|--------|
-| User achievements | Private profile | Public profile with opt-out | Visible |
+| User achievements | Private profile | Public profile the user opts into (default private, per privacy law) | Visible, opt-in |
 | Product outputs | Unbranded | Branded with opt-out | Visible |
 | Usage status | Hidden | "Currently using [product]" | Visible |
 | Milestones | Internal notification | Shareable card | Visible |

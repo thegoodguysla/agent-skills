@@ -156,7 +156,7 @@ Experiments are the engine of learning in Lean UX. The right experiment answers 
 - You need high-confidence evidence to justify a significant investment
 
 **When NOT to use:**
-- Traffic is too low for statistical significance (fewer than 1,000 users per variant)
+- Traffic is too low to reach the computed sample size per variant in a few weeks (see the sample-size rule below)
 - The concept is entirely new (test with prototypes first)
 - The change is too small to produce a detectable effect
 
@@ -294,7 +294,7 @@ A mature Lean UX team runs experiments every week. Here is a sample cadence:
 |---------|-------|------------|
 | Leading questions | Facilitator hints at the "right" answer | Use neutral prompts: "What would you do next?" not "Would you click here?" |
 | Confirmation bias | Team sees only evidence that supports their idea | Assign a devil's advocate; review raw data before discussing |
-| Too few participants | Results are unreliable | Minimum 5 for qualitative, 1,000+ per variant for A/B |
+| Too few participants | Results are unreliable | Minimum 5 for qualitative; for A/B, the computed sample size per variant |
 | No success criteria | Any result is interpreted as success | Define thresholds before running the experiment |
 | Testing too late | Feature is already built; team is reluctant to change | Test early with low-fidelity artifacts; never skip the prototype stage |
 | Wrong audience | Testing with colleagues instead of real users | Recruit external participants matching the target persona |
@@ -309,7 +309,7 @@ Quick reference for choosing and running experiments:
 | Does the flow work? | Paper or clickable prototype | 1-2 days | 5 users |
 | Is the solution valuable? | Concierge MVP | 1-2 weeks | 5-10 users |
 | Does the "smart" feature feel right? | Wizard of Oz | 1-2 weeks | 5-10 users |
-| Which design wins? | A/B test | 2-4 weeks | 1,000+ per variant |
+| Which design wins? | A/B test | 2-4 weeks | Computed sample size per variant (often 10,000+) |
 | What do users really need? | Customer interview | 1 day | 5-8 users |
 | How do users organize information? | Card sort | 3 hours | 10-15 users |
 | What do users notice first? | First-click or 5-second test | 4 hours | 20+ users |

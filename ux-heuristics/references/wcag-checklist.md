@@ -100,7 +100,7 @@ Users must be able to operate the interface.
 |-----------|-------------|-------------|
 | 2.1.1 Keyboard | All functionality works with keyboard | Navigate with Tab, Enter, Space |
 | 2.1.2 No Keyboard Trap | Focus can always move away | Tab through everything |
-| 2.1.4 Character Key Shortcuts (AA) | Single-key shortcuts can be disabled | Check for shortcut conflicts |
+| 2.1.4 Character Key Shortcuts (A) | Single-key shortcuts can be disabled | Check for shortcut conflicts |
 
 **Pass criteria:**
 - [ ] All interactive elements are focusable
@@ -157,10 +157,10 @@ Users must be able to operate the interface.
 
 | Criterion | Requirement | How to Test |
 |-----------|-------------|-------------|
-| 2.5.1 Pointer Gestures (AA) | Complex gestures have simple alternatives | Check for alternatives |
-| 2.5.2 Pointer Cancellation (AA) | Actions on up-event, cancelable | Test click/drag behavior |
-| 2.5.3 Label in Name (AA) | Accessible name contains visible label | Compare visible/accessible names |
-| 2.5.4 Motion Actuation (AA) | Motion-based actions have alternatives | Check for non-motion options |
+| 2.5.1 Pointer Gestures (A) | Complex gestures have simple alternatives | Check for alternatives |
+| 2.5.2 Pointer Cancellation (A) | Actions on up-event, cancelable | Test click/drag behavior |
+| 2.5.3 Label in Name (A) | Accessible name contains visible label | Compare visible/accessible names |
+| 2.5.4 Motion Actuation (A) | Motion-based actions have alternatives | Check for non-motion options |
 
 **Pass criteria:**
 - [ ] Pinch, swipe have tap alternatives

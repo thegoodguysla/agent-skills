@@ -100,6 +100,8 @@ You should be able to extend the behavior of a system without modifying existing
 ### The Strategy Pattern Approach
 
 ```python
+from __future__ import annotations  # ShippingStrategy is defined below
+
 # Closed for modification -- this code doesn't change when new shipping methods are added
 class OrderService:
     def __init__(self, shipping_strategy: ShippingStrategy):

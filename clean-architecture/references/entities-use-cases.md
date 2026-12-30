@@ -268,6 +268,9 @@ Request models are simple data structures that carry input data across the bound
 - May contain validation hints but not validation logic dependent on external state
 
 ```python
+from __future__ import annotations  # lets these classes refer to ones defined below
+from dataclasses import dataclass
+
 @dataclass(frozen=True)
 class PlaceOrderRequest:
     customer_id: str
