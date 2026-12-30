@@ -455,7 +455,7 @@ SRCSET FOR RESOLUTION
   font-family: 'Display';
   src: url('/fonts/display.woff2') format('woff2');
   font-display: swap; /* or optional for non-critical */
-  unicode-range: U+0000-00FF; /* Subset to Latin */
+  unicode-range: U+0000-00FF, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC; /* Subset to Latin */
 }
 </style>
 ```

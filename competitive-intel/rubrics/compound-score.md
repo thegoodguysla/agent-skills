@@ -26,6 +26,8 @@ Content Engine: cadence 0/mo = 0, under 2 = 10, 2 to under 4 = 25, 4 or more = 4
 
 Brand Craft: mean of uniqueness, consistency, comprehension x 10.
 
+Relative scores: when the set maximum for a component is zero (every brand has no rank, traffic or keywords), score that component 0 for every brand. Use one authority source for the whole set: if DataForSEO rank is missing for any brand, use the fallback source (Moz DA or Ahrefs DR) for every brand and name it in the methodology.
+
 Compound Score = sum of (pillar score / 100 x weight), rounded to integer.
 
 ## Presentation rules

@@ -37,7 +37,7 @@ Revenue Goal
 | Meetings needed | Discovery calls | 640 | 320 / 0.50 |
 | Meeting book rate | Response to meeting | 33% | Historical data |
 | Responses needed | Email replies | 1,940 | 640 / 0.33 |
-| Response rate | Email to response | 10% | Historical data |
+| Response rate | Per email sent (not per prospect or sequence) | 10% | Historical data |
 | Emails needed | Total outbound | 19,400 | 1,940 / 0.10 |
 | Emails per SDR per year | Capacity | 6,000 | ~500/month x 12 |
 | SDRs needed | Headcount | 3.2 (round to 4) | 19,400 / 6,000 |
@@ -63,10 +63,10 @@ Revenue Goal
 |----------|-------------|----------|------------|
 | Active deals at once | 10 | 15 | 20 |
 | Average sales cycle | 90 days | 60 days | 45 days |
-| Deals per quarter | 10 | 15 | 20 |
+| Deals per quarter (active x 90 / cycle days) | 10 | 22.5 | 40 |
 | Win rate | 20% | 25% | 30% |
-| Closed deals per quarter | 2 | 3.75 | 6 |
-| Closed deals per year | 8 | 15 | 24 |
+| Closed deals per quarter | 2 | 5.6 | 12 |
+| Closed deals per year | 8 | 22.5 | 48 |
 
 ### SDR:AE Ratio Calculation
 

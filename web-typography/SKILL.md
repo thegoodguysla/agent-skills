@@ -253,7 +253,7 @@ h1 { font-size: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
   font-family: 'Custom Font';
   src: url('/fonts/custom.woff2') format('woff2');
   font-display: swap;
-  unicode-range: U+0000-00FF; /* Latin subset */
+  unicode-range: U+0000-00FF, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC; /* Latin subset */
 }
 /* In <head>: <link rel="preload" href="/fonts/custom.woff2" as="font" type="font/woff2" crossorigin> */
 ```

@@ -114,15 +114,17 @@ P["ai-content"] = lambda n: phase(
     "Fill the gaps the answer check found with pages built to be quoted.",
     "One buyer question per page. Brief first, answer block, table, sources, schema, fact check.",
     "Use `seo-geo-content` for each `easy_win` prompt, then `content-fact-check`.",
-    "Which prompts get a page this month?",
+    "Which prompts get a page this month? Approve each finished page before it is published.",
     "Extend docs/AI-SEARCH.md `## Page Map`. Update the tracker.",
     "Each chosen prompt has a live, fact-checked page.")
 
 P["ai-links"] = lambda n: phase(
     n, "Get listed where the answers come from", "ai-citation-backlinks + directory-blitz",
     "Win the lists, directories and comparisons AI engines cite.",
-    "Targets come from the cited domains in your answer checks. Free first. Drafts only, a person "
-    "sends. Verify live on the destination site.",
+    "Targets come from the cited domains in your answer checks. Outreach is drafted and a person "
+    "sends it. Directory listings follow directory-blitz: free listings only, search for an "
+    "existing listing first, stop on any CAPTCHA, payment or phone check, never publish a home "
+    "address, and submit only the batch the owner approved. Verify live on the destination site.",
     "Use `ai-citation-backlinks` to rank targets and `directory-blitz` for listing batches.",
     "Approve the target list and the listing copy.",
     "Extend docs/AI-SEARCH.md `## Listings`. Update the tracker.",

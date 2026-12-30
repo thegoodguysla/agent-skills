@@ -95,21 +95,29 @@ class PlaceOrderOutputPort(ABC):
 
 # Defined in the Use Case circle
 class PlaceOrderInteractor:
-    def __init__(self, order_repo: OrderRepository, presenter: PlaceOrderOutputPort):
+    def __init__(self, order_repo: OrderRepository, catalog: ProductCatalog, presenter: PlaceOrderOutputPort):
         self.order_repo = order_repo
+        self.catalog = catalog  # prices come from the catalog, never from the request
         self.presenter = presenter
 
     def execute(self, request: PlaceOrderRequest) -> None:
-        order = Order.create(request.items, request.customer_id)
-        self.order_repo.save(order)
-        self.presenter.present_success(OrderResponse(
+        # Simplified; see entities-use-cases.md for validation
+        order = Order.create(
+            items=[OrderItem(i.product_id, quantity=i.quantity, price=self.catalog.price_of(i.product_id))
+                   for i in request.items],
+            customer_id=request.customer_id,
+        )
+        # Build the response before saving, so a mapping error cannot leave a silent saved order
+        response = OrderResponse(
             order_id=order.id,
             total=str(order.calculate_total()),
             status=order.status.value,
             estimated_delivery=None,
             items=[OrderItemResponse(product_name=i.product_id, quantity=i.quantity,
                                      line_total=str(i.price * i.quantity)) for i in order.items],
-        ))
+        )
+        self.order_repo.save(order)
+        self.presenter.present_success(response)
 
 # Defined in the Adapters circle -- implements the Use Case's interface
 class JsonOrderPresenter(PlaceOrderOutputPort):

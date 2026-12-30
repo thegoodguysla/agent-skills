@@ -210,6 +210,8 @@ class LoanApplicationFactory:
             return MortgageApplication(applicant, risk_score, submission.property)
         elif submission.loan_type == "auto":
             return AutoLoanApplication(applicant, risk_score, submission.vehicle)
+        else:
+            raise UnknownLoanTypeError(submission.loan_type)  # a factory never returns a half-built object
 ```
 
 ### Factory Invariants

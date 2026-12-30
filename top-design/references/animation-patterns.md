@@ -718,8 +718,9 @@ class TextScramble {
 const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 if (prefersReducedMotion.matches) {
-  // Skip or simplify animations
-  gsap.globalTimeline.timeScale(10); // Or skip entirely
+  // Skip the motion and show the end state right away
+  gsap.globalTimeline.progress(1).pause();
+  gsap.set('[data-animate]', { clearProps: 'transform,opacity' });
 }
 ```
 
