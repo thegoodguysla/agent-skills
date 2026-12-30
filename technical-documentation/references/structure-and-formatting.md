@@ -324,7 +324,7 @@ The following table lists the fields in every webhook payload:
 | `event` | The event type, for example `payment.succeeded`. |
 | `id` | The event's unique ID. |
 
-Cascade retries a failed delivery up to five times before it gives up.
+Cascade retries webhook deliveries automatically.
 
-**Caution:** Changing the delivery URL cancels any retries already queued for the old URL.
+**Caution:** If your endpoint returns a non-2xx status, the delivery is marked failed and is not retried.
 ```

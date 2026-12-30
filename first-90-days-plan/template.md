@@ -15,7 +15,7 @@ The one channel/motion, the 4-factor scoring table for the top 3 candidates, and
 Each: theme line, 5-8 actions with owner-shape and hours, what "done" looks like, and the one number to watch that month. Month 1 always includes the plumbing floor if flagged. Month 3 includes the kill/double-down review ritual.
 
 ## Page 7: The stop-doing list (the wow page)
-4-6 items: activity, the reason with a number, where the hours go. Set in the finding style (gold left border). One closing line: permission, in writing.
+3-5 items, each backed by evidence and never padded: activity, the reason with a number, where the hours go. Set in the finding style (gold left border). One closing line: permission, in writing.
 
 ## Page 8: The scoreboard
 5 baseline metrics with today's real values, sources, dates, and the month-3 re-pull ritual. Client row styling in their brand color.

@@ -310,8 +310,8 @@ eventSource.onerror = (event) => {
   }
 };
 
-// Close when done
-eventSource.close();
+// Close when done, e.g. when the user leaves the page
+window.addEventListener('pagehide', () => eventSource.close());
 ```
 
 ### Resuming after disconnection

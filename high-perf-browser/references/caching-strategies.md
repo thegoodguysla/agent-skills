@@ -61,10 +61,11 @@ Cache-Control: no-cache
 ```
 The browser caches the document but revalidates on every request. Combined with `ETag`, this enables `304 Not Modified` responses that transfer only headers, not the full document.
 
-**API responses with near-real-time needs:**
+**API responses with near-real-time needs (public data only):**
 ```
-Cache-Control: max-age=0, stale-while-revalidate=60
+Cache-Control: public, max-age=0, stale-while-revalidate=60
 ```
+For per-user data, use `Cache-Control: private, no-cache` so shared caches never store it.
 Always revalidate, but if the origin is slow, serve the cached response and update in the background.
 
 **Sensitive content:**

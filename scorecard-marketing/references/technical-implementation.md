@@ -442,7 +442,7 @@ async function handleQuizComplete(data) {
     name: contact.name,
     properties: {
       scorecard_overall: scores.overall,
-      scorecard_tier: scores.tier,
+      scorecard_tier: scores.tier.name,
       scorecard_pdf: pdfUrl,
       ...formatCategoryScores(scores.categories)
     }
@@ -461,7 +461,7 @@ async function handleQuizComplete(data) {
 
   // 4. Track analytics
   await analytics.track('scorecard_completed', {
-    tier: scores.tier,
+    tier: scores.tier.name,
     overall_score: scores.overall
   });
 }
@@ -591,9 +591,10 @@ function validateSubmission(data) {
     errors.push('Valid email required');
   }
 
-  // Answer validation
-  questions.filter(q => shouldShowQuestion(q, data.answers)).forEach(q => {
-    const answer = data.answers[q.id];
+  // Answer validation (a missing answers object yields errors, not a crash)
+  const answers = data.answers ?? {};
+  questions.filter(q => shouldShowQuestion(q, answers)).forEach(q => {
+    const answer = answers[q.id];
     if (!q.options) return;  // free-text questions are not scored
     if (!q.options.some(o => o.value === answer)) {
       errors.push(`Invalid answer for ${q.id}`);

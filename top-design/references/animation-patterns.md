@@ -64,6 +64,7 @@ gsap.to(element, {
 });
 
 // Custom ease (Locomotive-style)
+import { CustomEase } from "gsap/CustomEase";
 gsap.registerPlugin(CustomEase);
 CustomEase.create("smooth", "0.16, 1, 0.3, 1");
 ```
@@ -79,7 +80,7 @@ CustomEase.create("smooth", "0.16, 1, 0.3, 1");
 .reveal-item {
   opacity: 0;
   transform: translateY(60px);
-  animation: revealUp 0.8s var(--ease-out-expo) forwards;
+  animation: revealUp 0.8s var(--ease-out-expo, ease-out) forwards; /* fallback keeps it valid if the token is missing */
 }
 
 .reveal-item:nth-child(1) { animation-delay: 0.1s; }
@@ -201,16 +202,18 @@ function initReveals(root = document) {
     else observer.observe(el);
   });
 }
+document.documentElement.classList.add('js');  // the CSS hides [data-reveal] only under .js
 initReveals();
 ```
 
 ```css
-/* Accompanying CSS */
-[data-reveal] {
+/* Accompanying CSS. Hidden only once JS is running (add class "js" to <html> in the
+   script), so content stays visible if the script fails to load */
+.js [data-reveal] {
   opacity: 0;
   transform: translateY(60px);
-  transition: opacity 0.8s var(--ease-out-expo),
-              transform 0.8s var(--ease-out-expo);
+  transition: opacity 0.8s var(--ease-out-expo, ease-out),
+              transform 0.8s var(--ease-out-expo, ease-out);
 }
 
 [data-reveal].is-visible {
@@ -219,11 +222,11 @@ initReveals();
 }
 
 /* Stagger children */
-[data-reveal="stagger"] > * {
+.js [data-reveal="stagger"] > * {
   opacity: 0;
   transform: translateY(40px);
-  transition: opacity 0.6s var(--ease-out-expo),
-              transform 0.6s var(--ease-out-expo);
+  transition: opacity 0.6s var(--ease-out-expo, ease-out),
+              transform 0.6s var(--ease-out-expo, ease-out);
 }
 
 [data-reveal="stagger"].is-visible > *:nth-child(1) { transition-delay: 0.1s; }
@@ -309,8 +312,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 const lenis = new Lenis({
   duration: 1.2,
   easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-  direction: 'vertical',
-  smooth: true,
+  orientation: 'vertical',
+  smoothWheel: true,
 });
 
 // Connect Lenis to GSAP ScrollTrigger

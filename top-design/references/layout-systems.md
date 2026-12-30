@@ -273,6 +273,7 @@
 /* Angled section divider */
 .angled-section {
   position: relative;
+  isolation: isolate; /* keeps the z-index: -1 background inside this section */
   padding: 8rem 0;
 }
 
@@ -308,6 +309,8 @@
 ```css
 /* Hero that works mobile-first */
 .hero {
+  position: relative; /* anchors .hero-media */
+  isolation: isolate;
   min-height: 100svh;
   display: flex;
   flex-direction: column;
