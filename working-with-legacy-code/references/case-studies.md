@@ -49,11 +49,13 @@ Commit 3, replace direct `Mailer.getInstance()` calls inside methods with the in
 **5. Make the change.** The loyalty logic is not woven into `placeOrder()`'s 190 lines. It is a Sprout Class — `LoyaltyLedger`, written test-first in isolation with seven specification tests — and the legacy file gains exactly two lines:
 
 ```typescript
-// in placeOrder(), after capture succeeds:
-await this.loyalty.award(order.customerId, pointsFor(order.totalCents));
+// in applyDiscounts(): hold the points against this order, nothing is spent yet
+discount += await this.loyalty.reserve(order.id, order.customerId, requestedPoints);
 
-// in applyDiscounts():
-discount += await this.loyalty.redeem(order.customerId, requestedPoints);
+// in placeOrder(), after capture succeeds: spend the hold and award new points
+await this.loyalty.commit(order.id);
+await this.loyalty.award(order.id, order.customerId, pointsFor(order.totalCents));
+// on a declined card, the existing failure path also calls this.loyalty.release(order.id)
 ```
 
 ### Outcome

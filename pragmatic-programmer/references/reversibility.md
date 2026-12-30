@@ -100,7 +100,7 @@ The primary tool for reversibility. Place your own interface between your code a
 # Your interface (never changes)
 class MessageBroker(Protocol):
     def publish(self, topic: str, message: dict) -> None: ...
-    def subscribe(self, topic: str, handler: Callable) -> None: ...
+    def subscribe(self, topic: str, handler: Callable, group_id: str) -> None: ...
 
 # Current implementation (swappable)
 class KafkaMessageBroker:
@@ -109,12 +109,16 @@ class KafkaMessageBroker:
         self.producer = KafkaProducer(bootstrap_servers=bootstrap_servers)
 
     def publish(self, topic: str, message: dict) -> None:
-        self.producer.send(topic, json.dumps(message).encode())
+        # Wait for the broker's ack so a failed send raises instead of vanishing
+        self.producer.send(topic, json.dumps(message).encode()).get(timeout=10)
 
-    def subscribe(self, topic: str, handler: Callable) -> None:
-        consumer = KafkaConsumer(topic, bootstrap_servers=self.servers)
+    def subscribe(self, topic: str, handler: Callable, group_id: str) -> None:
+        # A group_id lets Kafka track offsets; commit only after the handler succeeds
+        consumer = KafkaConsumer(topic, bootstrap_servers=self.servers, group_id=group_id,
+                                 enable_auto_commit=False)
         for msg in consumer:
             handler(json.loads(msg.value))
+            consumer.commit()
 
 # Future implementation (just implement the same interface)
 class RabbitMQMessageBroker:

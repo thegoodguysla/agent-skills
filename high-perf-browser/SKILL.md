@@ -45,7 +45,7 @@ Six domains for building fast, resilient web applications:
 |---------|---------|---------|
 | **Connection warmup** | Pre-establish connections to critical origins | `<link rel="preconnect" href="https://cdn.example.com">` |
 | **DNS prefetch** | Resolve third-party domains early (saves 20-120ms) | `<link rel="dns-prefetch" href="https://analytics.example.com">` |
-| **TLS optimization** | TLS 1.3 + session resumption | `ssl_protocols TLSv1.3;` with session tickets |
+| **TLS optimization** | TLS 1.3 + session resumption, TLS 1.2 kept for older clients | `ssl_protocols TLSv1.2 TLSv1.3;` with session tickets |
 | **Connection reuse** | Keep-alive avoids repeated handshakes | `Connection: keep-alive` (default in HTTP/1.1+) |
 
 See [references/network-fundamentals.md](references/network-fundamentals.md) when tuning servers or diagnosing handshake latency — the full TLS 1.2-vs-1.3 RTT derivation, slow-start doubling table, initcwnd/BDP math, OCSP-stapling Nginx config, and the DNS cache hierarchy.
@@ -116,7 +116,7 @@ See [references/resource-loading.md](references/resource-loading.md) when shavin
 |---------|---------|---------|
 | **Static assets** | Immutable cache + hash busting | `style.a1b2c3.css` with `Cache-Control: max-age=31536000, immutable` |
 | **HTML documents** | Revalidate on every request | `Cache-Control: no-cache` with `ETag` |
-| **API responses** | Short TTL + background refresh | `Cache-Control: max-age=60, stale-while-revalidate=3600` |
+| **API responses** | Short TTL + background refresh, for public responses only | `Cache-Control: public, max-age=60, stale-while-revalidate=3600`; per-user data: `Cache-Control: private, no-cache` |
 | **CDN config** | Cache at edge with correct Vary | `Vary: Accept-Encoding, Accept` |
 
 See [references/caching-strategies.md](references/caching-strategies.md) when designing a cache policy — the full browser/SW/CDN/origin hierarchy, copy-paste service-worker cache-first vs network-first recipes, and the `Vary` pitfalls that pollute a CDN.

@@ -220,7 +220,7 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Purpose:** Make the new site the answer when buyers ask Google, ChatGPT or Perplexity about your category.
 
-**Brief (fallback):** Each page: title and H1 in the buyer's words, a 40 to 60 word answer block, schema, sitemap, AI crawlers allowed, llms.txt. Then list the business on the directories AI engines cite, from one consistent fact kit.
+**Brief (fallback):** Each page: title and H1 in the buyer's words, a 40 to 60 word answer block, schema, sitemap, AI crawlers allowed, llms.txt. Then list the business on the directories AI engines cite, from one consistent fact kit. Free listings only, search for an existing listing first, stop on any CAPTCHA, payment or phone check, and never publish a home address.
 
 **Invoke:** Use `ai-prompt-research` for the buyer questions, `seo-geo-content` for each page's answer block and schema, and `directory-blitz` for the first listing batch.
 

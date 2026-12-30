@@ -143,7 +143,7 @@ Email is the backbone, but the most effective nurture systems use multiple chann
 | Email | Primary nurture — education, stories, offers | 1-3x per week | Foundation of all nurture |
 | Retargeting ads | Reinforce key messages to engaged leads | Ongoing for 30-90 days | Show ads to email openers and website visitors |
 | Social media | Build familiarity and social proof | Daily posts, weekly engagement | Share email content in social format |
-| SMS | High-urgency or time-sensitive communications | Sparingly — 1-2x per month max | Event reminders, deadline alerts, exclusive offers |
+| SMS | High-urgency or time-sensitive communications, only to leads who ticked a separate SMS consent box | Sparingly — 1-2x per month max, every message ends "Reply STOP to opt out" | Event reminders, deadline alerts, exclusive offers |
 | Direct mail | High-impact touchpoint for high-value leads | 1x per quarter for VIP segments | Personalized cards, printed resources, lumpy mail |
 | Phone/Video | Personal connection for sales-ready leads | As triggered by lead score | Sales follow-up, check-in calls |
 | Podcast/Video content | Deep authority building | Weekly or bi-weekly | Reference in emails, repurpose as social content |
@@ -161,7 +161,7 @@ Here is how multiple channels work together for a single lead over 14 days:
 | Day 5 | Email | Case study email |
 | Day 5 | Retargeting | Ad featuring the case study result |
 | Day 7 | Email | Education email |
-| Day 7 | SMS | "Hey [Name], did you have a chance to check out [lead magnet]? Reply with any questions!" |
+| Day 7 | SMS (only with separate SMS consent; otherwise email) | "Hey [Name], did you have a chance to check out [lead magnet]? Reply with any questions! Reply STOP to opt out." |
 | Day 10 | Email | Address #1 objection |
 | Day 12 | Email | Soft offer or invitation |
 | Day 14 | Retargeting | Ad with offer/CTA |
@@ -244,7 +244,7 @@ If you have no automation, set up your welcome sequence this week. If you alread
 - [ ] Content follows the 3:1 value-to-ask ratio
 - [ ] At least one case study email is included in the nurture flow
 - [ ] Email list is segmented by at least three criteria
-- [ ] At least one channel beyond email is integrated (retargeting, SMS, social, or direct mail)
+- [ ] At least one channel beyond email is integrated (retargeting, SMS, social, or direct mail); SMS goes only to leads with separate SMS consent and carries STOP opt-out
 - [ ] Re-engagement automation is set up for cold leads
 - [ ] Hot lead alerts notify the sales team when lead score exceeds threshold
 - [ ] Open rates, click rates, and unsubscribe rates are monitored monthly
