@@ -158,10 +158,10 @@ The most common pattern: a static or class method on the aggregate itself:
 class Order:
     @staticmethod
     def create_from_cart(cart, customer_id):
-        # Validates cart is not empty
-        # Converts cart items to OrderLineItems
-        # Calculates initial total
-        # Returns a fully valid Order
+        if not cart.items:
+            raise EmptyCartError()  # a factory never builds an invalid Order
+        # Converts cart items to OrderLineItems, calculates the initial total,
+        # and returns a fully valid Order
         order = Order(
             id=OrderId.generate(),
             customer_id=customer_id,

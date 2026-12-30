@@ -332,4 +332,4 @@ Every service should expose a health check endpoint that reports:
 }
 ```
 
-Load balancers and orchestrators (Kubernetes) use health checks to route traffic away from unhealthy instances and restart failing ones.
+Split it in two. A shallow liveness endpoint (`/health/live`: the process answers) is what the orchestrator uses to restart an instance. The deep readiness endpoint above (`/health/ready`: database, Redis, disk) only takes an instance out of the load balancer. Never restart on a failed dependency check, or one database outage restarts every instance at once.

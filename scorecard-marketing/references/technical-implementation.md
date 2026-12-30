@@ -432,8 +432,14 @@ async function handleQuizComplete(data) {
   // { overall: calculateWeightedScore(...), tier: getTier(overall), categories: calculateCategoryScores(...) }.
   const scores = scoreOnServer(answers, QUESTIONS);
 
-  // 1. Generate PDF
-  const pdf = await generatePDF({ scores, contact });
+  // 1. Generate PDF: map the data to exactly the fields the report template uses
+  const reportData = {
+    firstName: contact.name,
+    overallScore: scores.overall,          // 0-100
+    tierName: scores.tier.name,
+    categories: scores.categories,         // [{ name, score }] from calculateCategoryScores
+  };
+  const pdf = await generatePDF(reportData);
   // Store under a random key (never the email) and share only an expiring signed URL
   const pdfUrl = await uploadPDF(pdf, crypto.randomUUID(), { signedUrlExpiresIn: '7d' });
 
@@ -535,8 +541,12 @@ const emailCaptureAt = 3; // After question 3
 
 // On abandonment
 // Set submitted = true when the quiz is completed, so finishers are not reported
-window.addEventListener('beforeunload', () => {
-  if (!submitted && currentQuestion > emailCaptureAt && email) {
+// Send only for people who agreed to follow-up emails (followUpConsent), and use
+// pagehide with persisted === false so a refresh or back-forward cache visit doesn't fire it.
+// The server should also wait (e.g. 1 hour) and drop the record if the quiz was completed.
+window.addEventListener('pagehide', (event) => {
+  if (event.persisted) return;
+  if (!submitted && followUpConsent && currentQuestion > emailCaptureAt && email) {
     // Trigger abandonment workflow (send as JSON so express.json() can parse it)
     const payload = new Blob([JSON.stringify({
       email,

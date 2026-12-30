@@ -146,7 +146,8 @@ class OrderService:
         self.order_repo.save(order)
         return order
 
-# Database-specific implementation
+# Database-specific implementation (line items omitted for brevity: a real save
+# writes them in the same transaction)
 class PostgresOrderRepository(OrderRepository):
     def save(self, order: Order) -> None:
         self.db.execute(

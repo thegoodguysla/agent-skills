@@ -355,11 +355,15 @@ class OrderRepository(ABC):
 
 # HIGH-LEVEL MODULE uses the abstraction
 class PlaceOrderInteractor:
-    def __init__(self, repo: OrderRepository):  # Depends on abstraction
+    def __init__(self, repo: OrderRepository, catalog: ProductCatalog):  # Depends on abstractions
         self._repo = repo
+        self._catalog = catalog
 
     def execute(self, request: PlaceOrderRequest) -> None:
-        order = Order.create(request.items, request.customer_id)
+        # Map request lines to entities; prices come from the catalog, never the client
+        items = [OrderItem(i.product_id, quantity=i.quantity, price=self._catalog.price_of(i.product_id))
+                 for i in request.items]
+        order = Order.create(items, request.customer_id)
         self._repo.save(order)  # Calls abstraction
 
 # LOW-LEVEL MODULE implements the abstraction

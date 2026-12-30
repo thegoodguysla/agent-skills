@@ -299,6 +299,8 @@ Main is the dirtiest, most concrete component in the system. It knows about ever
 
 ```python
 # main.py -- the composition root
+import os
+
 from flask import Flask, request
 
 def create_app():

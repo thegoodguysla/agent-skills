@@ -116,7 +116,7 @@ See: [references/tracer-bullets.md](references/tracer-bullets.md) when deciding 
 
 | Context | Pattern | Example |
 |---------|---------|---------|
-| **Function entry** | Precondition guard | `assert age >= 0, "Age cannot be negative"` at function start |
+| **Function entry** | Precondition guard | `if age < 0: raise ValueError("Age cannot be negative")` at function start (assert is for internal invariants; it is stripped with -O) |
 | **Class state** | Invariant validation | `validate!` called after every state mutation |
 | **API boundary** | Schema validation | Validate request body against schema before processing |
 

@@ -275,8 +275,10 @@ gsap.to('.parallax-bg', {
 });
 
 // Horizontal scroll section
+// Tween the panels themselves: each moves by its own width, whatever the wrapper's width
+// (needs .horizontal-panels { display: flex; } and each panel { flex: 0 0 100vw; })
 const panels = gsap.utils.toArray('.horizontal-panels > *');
-gsap.to('.horizontal-panels', {
+gsap.to(panels, {
   xPercent: -100 * (panels.length - 1),
   ease: "none",
   scrollTrigger: {
