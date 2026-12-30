@@ -49,17 +49,15 @@ Before the system dialog, show a custom screen explaining the value.
 │    device.                              │
 │                                         │
 │    ┌─────────────────────────────────┐  │
-│    │        Allow Camera             │  │
+│    │           Continue              │  │
 │    └─────────────────────────────────┘  │
-│                                         │
-│            Maybe Later                  │
 │                                         │
 └─────────────────────────────────────────┘
 ```
 
 **Benefits:**
 - Explains value before system dialog
-- "Maybe Later" doesn't trigger system denial
+- One button ("Continue") that always opens the system alert; Apple's HIG asks you not to offer a way to skip it on this screen, because the system alert is where the person decides
 - Higher acceptance rates
 - Better user understanding
 
@@ -288,7 +286,7 @@ func openAppSettings() {
 
 ### Don't Ask Again (Within Session)
 
-If user taps "Maybe Later" on pre-permission screen, don't immediately ask again.
+If the person denies access in the system alert, don't ask again in the same session; offer a Settings link the next time they try the feature.
 
 ```swift
 // Track dismissal

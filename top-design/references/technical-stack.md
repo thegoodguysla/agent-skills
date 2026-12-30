@@ -491,15 +491,21 @@ export default {
 ### Critical CSS
 
 ```javascript
-// Extract critical CSS with Critters (Vite plugin)
-// npm install critters
-import critters from 'critters';
+// Extract critical CSS at build time with Critters (a post-build step, not a Vite plugin)
+import Critters from 'critters';
 
-// Or inline critical styles manually
+const critters = new Critters({ path: 'dist' });
+const inlined = await critters.process(html);  // html = the built page's markup
+```
+
+Or inline critical styles by hand:
+
+```html
 <style>
   /* Above-the-fold styles inlined */
 </style>
 <link rel="preload" href="/styles.css" as="style" onload="this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/styles.css"></noscript>
 ```
 
 ---

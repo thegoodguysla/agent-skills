@@ -182,7 +182,7 @@ Subject: The mistake your team is making every Monday
 [Name], last Monday your team probably spent 2 hours in a meeting
 that could have been a 5-minute async update.
 
-I know this because 84% of teams we surveyed do the same thing.
+I know this because [X]% of teams we surveyed do the same thing. [Use your own survey number and sample size, or cut the line.]
 
 [Customer name] at [Company] eliminated Monday meetings entirely.
 Their team shipped 30% more that quarter.

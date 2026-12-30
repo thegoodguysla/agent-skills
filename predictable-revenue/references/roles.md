@@ -52,7 +52,7 @@ Specialization fixes both problems by giving each function to a dedicated role.
 | Metric | Target | Cadence |
 |--------|--------|---------|
 | Emails sent per day | 50-100 | Daily |
-| Response rate | 9-15% | Weekly |
+| Response rate (per prospect, across the full sequence) | 9-15% | Weekly |
 | Qualified meetings booked per week | 3-5 | Weekly |
 | Qualified opportunities per month | 10-20 | Monthly |
 | Pipeline value generated per month | Company-specific | Monthly |

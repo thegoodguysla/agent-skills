@@ -160,7 +160,7 @@ Even genuinely good deals need to feel like deals. Perception of value often mat
 |-------|-------------|---------|
 | **Anchor price** | Show the original price prominently | ~~$99~~ Now $49 |
 | **Limited time** | Create urgency with a deadline | "Offer expires Friday" |
-| **Limited quantity** | Create scarcity | "Only 12 left at this price" |
+| **Limited quantity** | Create scarcity (only when the limit is real) | "Only 12 left at this price" |
 | **Unexpected discount** | Surprise with savings they didn't expect | "We noticed you were looking at this — here's 20% off" |
 | **Stacking** | Show multiple savings combined | "30% off + free shipping + bonus gift" |
 | **Per-unit breakdown** | Make cost feel trivial | "Less than $1 per day" |
@@ -179,7 +179,7 @@ A deal that's good enough to share follows this pattern:
 
 - [ ] Is the original price clearly visible as an anchor?
 - [ ] Are you using the Rule of 100 correctly (% for under $100, $ for over)?
-- [ ] Is there a deadline or scarcity element creating urgency?
+- [ ] Is there a real deadline or scarcity element creating urgency? (never invent one)
 - [ ] Is the deal simple enough to explain in one sentence?
 - [ ] Would someone forward this deal to a specific person they know?
 - [ ] Does the deal feel exceptional compared to typical offers?
@@ -219,4 +219,4 @@ For your next piece of content, before publishing, show it to 5 people and ask: 
 
 ### Exercise 4: Deal Perception Audit
 
-Take your current best offer. Apply all seven deal perception levers. Create an improved version that feels like a dramatically better deal (even if the actual value hasn't changed). Test both versions and measure sharing rate and conversion.
+Take your current best offer. Apply all seven deal perception levers. Create an improved version that feels like a dramatically better deal through honest framing (every price, deadline and limit in it must be true). Test both versions and measure sharing rate and conversion.

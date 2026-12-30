@@ -75,7 +75,7 @@ Define your Ideal Customer Profile (company size, industry, tech stack, geograph
 
 ### Step 2: The Referral Email
 
-**The core innovation: don't email the decision maker — email above them and ask for a referral down.** Senior people forward emails, and referrals get 3-5x higher response because the introduction comes from inside the company. The email asks one thing — "who is the right person?" — under 100 words, no pitch, no attachments, no links, easy to forward. Response rate: 9-15% vs. 1-3% for traditional cold emails. For the verbatim template, subject-line open-rate table, and the full Day 1/3/7/14/30 sequence bodies, open [references/cold-calling-2.md](references/cold-calling-2.md).
+**The core innovation: don't email the decision maker — email above them and ask for a referral down.** Senior people forward emails, and referrals get 3-5x higher response because the introduction comes from inside the company. The email asks one thing — "who is the right person?" — under 100 words, no pitch, no attachments, no links, easy to forward. Response rate: 9-15% per prospect across the full sequence vs. 1-3% for traditional cold emails. For the verbatim template, subject-line open-rate table, and the full Day 1/3/7/14/30 sequence bodies, open [references/cold-calling-2.md](references/cold-calling-2.md).
 
 ### Step 3: Follow Up
 
@@ -124,7 +124,7 @@ Prospects Needed ÷ Response Rate = Emails Needed
 | Metric | Benchmark |
 |--------|-----------|
 | Emails per SDR per day | 50-100 |
-| Response rate | 9-15% |
+| Response rate (per prospect, full sequence) | 9-15% |
 | Qualified opportunities per SDR per month | 10-20 |
 | AE demo-to-close rate | 20-30% |
 | Average sales cycle | 30-90 days |

@@ -21,9 +21,9 @@ See: [references/word-of-mouth.md](references/word-of-mouth.md) when the brief o
 ## Scoring
 
 **Goal: 10/10.** Score each of the six STEPPS drivers (the six Quick Diagnostic rows) — **0** absent, **1** present but weak, **2** strong and deliberate — for a raw 0-12, then map: 11-12 -> 10, 9-10 -> 8-9, 6-8 -> 6-7, 3-5 -> 4-5, 0-2 -> <=3. Bands:
-- **9-10** — three or more drivers at strength 2, at least one of them Public or Social Currency (the self-propagating ones), and the brand survives the Trojan Horse test.
-- **6-8** — two drivers genuinely strong, but spread still leans on paid reach or product quality alone.
-- **<=5** — at most one weak driver; sharing is incidental, not engineered.
+- **9-10** (raw 11-12) — nearly every driver strong, including Public or Social Currency (the self-propagating ones), and the brand survives the Trojan Horse test.
+- **6-9** (raw 6-10) — three to five drivers genuinely strong, but spread still leans on paid reach or product quality alone.
+- **<=5** (raw 0-5) — at most two strong drivers; sharing is incidental, not engineered.
 
 Report the raw count, the mapped score, and the specific driver(s) to raise next to reach 10/10.
 

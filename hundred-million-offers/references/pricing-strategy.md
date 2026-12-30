@@ -109,7 +109,7 @@ Present the total value of all components before revealing the price.
 Make large prices feel small by breaking them down.
 
 **Examples:**
-- "$25,000 divided by 365 days = $68/day. Less than your morning coffee and lunch combined."
+- "$25,000 divided by 365 days = $68/day. About what a team lunch costs."
 - "$997 over 12 months = $2.73/day for a complete business transformation."
 - "$5,000 to acquire 50 customers = $100 per customer. If each customer is worth $2,000, that's a 20x return per customer."
 
@@ -160,7 +160,7 @@ High prices create access barriers. Payment plans and financing remove the barri
 | Structure | Description | Best For | Revenue Impact |
 |-----------|-------------|----------|---------------|
 | **Pay in full** | One-time payment, often with a discount | Cash-rich customers, highest conversion value | Highest cash today |
-| **3-payment plan** | Split into 3 equal monthly payments | Mid-ticket offers ($1,000-$5,000) | Slight discount vs. pay-in-full |
+| **3-payment plan** | Split into 3 equal monthly payments | Mid-ticket offers ($1,000-$5,000) | Slightly higher total than pay-in-full |
 | **6 or 12-month plan** | Spread over 6-12 months | High-ticket offers ($5,000+) | Higher total (charge a premium for financing) |
 | **Subscription** | Ongoing monthly payment | SaaS, memberships, ongoing services | Lower per-month, higher LTV |
 | **Third-party financing** | External provider (Affirm, Klarna) | E-commerce, consumer purchases | Full payment to you immediately |
@@ -172,9 +172,9 @@ Charge more for payment plans, not less. The customer is getting a financing ben
 **Example:**
 - Pay in full: $4,997 (includes "fast-action discount")
 - 3 payments: $1,997 ($5,991 total)
-- 6 payments: $997 ($5,982 total)
+- 6 payments: $1,047 ($6,282 total)
 
-The payment plan total is higher than pay-in-full. This incentivizes paying in full (which improves your cash flow) while giving an option to those who cannot pay upfront.
+Each longer plan totals more than the shorter one, and every plan totals more than pay-in-full. This incentivizes paying in full (which improves your cash flow) while giving an option to those who cannot pay upfront.
 
 ### Financing Psychology
 

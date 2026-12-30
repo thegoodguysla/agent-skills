@@ -38,7 +38,8 @@ answers.
    - The search queries AI engines ran while answering (the "fan-out"), from past checks. The best
      source, because the engine told you what it looked for.
    - AI search volume data where you have it (for example DataForSEO
-     `ai_optimization_keyword_data_search_volume`).
+     `ai_optimization_keyword_data_search_volume`). This is paid: show the owner the estimated
+     cost first (a few cents per batch of keywords), get their OK, and stop at $1 for this step.
    - People Also Ask and related searches from a live Google results page.
    - Reddit, Quora and community threads, in the buyer's own words. Read only, never post.
 2. **Score each prompt:** citability (does the AI need sources to answer?), competition (who already

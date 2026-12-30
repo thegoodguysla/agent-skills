@@ -199,7 +199,7 @@ function isCacheable(request, response) {
   const url = new URL(request.url);
   const cc = response.headers.get('Cache-Control') || '';
   return request.method === 'GET'
-    && response.ok
+    && response.status === 200  // not 206 partial content or other 2xx
     && !request.headers.has('Authorization')
     && !/no-store|private/.test(cc)
     && url.origin === self.location.origin
@@ -231,16 +231,14 @@ Serve from cache immediately; update cache in the background:
 self.addEventListener('fetch', event => {
   event.respondWith(
     caches.match(event.request).then(cached => {
-      const fetchPromise = fetch(event.request).then(async response => {
-        if (isCacheable(event.request, response)) {  // same guard as network-first
-          const cache = await caches.open('dynamic');
-          await cache.put(event.request, response.clone());
-        }
-        return response;
-      });
-      // Keep the worker alive until the background update finishes; an offline failure
-      // is ignored here because the cached copy is already being served
-      event.waitUntil(fetchPromise.catch(() => {}));
+      const fetchPromise = fetch(event.request);
+      // Cache writes run separately, so a full storage quota never fails the response
+      const updatePromise = fetchPromise.then(response => {
+        if (!isCacheable(event.request, response)) return;  // same guard as network-first
+        const copy = response.clone();
+        return caches.open('dynamic').then(cache => cache.put(event.request, copy));
+      }).catch(() => {});  // offline or quota errors: the cached copy (if any) still serves
+      event.waitUntil(updatePromise);
       return cached || fetchPromise;
     })
   );
