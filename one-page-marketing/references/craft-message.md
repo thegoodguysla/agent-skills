@@ -163,7 +163,7 @@ Never launch a marketing campaign with an untested message. Here are practical m
 
 Once you have two or three candidate USPs or elevator pitches, test them:
 
-1. **Landing page headline test:** Create two versions of your landing page, each with a different headline derived from your USP. Split traffic 50/50 and measure conversion rate over 200+ visitors per variant.
+1. **Landing page headline test:** Create two versions of your landing page, each with a different headline derived from your USP. Split traffic 50/50 and measure conversion rate. Decide the sample size before you start, from your baseline rate and the smallest lift worth acting on: at a 3% conversion rate, spotting a 20% relative lift takes about 14,000 visitors per variant; at a 20% open rate, about 1,700 recipients per variant.
 2. **Ad copy test:** Run two ad variants with different messaging angles. Same audience, same budget, same creative format. Measure click-through rate and cost per lead.
 3. **Email subject line test:** Send the same email to your list with two different subject lines reflecting different USP angles. Measure open rate.
 4. **Sales conversation test:** Have your sales team use different value propositions in their opening pitch for two weeks each. Track conversion rates.

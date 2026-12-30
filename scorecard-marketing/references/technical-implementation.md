@@ -434,7 +434,8 @@ async function handleQuizComplete(data) {
 
   // 1. Generate PDF
   const pdf = await generatePDF({ scores, contact });
-  const pdfUrl = await uploadPDF(pdf, contact.email);
+  // Store under a random key (never the email) and share only an expiring signed URL
+  const pdfUrl = await uploadPDF(pdf, crypto.randomUUID(), { signedUrlExpiresIn: '7d' });
 
   // 2. Send to CRM
   await crmClient.createContact({

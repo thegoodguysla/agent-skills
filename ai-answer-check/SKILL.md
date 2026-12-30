@@ -36,7 +36,7 @@ but "which pages did the engine read before it answered?" Those cited pages are 
 
 Use any API that returns the live answer and its citations (for example DataforSEO
 `ai_optimization_llm_response`). Set a cost cap before you start (about $5 a week covers 10 to 15
-prompts) and stop when you reach it.
+prompts), get the owner's OK on the estimate before the first paid call, and stop when you reach it.
 
 ## Steps
 

@@ -110,7 +110,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 ### Security
 
 - Upgraded `node-fetch` to 3.3.2, which fixes redirect handling that could
-  forward the `Authorization` header to a third-party host (CVE-2026-31488).
+  forward the `Authorization` header to a third-party host (CVE-XXXX-XXXXX, a placeholder ID).
   Upgrade if you set a custom `baseUrl`. ([#807](…))
 
 [Unreleased]: https://github.com/meridian-labs/meridian-js/compare/v4.0.0...HEAD
@@ -175,7 +175,7 @@ Fixed
 Security
 - chore: bump node-fetch
 + Upgraded `node-fetch` to 3.3.2, which fixes redirect handling that could
-  forward the `Authorization` header to a third-party host (CVE-2026-31488).
+  forward the `Authorization` header to a third-party host (CVE-XXXX-XXXXX, a placeholder ID).
   Upgrade if you set a custom `baseUrl`. ([#807](…))
 ```
 

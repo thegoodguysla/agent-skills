@@ -125,7 +125,7 @@ Users must be able to perceive content.
 
 ```css
 /* Too light - fails */
-.text-light { color: #9ca3af; } /* gray-400: 3.1:1 on white */
+.text-light { color: #9ca3af; } /* gray-400: about 2.5:1 on white, fails even the 3:1 large-text minimum */
 
 /* Passes AA */
 .text-muted { color: #6b7280; } /* gray-500: 4.6:1 on white */

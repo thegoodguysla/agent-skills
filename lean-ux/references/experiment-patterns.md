@@ -263,7 +263,7 @@ Jakob Nielsen's research shows that 5 users uncover approximately 85% of usabili
 
 - **5 users** for qualitative usability tests (prototype tests, task analysis)
 - **20+ users** for quantitative surveys or preference tests
-- **1,000+ users per variant** for statistically significant A/B tests
+- **A/B tests:** compute the sample size from the baseline and the lift you need to detect; 1,000 per variant is rarely enough (a 3% baseline and a 20% relative lift need about 14,000 per variant)
 
 Do not over-recruit for qualitative tests. Five users, tested quickly, are better than 50 users tested slowly.
 

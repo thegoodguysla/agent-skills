@@ -203,7 +203,7 @@ The container word tells the prospect the format of the offer. It answers: "What
 ### Testing Best Practices
 
 - Test one variable at a time (change the container word, not the entire name)
-- Run each test for at least 100 impressions per variant (more is better)
+- Run each test until it reaches the sample size you set in advance, not a fixed 100 impressions. Decide the sample size before you start, from your baseline rate and the smallest lift worth acting on: at a 3% conversion rate, spotting a 20% relative lift takes about 14,000 visitors per variant; at a 20% open rate, about 1,700 recipients per variant.
 - The winning name is the one that generates higher conversion, not higher clicks
 - After finding a winner, test it against a new challenger
 - Revisit naming every 6-12 months as your market evolves

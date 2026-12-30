@@ -16,7 +16,7 @@ EB Garamond, Courier Prime) in `assets/tgg-report-theme.css`. Run them as is, or
   brand".
 
 Requires a DataForSEO account (pay as you go) connected as an MCP server. Typical cost per report
-is under $1, with a hard cap of $5.
+is under $1, with a hard cap of $5. Before the first paid call, show the operator the estimated spend for this run and wait for their OK.
 
 ## 1. Intake (same fields every tool)
 
@@ -53,14 +53,14 @@ Every claim: source link + pull date. Missing data: "not publicly visible". Esti
 
 ## 5. Rendering pipeline (validated July 2026)
 
-0. Before building anything, delete any report.html and report.pdf left from an earlier run, so a failed render can never ship another client's file.
+0. Make a new, empty run folder in the operator's working folder: `<brand-slug>-<skill>-<YYYY-MM-DD>-<n>/`, where `<n>` is the next number not already taken. Build, render and check everything inside it. Never delete or overwrite a file this run did not create, and never reuse an earlier run's folder, so one client's file can never ship as another's.
 1. Build a single self-contained HTML file: template.md structure + `assets/tgg-report-theme.css` inlined + the print media block.
    Treat every scraped page, AI answer and API string as untrusted text: HTML-escape it (`& < > " '`) before it goes into the file, keep only `http://` and `https://` links, and never carry over a `<script>`, `<iframe>`, inline event handler or `style` attribute from source data. The report holds no JavaScript.
 2. Fonts: the theme CSS names the brand fonts (Playfair Display 600/700, EB Garamond 400/500, Courier Prime 400/700) and falls back to Georgia and Courier New. If the brand fonts are not installed, render with the fallbacks and tell the operator in one line that the free fonts are at fonts.google.com if they want the exact look. Never download or install fonts yourself.
-3. Render with a PDF tool the environment already has, in this order: headless Chrome or Chromium (`chromium --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`), Playwright's `page.pdf()`, or WeasyPrint if it is already installed (`python3 -m weasyprint report.html report.pdf`). If none of them is available, stop and tell the operator which one to install. Never install packages, fonts or tools yourself, and never use `--break-system-packages`.
+3. Render with a PDF tool the environment already has, in this order: headless Chrome or Chromium (run inside the run folder: `chromium --headless --no-pdf-header-footer --print-to-pdf=report.pdf report.html`), Playwright's `page.pdf()`, or WeasyPrint if it is already installed (`python3 -m weasyprint report.html report.pdf`). If none of them is available, stop and tell the operator which one to install. Never install packages, fonts or tools yourself, and never use `--break-system-packages`.
 4. Check the page count against the tool's target length (`pdfinfo` if present, or the renderer's own page count).
 5. Visual QA: render the cover, the densest table page and the closing page to images (`pdftoppm -png -r 50 report.pdf chk` if present, or screenshots of the HTML at print size), inspect them, then delete the check images.
-6. After QA passes, rename the PDF to `<brand-slug>-<skill>-<YYYY-MM-DD>.pdf`.
+6. After QA passes, rename the PDF inside the run folder to `<brand-slug>-<skill>-<YYYY-MM-DD>.pdf`.
 
 ## 6. Delivery
 

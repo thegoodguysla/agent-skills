@@ -279,7 +279,7 @@ module.exports = {
 ### Buttons
 
 ```css
-/* Primary button */
+/* Primary button: --primary must reach 4.5:1 against white text (e.g. #2563eb, about 5.2:1) */
 .btn-primary {
   background: var(--primary);
   color: white;

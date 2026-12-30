@@ -213,7 +213,7 @@ Automation makes nurture scalable without sacrificing personalization. Here are 
 - **Always have an exit.** Every automated sequence should have conditions to stop — for example, stop the nurture sequence if the lead becomes a customer.
 - **Monitor performance.** Review open rates, click rates, and unsubscribe rates monthly. Declining metrics signal content fatigue.
 - **Personalize meaningfully.** Use first name, reference their lead magnet, mention their industry or role. Avoid fake personalization that feels creepy.
-- **Test subject lines.** The subject line determines whether the email gets opened. A/B test every subject line when your list is large enough (100+ per variant).
+- **Test subject lines.** The subject line determines whether the email gets opened. A/B test subject lines when your list is large enough: at a 20% open rate, spotting a 20% relative lift takes about 1,700 recipients per variant.
 
 ## Exercises
 

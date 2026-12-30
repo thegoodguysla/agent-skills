@@ -350,8 +350,8 @@ thead th {
   font-weight: 600;
 }
 
-.change.positive { color: #22c55e; }
-.change.negative { color: #ef4444; }
+.change.positive { color: #15803d; } /* green-700, about 5:1 on white; green-500 fails AA for text */
+.change.negative { color: #b91c1c; } /* red-700, about 6.5:1 on white */
 ```
 
 ---

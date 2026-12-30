@@ -115,6 +115,7 @@ class KafkaMessageBroker:
     def subscribe(self, topic: str, handler: Callable, group_id: str) -> None:
         # A group_id lets Kafka track offsets; commit only after the handler succeeds
         consumer = KafkaConsumer(topic, bootstrap_servers=self.servers, group_id=group_id,
+                                 auto_offset_reset='earliest',  # a new group starts from the oldest message
                                  enable_auto_commit=False)
         for msg in consumer:
             # In production, after N failed tries send the message to a dead-letter

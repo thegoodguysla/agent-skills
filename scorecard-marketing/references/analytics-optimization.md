@@ -288,7 +288,7 @@ Capture and store UTMs with lead data for attribution.
 |-------|---------|-----------------|
 | `quiz_started` | First question shown | utm params, timestamp |
 | `question_answered` | Answer selected | question_id, answer_value, time_spent |
-| `email_submitted` | Form submitted | email, name |
+| `email_submitted` | Form submitted | form_id, has_email: true (keep the email and name in the CRM, never in analytics) |
 | `results_viewed` | Results page loaded | total_score, category_scores |
 | `pdf_downloaded` | PDF button clicked | score tier |
 | `cta_clicked` | Main CTA clicked | offer_type, score_tier |
