@@ -3,6 +3,7 @@ name: seo-geo-content
 description: 'Write a service page, comparison or blog post that ranks on Google and gets quoted by ChatGPT, Perplexity and Google AI Overviews, starting from a real buyer question. Use when someone asks to "write an SEO blog post", "write content for AI search", "AEO content", "GEO optimized page", "get cited by ChatGPT", or "turn this prompt into a page". Brief first, then draft, then fact check.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
   adapted-from: 'write-seo-geo-content in onvoyage-ai/gtm-engineer-skills (MIT, Copyright (c) 2025 OnVoyage AI)'

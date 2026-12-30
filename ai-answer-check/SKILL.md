@@ -3,6 +3,7 @@ name: ai-answer-check
 description: 'Measure your share of AI answers: ask ChatGPT, Perplexity and Claude your tracked buyer questions with web search on, record whether they name your brand, who they name instead, and which pages they cite, then compare week over week. Use when someone asks "does ChatGPT recommend us", "AI visibility tracking", "share of voice in AI search", "are we in AI Overviews", or for a weekly AEO and GEO check.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

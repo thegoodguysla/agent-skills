@@ -12,3 +12,7 @@ Run steps 2 to 6 in order after any change to skill content. Run step 1 only whe
 Skills never tell the agent to install packages at run time, and never ship binary files (fonts, images, archives): skill scanners read them as text and flag them.
 
 Never commit client material, personal data or keys. Skills are MIT; keep the credits in LICENSE.
+
+## Keeping the originals current
+
+AI tools change fast. Every The Good Guys original carries `metadata.last_verified` in its SKILL.md. At least once a quarter, re-check each one: API endpoints and field names, model names, prices and any platform rules it cites, then update the date. `build_catalog.py` prints a warning for any original not verified in 90 days.

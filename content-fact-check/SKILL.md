@@ -3,6 +3,7 @@ name: content-fact-check
 description: 'Fact, source and link check a draft page or blog post before it ships: dead links, made-up statistics, sources that do not say what the draft claims, and brand claims that are not on record. Use when someone says "fact check this", "check my sources", "is this AI content accurate", "audit this blog post", or before publishing anything an AI helped write.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
   adapted-from: 'audit-content in onvoyage-ai/gtm-engineer-skills (MIT, Copyright (c) 2025 OnVoyage AI)'

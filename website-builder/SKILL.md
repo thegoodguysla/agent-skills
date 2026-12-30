@@ -3,6 +3,7 @@ name: website-builder
 description: 'Build a top-tier marketing website or landing page from a brief: intake checklist, message first, a picked design system, scroll-driven GSAP-style motion, real browser tests, and an AI-search-ready launch. Use when someone says "build me a website", "landing page", "redesign my site", "make it look like an award-winning agency built it", "add GSAP animations", or "turn this brief into a site".'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

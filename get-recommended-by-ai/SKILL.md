@@ -3,6 +3,7 @@ name: get-recommended-by-ai
 description: 'Guided journey from "ChatGPT never mentions us" to a brand that AI assistants name and cite for its buyers'' questions. Orchestrates eight skills phase by phase - ai-visibility-report, storybrand-messaging, ai-prompt-research, seo-geo-content, content-fact-check, ai-citation-backlinks, directory-blitz, ai-answer-check - asking the user at every decision point and recording results in docs/AI-SEARCH.md so the journey resumes across sessions. Use when someone asks "how do I get recommended by ChatGPT", "AEO strategy", "GEO strategy", "show up in AI Overviews", or "AI search visibility plan".'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---
@@ -44,7 +45,9 @@ get listed where the answers come from, and measure every week.
 
 **Purpose:** Know the truth before changing anything. **Invoke:** `ai-visibility-report` with the
 brand, URL and top competitors. **Done when:** share of AI answer, cited sources and five ranked
-fixes are in `docs/AI-SEARCH.md`.
+fixes are in `docs/AI-SEARCH.md`, plus a crawler access check: `robots.txt` allows the AI
+search crawlers (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot, Googlebot, Bingbot), key pages
+return 200 without JavaScript, and the sitemap lists them. A blocked crawler is fix number one.
 
 ### Phase 2: Say one clear thing (storybrand-messaging)
 

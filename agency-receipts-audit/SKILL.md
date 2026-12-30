@@ -3,6 +3,7 @@ name: agency-receipts-audit
 description: The Good Guys Agency Receipts Audit. Use when asked to audit an agency's performance, get a second opinion on marketing agency results, prepare for an agency renewal review, or check what public data says an agency delivered. Takes a brand name, URL, agency start date, and what the agency was hired for. Produces a co-branded PDF with before/after public-data trends, a per-area scorecard, and neutral questions to ask at the agency review. Never names or attacks the agency.
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

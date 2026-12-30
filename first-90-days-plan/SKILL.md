@@ -3,6 +3,7 @@ name: first-90-days-plan
 description: The Good Guys First 90 Days Plan. Use when asked to create a 90-day growth plan, marketing roadmap, "what would a CMO do first" analysis, or growth prioritization for a brand. Takes a brand name, URL, product description, channels tried, and one growth goal. Produces a co-branded PDF with a binding-constraint diagnosis, one channel bet, a month-by-month plan, an explicit stop-doing list, and an honest DIY-vs-help verdict. Uses DataForSEO data plus a judgment rubric.
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

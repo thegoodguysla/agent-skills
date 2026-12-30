@@ -112,6 +112,20 @@ def plain(md):
     return md.replace("*", "").replace('"', "")
 
 
+def stale_warn(root, max_days=90):
+    """Warn (never fail) when a TGG original has not been re-verified in max_days.
+    AI tools, endpoints and model names change fast, so each original carries
+    metadata.last_verified and gets re-checked at least quarterly."""
+    import datetime
+    today = datetime.date.today()
+    for f in sorted(root.glob("*/SKILL.md")):
+        m = re.search(r'last_verified:\s*"(\d{4}-\d{2}-\d{2})"', f.read_text())
+        if m:
+            age = (today - datetime.date.fromisoformat(m.group(1))).days
+            if age > max_days:
+                print(f"WARNING {f.parent.name}: last verified {age} days ago; re-check tools, endpoints and models")
+
+
 def main():
     readme = parse_readme(sys.argv[1]) if len(sys.argv) > 1 else {}
     old = {}
@@ -149,6 +163,7 @@ def main():
             entry["phases"] = phases(text)
             entry["grid"] = JOURNEY_GRID.get(slug)
         skills.append(entry)
+    stale_warn(ROOT)
     missing = [s["slug"] for s in skills if s["kind"] == "skill" and not s["domain"]]
     if missing:
         raise SystemExit(f"no domain for: {missing}")

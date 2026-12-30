@@ -3,6 +3,7 @@ name: start-here
 description: 'The front door to The Good Guys skill library. Reads what the project already has, asks at most three questions, then picks the one journey or skill that fits the goal and says exactly how to start it, plus what comes after. Use when the user just installed the library, asks "where do I start", "which skill should I use", "what should I do next", "help me pick", describes a goal without naming a skill, or switches goals mid-project. Also use when a journey or skill has finished and the user asks what is next.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

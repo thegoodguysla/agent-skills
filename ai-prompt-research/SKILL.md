@@ -3,6 +3,7 @@ name: ai-prompt-research
 description: 'Build the list of questions your buyers ask ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews, scored by how winnable each one is, as a strict CSV you can track every week. Use when someone asks "what do people ask AI about my category", "which prompts should we track", "AEO or GEO keyword research", "how do we get recommended by ChatGPT", or before the first ai-answer-check for a brand. Refresh quarterly.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
   adapted-from: 'geo-content-research in onvoyage-ai/gtm-engineer-skills (MIT, Copyright (c) 2025 OnVoyage AI)'

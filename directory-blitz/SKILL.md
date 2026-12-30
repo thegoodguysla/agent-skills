@@ -3,6 +3,7 @@ name: directory-blitz
 description: 'List a business on dozens of free directories in one sitting from one fact kit, in a signed-in browser, after one approval of the batch. AI-cited directories first. Use when someone says "get us listed", "directory submissions", "citation building", "submit to SaaS directories", "list my agency on Clutch and G2", or "more backlinks from listings".'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

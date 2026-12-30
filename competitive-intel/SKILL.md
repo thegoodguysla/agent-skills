@@ -3,6 +3,7 @@ name: competitive-intel
 description: The Good Guys Competitive Intelligence Report system. Use when asked to run a competitive intelligence report, competitor analysis, or positioning audit for a client brand. Takes a brand name, URL, product description, and 0-5 known competitors. Produces a branded Lite report (lead magnet) or Full report (pre-workshop deliverable) using live DataForSEO data, site scrapes, content audits, and The Compound Score framework.
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

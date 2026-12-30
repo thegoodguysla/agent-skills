@@ -3,6 +3,7 @@ name: ai-visibility-report
 description: The Good Guys AI Brand Visibility Report. Use when asked to run an AI visibility report, AI search audit, LLM visibility check, or "does ChatGPT recommend this brand" analysis. Takes a brand name, URL, product description, and optional buying questions. Produces a co-branded PDF showing whether AI assistants recommend the brand or its competitors when buyers ask, with a Share of AI Answer metric, citation-source map, and ranked fixes. Uses DataForSEO AI Optimization endpoints.
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
 ---

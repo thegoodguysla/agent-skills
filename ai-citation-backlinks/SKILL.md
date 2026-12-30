@@ -3,6 +3,7 @@ name: ai-citation-backlinks
 description: 'Find the exact sites AI assistants cite for your buyer questions (best-of lists, directories, comparison pages, review sites, forums) and build a draft-only tracker of listings and inclusion requests to win them. Use when someone asks "how do I get backlinks", "how do I get into ChatGPT answers", "which lists should we be on", "link building for AI search", or "citation building". Never submits or emails on its own.'
 license: MIT
 metadata:
+  last_verified: "2026-12-30"  # tools, endpoints and model names re-checked on this date
   author: The Good Guys (thegoodguys.la)
   version: "1.0.0"
   adapted-from: 'build-backlinks in onvoyage-ai/gtm-engineer-skills (MIT, Copyright (c) 2025 OnVoyage AI)'
