@@ -210,6 +210,18 @@ class PlaceOrderInteractor(PlaceOrderInput):
 
         self._order_repo.save(order)
         self._presenter.present_success(response)
+
+    def _validate(self, request: PlaceOrderRequest) -> list[str]:
+        # Application-level input checks; business rules stay in the entity
+        errors = []
+        if not request.customer_id:
+            errors.append("customer_id is required")
+        if not request.items:
+            errors.append("an order needs at least one item")
+        for i in request.items:
+            if i.quantity <= 0:
+                errors.append(f"quantity for {i.product_id} must be positive")
+        return errors
 ```
 
 ### Input/Output Boundaries
@@ -231,7 +243,7 @@ class PlaceOrderInteractor:
         self._order_repo = order_repo
 
     def execute(self, request: PlaceOrderRequest) -> Result[OrderResponse, OrderError]:
-        errors = self._validate(request)
+        errors = self._validate(request)  # same _validate as in PlaceOrderInteractor above
         if errors:
             return Failure(ValidationError(errors))
 
@@ -382,6 +394,10 @@ A Use Case should NOT depend on:
 Use Cases should be the most thoroughly tested part of the system because they contain the application's automation rules.
 
 ```python
+# Test doubles: MockOrderRepository records saved_order (None until save is called);
+# MockPlaceOrderPresenter records success_response and validation_errors;
+# FixedPriceCatalog returns prices from a dict.
+
 def test_place_order_calculates_total_and_saves():
     # Arrange
     mock_repo = MockOrderRepository()
@@ -402,6 +418,21 @@ def test_place_order_calculates_total_and_saves():
     assert mock_repo.saved_order is not None
     assert mock_repo.saved_order.calculate_total() == Money("54.00")  # 50 + 4 tax
     assert mock_presenter.success_response.order_id == mock_repo.saved_order.id
+
+
+def test_place_order_rejects_empty_order_without_saving():
+    mock_repo = MockOrderRepository()
+    mock_presenter = MockPlaceOrderPresenter()
+    interactor = PlaceOrderInteractor(mock_repo, FixedPriceCatalog({}), mock_presenter)
+
+    interactor.execute(PlaceOrderRequest(
+        customer_id="cust-1",
+        items=[],
+        shipping_address=AddressRequest("123 Main", "Springfield", "62704"),
+    ))
+
+    assert mock_repo.saved_order is None
+    assert mock_presenter.validation_errors == ["an order needs at least one item"]
 ```
 
 No database. No web server. No framework. Just the use case logic running in a plain unit test. This is the payoff of the Dependency Rule.

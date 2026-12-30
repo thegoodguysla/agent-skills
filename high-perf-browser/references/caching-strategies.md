@@ -212,7 +212,10 @@ self.addEventListener('fetch', event => {
       .then(response => {
         if (isCacheable(event.request, response)) {
           const clone = response.clone();
-          caches.open('dynamic').then(cache => cache.put(event.request, clone));
+          // Keep the worker alive for the write; a quota error must not fail the response
+          event.waitUntil(
+            caches.open('dynamic').then(cache => cache.put(event.request, clone)).catch(() => {})
+          );
         }
         return response;
       })

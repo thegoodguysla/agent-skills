@@ -51,7 +51,8 @@ answers.
    ("Is <brand> (<domain>) legit and worth it?", 7+ words so it passes the 5-word rule). Mark them `track` in `notes`.
 5. **Validate** the CSV against the schema in
    [references/prompts-csv-schema.md](references/prompts-csv-schema.md) and save it as
-   `docs/ai-search/<brand>-prompts.csv`.
+   `docs/ai-search/<brand>-prompts.csv`. Then add a pointer line to that file under
+   `## Tracked Prompts` in `docs/AI-SEARCH.md`, the journey's index, so a resumed journey finds it.
 
 ## Scoring
 

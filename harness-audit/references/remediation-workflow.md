@@ -109,8 +109,9 @@ alwaysApply: false
       "Bash(npm test)",
       "Bash(npm run build)",
       "Bash(git status *)",
-      "Bash(git diff *)",
-      "Bash(git log *)"
+      "Bash(git diff --stat)",
+      "Bash(git diff --name-only)",
+      "Bash(git log --oneline -n 20)"
     ],
     "deny": [
       "Bash(npm run deploy*)",
@@ -194,6 +195,11 @@ Root `.mcp.json` (Claude Code — NOT `.claude/mcp.json`):
 /.codex/                 @your-org/platform-leads
 /.cursor/                @your-org/platform-leads
 /tsconfig.json           @your-org/platform-leads
+/package.json            @your-org/platform-leads
+/.eslintrc*              @your-org/platform-leads
+/eslint.config.*         @your-org/platform-leads
+*.test.*                 @your-org/platform-leads
+*.spec.*                 @your-org/platform-leads
 ```
 
 `.github/pull_request_template.md`:

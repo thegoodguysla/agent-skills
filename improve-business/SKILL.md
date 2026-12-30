@@ -198,7 +198,7 @@ Ackerman plan with a non-monetary concession — never concede without getting s
 
 **Decide with the user:** For each big negotiation: the target and walk-away, the concessions you will trade (never for free), and the real driver (Black Swan) behind the price threat.
 
-**Artifact:** Extend docs/CUSTOMER.md: add to `## Competing Alternatives` (the competing bids customers cite and their real weaknesses) and `## Interview Evidence` (concrete facts and Black Swans surfaced in the renewal — what the customer actually values). Update the tracker.
+**Artifact:** Extend docs/CUSTOMER.md: add to `## Competing Alternatives` (the competing bids customers cite and their real weaknesses) and `## Interview Evidence` (concrete facts and Black Swans surfaced in the renewal — what the customer actually values; who as a role, never a name or contact detail). Update the tracker.
 
 **Done when:** the negotiation is prepped with an accusation audit, calibrated questions, and an Ackerman plan, and CUSTOMER.md records the real drivers surfaced.
 

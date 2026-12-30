@@ -29,14 +29,11 @@ Every metric cites tool + pull date. Every quote links its source. "not publicly
 ## Page 5: One positioning insight
 
 - The strongest territory from Phase 6, condensed: the claim, why it is open (evidence), why this client can own it (evidence), the first move
-- Explicitly tease: "The Full analysis maps 3-5 territories like this one, with complete evidence and a scoring breakdown for every brand here."
+- Say plainly that this is the strongest of the territories found. Never hold a finding back to sell a longer report: everything the data showed is in this one.
 
-## Page 6: CTA
+## Page 6: The closing block
 
-- Headline: honest, direct, no hype. Pattern: "The full picture takes an hour to walk through."
-- What the Full report + workshop covers, 3-4 lines
-- Booking link (single CTA), TGG contact block
-- Sign-off in TGG voice: senior, direct, "if we're not the right fit, we'll say so."
+- Use the standard closing block from engine.md section 7, unchanged in structure: the honest read, the one hard thing (or the all-DIY verdict), and the door with the single booking link.
 
 ## Voice rules
 

@@ -23,7 +23,7 @@ buyer question beats a hundred random directory links.
 
 ## Output
 
-`docs/ai-search/<brand>-links.md`, one table, newest first:
+`docs/ai-search/<brand>-links.md`, one table, newest first (and a pointer to it under `## Listings` in `docs/AI-SEARCH.md`, the journey's index):
 
 | # | Source (URL) | Why (cited by which engine for which prompt) | Type | Effort | Status | Draft | Result |
 |---|---|---|---|---|---|---|---|

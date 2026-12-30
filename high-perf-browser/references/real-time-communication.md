@@ -287,31 +287,40 @@ Event format:
 ### Client implementation
 
 ```javascript
-const eventSource = new EventSource('/api/stream');
+let eventSource;
 
-// Default "message" events
-eventSource.onmessage = (event) => {
-  const data = JSON.parse(event.data);
-  console.log('Message:', data);
-};
+function connect() {
+  eventSource = new EventSource('/api/stream');
 
-// Named events
-eventSource.addEventListener('notification', (event) => {
-  const data = JSON.parse(event.data);
-  showNotification(data);
-});
+  // Default "message" events
+  eventSource.onmessage = (event) => {
+    const data = JSON.parse(event.data);
+    console.log('Message:', data);
+  };
 
-// Connection management
-eventSource.onerror = (event) => {
-  if (eventSource.readyState === EventSource.CLOSED) {
-    console.log('Connection closed by server');
-  } else {
-    console.log('Connection error, will auto-reconnect');
-  }
-};
+  // Named events
+  eventSource.addEventListener('notification', (event) => {
+    const data = JSON.parse(event.data);
+    showNotification(data);
+  });
 
-// Close when done, e.g. when the user leaves the page
+  // Connection management
+  eventSource.onerror = () => {
+    if (eventSource.readyState === EventSource.CLOSED) {
+      console.log('Connection closed by server');
+    } else {
+      console.log('Connection error, will auto-reconnect');
+    }
+  };
+}
+
+connect();
+
+// Close when the user leaves; reconnect if the page comes back from the back/forward cache
 window.addEventListener('pagehide', () => eventSource.close());
+window.addEventListener('pageshow', (event) => {
+  if (event.persisted) connect();
+});
 ```
 
 ### Resuming after disconnection

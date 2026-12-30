@@ -55,7 +55,7 @@ Ask these before creating the tracker (skip any already answered):
 6. What is your runway and deadline? (sets phase depth and whether to defer strategy phases)
 7. Is any product already built? (if so this may be the wrong journey — route to grow-business or improve-business)
 
-Phase-skip heuristics: skip Phase 1 when a validated job statement with three dimensions already exists in CUSTOMER.md; skip Phase 3 when a working prototype has already been tested with 5+ target users; defer Phase 6 for a clearly-differentiated niche until the kernel is set; defer Phases 5-10 until Phase 2 returns real commitments — no strategy on unvalidated demand. Then create `docs/CREATE-BUSINESS-PLAN.md` from the template, status every phase, and confirm the plan. Done when `docs/CREATE-BUSINESS-PLAN.md` exists with every phase statused and the user has confirmed the plan.
+Phase-skip heuristics: skip Phase 1 when a validated job statement with three dimensions already exists in CUSTOMER.md; skip Phase 3 when a working prototype has already been tested with 5+ target users; defer Phase 6 for a clearly-differentiated niche until the kernel is set; defer Phases 5-11 until Phase 2 returns real commitments — no strategy on unvalidated demand. Then create `docs/CREATE-BUSINESS-PLAN.md` from the template, status every phase, and confirm the plan. Done when `docs/CREATE-BUSINESS-PLAN.md` exists with every phase statused and the user has confirmed the plan.
 
 ## Phases
 
@@ -75,7 +75,7 @@ Phase-skip heuristics: skip Phase 1 when a validated job statement with three di
 
 ### Phase 2 — Validate the job with real conversations (mom-test) — GATE
 
-**Purpose:** Replace opinions with facts — evidence the Phase 1 job is real, painful, and worth paying to solve. Phases 5-10 stay locked until this returns a proceed verdict.
+**Purpose:** Replace opinions with facts — evidence the Phase 1 job is real, painful, and worth paying to solve. Phases 5-11 stay locked until this returns a proceed verdict.
 
 **Brief (fallback):** Three rules — talk about their life not your idea; ask about specifics in the past not hypotheticals; talk less (they speak 80%). Compliments are not data; only commitments (time, reputation, money) count. A good question could destroy the imagined business.
 
@@ -85,7 +85,7 @@ Phase-skip heuristics: skip Phase 1 when a validated job statement with three di
 
 **Artifact:** Extend docs/CUSTOMER.md: add `## Interview Evidence` (date | who, as a role, never a name or contact detail | facts | commitment) and `## Validation Verdict` with the decision and reasoning. Update the tracker.
 
-**Done when:** CUSTOMER.md holds 5+ evidence rows, the verdict is recorded, the user chose proceed / revise / stop, and — on proceed — Phases 5-10 are unlocked.
+**Done when:** CUSTOMER.md holds 5+ evidence rows, the verdict is recorded, the user chose proceed / revise / stop, and — on proceed — Phases 5-11 are unlocked.
 
 ### Phase 3 — Test the riskiest assumption in five days (design-sprint)
 
