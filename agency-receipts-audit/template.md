@@ -12,12 +12,12 @@ The mandatory limits paragraph, prominent. Then the method: sources, window, and
 2-3 charts: monthly est. organic traffic and keyword count with "engagement started" marker; referring domains over the window. One factual sentence per chart, no adjectives. If a trend break coincides with a known ecosystem event, the annotation says so right on the chart.
 
 ## Page 4: The shipped-work census
-Per hired-for area: what visibly shipped (posts/month before vs during, new top-10 keywords, link growth and quality signals, ad activity if applicable). Table format, sources per row, "not publicly visible" where true.
+Per hired-for area: what visibly shipped (posts/month before vs during, net change in top-10 keywords, link growth and quality signals, ad activity if applicable). Table format, sources per row, "not publicly visible" where true.
 
 ## Page 5: The scorecard
 Per area: Working / Unclear / Not moving, each with its one-line evidence and chart reference. Client brand color tint on the area labels.
 
-## Page 6: The ten questions
+## Page 6: The review questions
 6-10 neutral review questions, each anchored to a finding: "The data shows [fact]. Ask: [question]." Ordered by importance. Closing line: a good agency will have good answers to these; the point is that you deserve to hear them.
 
 ## Page 7: What good looks like + the door

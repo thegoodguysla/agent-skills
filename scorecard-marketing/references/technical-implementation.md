@@ -555,7 +555,7 @@ window.addEventListener('beforeunload', () => {
 
 ```javascript
 // Don't store sensitive answers client-side
-const sensitiveFields = ['revenue', 'employee_count'];
+const sensitiveFields = ['revenue', 'employee_count', 'email', 'name', 'phone', 'company'];
 
 function sanitizeForStorage(answers) {
   return Object.fromEntries(
@@ -587,7 +587,7 @@ function validateSubmission(data) {
   const errors = [];
 
   // Required fields
-  if (!data.email || !isValidEmail(data.email)) {
+  if (!data.contact?.email || !isValidEmail(data.contact.email)) {
     errors.push('Valid email required');
   }
 

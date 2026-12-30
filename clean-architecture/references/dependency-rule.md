@@ -102,12 +102,19 @@ class PlaceOrderInteractor:
     def execute(self, request: PlaceOrderRequest) -> None:
         order = Order.create(request.items, request.customer_id)
         self.order_repo.save(order)
-        self.presenter.present_success(OrderResponse(order.id, order.total))
+        self.presenter.present_success(OrderResponse(
+            order_id=order.id,
+            total=str(order.calculate_total()),
+            status=order.status.value,
+            estimated_delivery=None,
+            items=[OrderItemResponse(product_name=i.product_id, quantity=i.quantity,
+                                     line_total=str(i.price * i.quantity)) for i in order.items],
+        ))
 
 # Defined in the Adapters circle -- implements the Use Case's interface
 class JsonOrderPresenter(PlaceOrderOutputPort):
     def present_success(self, response: OrderResponse) -> None:
-        self.view_model = {"order_id": response.id, "total": str(response.total)}
+        self.view_model = {"order_id": response.order_id, "total": response.total}
 
     def present_failure(self, error: str) -> None:
         self.view_model = {"error": error}

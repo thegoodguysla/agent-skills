@@ -39,7 +39,8 @@ and URL everywhere.
 3. **One approval:** show the owner the list (name, authority, free or paid, link type, whether
    it needs a new account through Google sign-in) and the exact copy. Nothing is submitted before
    that approval, and it covers that list, that copy and those sign-ins only.
-4. **Submit** in the owner's signed-in browser. Sign in with Google where offered; never create a
+4. **Submit** in the owner's signed-in browser (if the project's own instructions say draft only,
+   stop here and hand over the approved list and copy instead). Sign in with Google where offered; never create a
    password account without asking. Stop and mark the row instead of pushing through on a CAPTCHA,
    a payment or "expedite" upsell, a phone check or a login wall. One blocked form never stops the
    batch.

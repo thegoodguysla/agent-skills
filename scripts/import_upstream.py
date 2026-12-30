@@ -10,7 +10,11 @@ What it does to each upstream skill folder (top-level folders that hold a SKILL.
 - removes affiliate tags from book links
 
 Re-run it to pull upstream updates. TGG layers are applied afterwards by
-scripts/weave_tgg.py, so they survive a re-import.
+scripts/weave_tgg.py, so they survive a re-import. Hand fixes to imported files do NOT:
+a re-import replaces each imported folder whole, and many review fixes live in those files.
+Before re-importing, save them (`git diff <last-import-commit> -- <slug>` per skill), re-apply
+them afterwards, and never commit a re-import that drops them. The clean-tree check means git
+can always restore the previous state.
 """
 import pathlib
 import re
