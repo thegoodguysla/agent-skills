@@ -375,11 +375,16 @@ class PostgresOrderRepository(OrderRepository):  # Depends on abstraction
         # SQL details here -- low-level
         ...
 
+    def find_by_id(self, order_id: str) -> Order | None:
+        # SELECT and map back to an Order -- low-level
+        ...
+
 # COMPOSITION ROOT wires them together
 def main():
     pool = create_pool(DATABASE_URL)
     repo = PostgresOrderRepository(pool)
-    interactor = PlaceOrderInteractor(repo)  # Inject concrete into abstract slot
+    catalog = PostgresProductCatalog(pool)
+    interactor = PlaceOrderInteractor(repo, catalog)  # Inject concretes into abstract slots
 ```
 
 ### DIP: Who Owns the Interface?

@@ -298,7 +298,8 @@ class User:
 1. Expand: Write to both old and new columns/formats
 2. Backfill: Copy every existing row into the new format, then verify none are missing or different
 3. Migrate: Update all readers to use the new format
-4. Contract: Stop writing the old format, remove old column (only after the backfill check passes)
+4. Contract: Stop writing the old format (one deploy, only after the backfill check passes)
+5. Remove: Take a backup, then drop the old column in a later, separate deploy
 ```
 
 ---

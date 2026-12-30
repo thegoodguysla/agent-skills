@@ -223,7 +223,7 @@ Map scorecard results to CRM lead scores:
 | Quiz completed | Add to nurture sequence |
 | High score + clicked CTA | Route to sales immediately |
 | Low score | Send educational content first |
-| Quiz abandoned | Send completion reminder (24h) |
+| Quiz abandoned (and agreed to follow-up emails) | Send completion reminder (24h), with an unsubscribe link |
 | PDF downloaded | Send related content (3 days) |
 | CTA clicked, not converted | Send reminder (48h) |
 

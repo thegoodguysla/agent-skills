@@ -231,13 +231,16 @@ Serve from cache immediately; update cache in the background:
 self.addEventListener('fetch', event => {
   event.respondWith(
     caches.match(event.request).then(cached => {
-      const fetchPromise = fetch(event.request).then(response => {
+      const fetchPromise = fetch(event.request).then(async response => {
         if (isCacheable(event.request, response)) {  // same guard as network-first
-          const clone = response.clone();
-          caches.open('dynamic').then(cache => cache.put(event.request, clone));
+          const cache = await caches.open('dynamic');
+          await cache.put(event.request, response.clone());
         }
         return response;
       });
+      // Keep the worker alive until the background update finishes; an offline failure
+      // is ignored here because the cached copy is already being served
+      event.waitUntil(fetchPromise.catch(() => {}));
       return cached || fetchPromise;
     })
   );

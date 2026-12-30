@@ -209,7 +209,7 @@ See [references/fault-tolerance.md](references/fault-tolerance.md) when tuning t
 | Can your system handle a hot partition key? | One popular entity can down the cluster | Add key-splitting or load shedding for hot keys |
 | Do you separate system of record from derived data? | Every change requires migrating everything | Introduce CDC or event sourcing to decouple |
 | Are timeouts and retries tuned, not defaulted? | Cascading failures or needless delays | Measure p99; set timeouts above p99, below cascade threshold |
-| Have you tested failover in production conditions? | Recovery plan is theoretical | Run chaos experiments: kill leaders, partition networks, fill disks |
+| Have you tested failover in production conditions? | Recovery plan is theoretical | Run chaos experiments (kill leaders, partition networks, fill disks) in staging first, and in production only with the system owner's approval, a rollback plan and a small blast radius |
 
 ## Further Reading
 

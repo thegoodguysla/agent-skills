@@ -77,7 +77,7 @@ paths:
 
 # Testing Invariants
 
-- Pin observable behavior against hand-computed expected values; delete tautological tests on sight.
+- Pin observable behavior against hand-computed expected values; flag tautological tests and propose a real replacement instead of deleting them.
 - Never commit `.only()` or weaken assertions to satisfy a failing run.
 - Keep unit tests deterministic and isolated from shared network or database state.
 ```

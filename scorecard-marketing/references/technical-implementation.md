@@ -433,11 +433,21 @@ async function handleQuizComplete(data) {
   const scores = scoreOnServer(answers, QUESTIONS);
 
   // 1. Generate PDF: map the data to exactly the fields the report template uses
+  // CONTENT is your own copy table: text per tier and per category score band
   const reportData = {
-    firstName: contact.name,
-    overallScore: scores.overall,          // 0-100
-    tierName: scores.tier.name,
-    categories: scores.categories,         // [{ name, score }] from calculateCategoryScores
+    name: contact.name,
+    date: new Date().toLocaleDateString('en-US', { dateStyle: 'long' }),
+    overallScore: scores.overall,                                   // 0-100
+    overallInterpretation: CONTENT.overall[scores.tier.name],
+    // calculateCategoryScores returns { [category]: { total, max, percentage } }
+    categories: Object.entries(scores.categories).map(([name, c]) => ({
+      name,
+      score: c.percentage,
+      interpretation: CONTENT.categoryInterpretation(name, c.percentage),
+      recommendations: CONTENT.categoryRecommendations(name, c.percentage),
+    })),
+    nextSteps: CONTENT.nextSteps[scores.tier.name],
+    ctaUrl: BOOKING_URL,
   };
   const pdf = await generatePDF(reportData);
   // Store under a random key (never the email) and share only an expiring signed URL
@@ -541,11 +551,10 @@ const emailCaptureAt = 3; // After question 3
 
 // On abandonment
 // Set submitted = true when the quiz is completed, so finishers are not reported
-// Send only for people who agreed to follow-up emails (followUpConsent), and use
-// pagehide with persisted === false so a refresh or back-forward cache visit doesn't fire it.
-// The server should also wait (e.g. 1 hour) and drop the record if the quiz was completed.
-window.addEventListener('pagehide', (event) => {
-  if (event.persisted) return;
+// Send only for people who agreed to follow-up emails (followUpConsent). pagehide fires on
+// every departure, refreshes included, so the server must wait (e.g. 1 hour), deduplicate,
+// and drop the record if the person completes or resumes the quiz within that delay.
+window.addEventListener('pagehide', () => {
   if (!submitted && followUpConsent && currentQuestion > emailCaptureAt && email) {
     // Trigger abandonment workflow (send as JSON so express.json() can parse it)
     const payload = new Blob([JSON.stringify({

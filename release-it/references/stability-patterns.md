@@ -113,8 +113,10 @@ class CircuitBreaker:
             result = operation()
             on_result(my_generation, success=true)
             return result
-        catch Exception:
-            on_result(my_generation, success=false)
+        catch Exception as e:
+            # Only infrastructure failures (timeouts, connection errors, 5xx) trip the breaker;
+            # 4xx, validation errors and cancellations count as a healthy dependency
+            on_result(my_generation, success=not counts_as_failure(e))
             raise
 
     function on_result(my_generation, success):

@@ -188,6 +188,8 @@ class PlaceOrderInteractor(PlaceOrderInput):
             ],
             customer_id=request.customer_id,
         )
+        # shipping_address and coupon_code are omitted from this sample for brevity:
+        # a real interactor passes them to the Order (or a pricing policy), never drops them
 
         # Build the complete response before saving, so a mapping error cannot
         # leave a saved order the caller never hears about (and retries into a duplicate)
