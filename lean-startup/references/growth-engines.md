@@ -154,9 +154,9 @@ Spend money to acquire customer → Customer pays over time (LTV)
 | Metric | Formula | Healthy Target |
 |--------|---------|---------------|
 | Customer Acquisition Cost (CAC) | Total acquisition spend / New customers | Varies by industry |
-| Lifetime Value (LTV) | ARPU x Customer lifetime | 3x+ CAC |
+| Lifetime Value (LTV) | ARPU x gross margin x Customer lifetime | 3x+ CAC |
 | LTV/CAC Ratio | LTV / CAC | 3:1 to 5:1 |
-| Payback Period | CAC / Monthly revenue per customer | Under 12 months |
+| Payback Period | CAC / (Monthly revenue per customer x gross margin) | Under 12 months |
 | Marginal CAC | Incremental spend for one more customer | Lower than average CAC |
 
 ### LTV/CAC Optimization

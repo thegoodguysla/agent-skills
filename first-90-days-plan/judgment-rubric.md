@@ -26,7 +26,7 @@ Rules of thumb encoded from practice: high-ACV B2B with founder credibility defa
 
 ## 3. The stop-doing list
 
-Candidates, flag every one that applies with evidence: channels posting into the void (cadence exists, zero traction data), content aimed at peers not buyers, paid spend under the significance floor (budget too small for the CPC math, show the math), agency/tool spend duplicating what plumbing already does, "brand" projects with no distribution plan, and any activity whose only defense is sunk cost. Each entry: the activity, the reason with a number, where the freed hours go. Minimum 4 items; a founder with nothing to stop is not the ICP.
+Candidates, flag every one that applies with evidence: channels posting into the void (cadence exists, zero traction data), content aimed at peers not buyers, paid spend under the significance floor (budget too small for the CPC math, show the math), agency/tool spend duplicating what plumbing already does, "brand" projects with no distribution plan, and any activity whose only defense is sunk cost. Each entry: the activity, the reason with a number, where the freed hours go. Aim for 3 to 5 items, each backed by evidence; never invent an activity to reach a count. If fewer than 2 qualify, say so plainly: a founder with little to stop may not need this plan.
 
 ## 4. The verdict (DIY vs help)
 

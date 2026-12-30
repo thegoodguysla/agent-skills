@@ -202,7 +202,7 @@ Problem: If the Elasticsearch write fails after the PostgreSQL write succeeds,
 the systems are now inconsistent. Retrying may cause duplicates.
 ```
 
-**Solution:** Write to one system (PostgreSQL) and use CDC to propagate to the other. The CDC pipeline handles retries, ordering, and exactly-once delivery.
+**Solution:** Write to one system (PostgreSQL) and use CDC to propagate to the other. The CDC pipeline handles retries and per-key ordering with at-least-once delivery, so every consumer must be idempotent (for example, upsert by primary key and skip events at or below the last applied log position).
 
 ---
 

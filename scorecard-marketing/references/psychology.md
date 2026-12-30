@@ -184,6 +184,8 @@ Key data points supporting this approach:
 
 **Emotion:** "You've built a solid foundation. Here's what's possible..."
 
-**Logic:** "Your Marketing score of 42% is below the 67% benchmark for businesses at your stage."
+**Logic:** "Your Marketing score of 42% is below the [benchmark]% average for businesses at your stage."
 
-**Urgency:** "Book a free strategy call this week and receive our exclusive [bonus] - only 3 spots remaining."
+**Urgency:** "Book a free strategy call this week and receive our exclusive [bonus] - only [N] spots remaining."
+
+Use a benchmark only when it comes from your real respondent data (state the sample), and a spot limit only when it is true. Invented numbers are false advertising.

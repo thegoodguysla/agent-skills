@@ -268,6 +268,8 @@ Instead of trying to prevent all failures, optimize for fast recovery:
 
 ### Retry with Exponential Backoff and Jitter
 
+Retry only idempotent operations, or send an idempotency key with the request (charges, inserts, emails): a timeout does not mean the first attempt failed, so a blind retry can charge twice.
+
 ```python
 def retry_with_backoff(operation, max_retries=3, base_delay=1.0):
     for attempt in range(max_retries):

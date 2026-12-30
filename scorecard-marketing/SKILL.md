@@ -121,7 +121,7 @@ See [references/technical-implementation.md](references/technical-implementation
 
 **Key insights:**
 - Promote via LinkedIn polls, Facebook/Google ads, email lists, podcast CTAs, book QR codes
-- Fire the results email + PDF immediately after completion; send abandon emails to recover incomplete starts
+- Fire the results email + PDF immediately after completion; send abandon emails to recover incomplete starts only when the person gave an email and agreed to follow-ups, with an unsubscribe link in each
 - Segment nurture campaigns by tier — not one-size-fits-all drip
 - Multi-step funnels for high-ticket: Stage 1 (8-15 questions, basic score), Stage 2 (15-25, detailed report), Stage 3 (30-50, baseline + roadmap)
 

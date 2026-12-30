@@ -714,14 +714,14 @@ class TextScramble {
 ```
 
 ```javascript
-// JS check for reduced motion
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-if (prefersReducedMotion.matches) {
-  // Skip the motion and show the end state right away
-  gsap.globalTimeline.progress(1).pause();
-  gsap.set('[data-animate]', { clearProps: 'transform,opacity' });
-}
+// Create motion only for visitors who have not asked to reduce it.
+// Reduced-motion visitors never get these tweens, so content stays at its normal, visible state.
+// Any CSS that starts content hidden (opacity: 0) belongs behind the same media query.
+const mm = gsap.matchMedia();
+mm.add('(prefers-reduced-motion: no-preference)', () => {
+  gsap.from('.hero-title', { opacity: 0, y: 40, duration: 0.8 });
+  // ...all other entrance and scroll animations go here
+});
 ```
 
 ### Lazy Animation Loading

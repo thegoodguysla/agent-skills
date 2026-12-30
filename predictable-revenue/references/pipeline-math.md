@@ -44,6 +44,8 @@ Revenue Goal
 
 **Result:** You need approximately 4 SDRs to generate $2M in new outbound ARR.
 
+**Watch the unit.** The 10% here is replies per email sent. Sequence benchmarks such as the 9-15% in cold-calling-2.md are replies per prospect across a whole sequence. If your rate is per prospect, divide Responses by it to get Prospects Needed, then multiply by emails per sequence: at 10% per prospect and 5 emails, the same goal needs about 97,000 emails, or 7 SDRs at the Standard capacity of 15,750 a year.
+
 ## Capacity Planning
 
 ### SDR Capacity

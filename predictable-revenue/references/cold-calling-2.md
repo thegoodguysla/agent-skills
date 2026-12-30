@@ -178,7 +178,7 @@ Send the referral email template above. This is your primary outreach.
 | 7 | Trigger-event follow-up | Show relevance | 2-3% |
 | 14 | Break-up email | Create urgency | 3-5% |
 | 30 | Re-engagement | Restart with value | 1-2% |
-| **Total** | | **Cumulative** | **9-15%** |
+| **Total** | | **Cumulative, per prospect (not per email)** | **9-15%** |
 
 ## Personalization at Scale
 

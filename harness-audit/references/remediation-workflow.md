@@ -222,7 +222,7 @@ Root `.mcp.json` (Claude Code — NOT `.claude/mcp.json`):
 
 Every harness remediation ends with proof, never prose assurances. After applying changes:
 
-1. Re-run `npx @wondelai/harness-audit` (or your manual checklist) and record the **Score before → after** and **Autonomy Level before → after**.
+1. Re-run your manual checklist (or the same pinned scanner version, `npx @wondelai/harness-audit@<version>`, if the user approved it) and record the **Score before → after** and **Autonomy Level before → after**.
 2. Run every verification command documented in `AGENTS.md` (`typecheck`, `lint`, `test`, `build`) and confirm exit code `0`.
 3. Verify `git status` and `git diff --stat` to ensure no stray secrets, temporary artifacts, or unintended edits remain.
 4. Present the final ledger:

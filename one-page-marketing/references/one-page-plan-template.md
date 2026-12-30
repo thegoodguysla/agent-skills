@@ -118,7 +118,7 @@ TaskFlow is a project management SaaS built specifically for creative agencies (
 │ into generic   │ forcing creative  │ Budget: $8K/month       │
 │ PM tools built │ work into tools   │                         │
 │ for IT teams   │ built for IT? We  │ Target CAC: $800        │
-│                │ built TaskFlow    │ (LTV $7,200 = 9:1)      │
+│                │ built TaskFlow    │ (gross-margin LTV $7,200 = 9:1) │
 │ PVP Score:     │ specifically for  │                         │
 │ P:9 V:8 P:8   │ creative workflows│ Tracking: UTM params    │
 │ Total: 25/30   │ so teams ship     │ + CRM source field +   │

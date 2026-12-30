@@ -110,7 +110,7 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
    - Read every existing instruction/config file end to end and merge surgically — never blindly overwrite.
    - Never touch `~/.claude`, `~/.codex`, `~/.cursor`, `~/.gitconfig`, or live production resources.
    - Verify every new or modified command by executing it in the repo.
-4. **Close with the verification ledger:** Re-run `npx @wondelai/harness-audit` and the repo's own verify commands, then print a `Claim | Command | Exit Code & Output` table.
+4. **Close with the verification ledger:** Re-run the manual inspection (or the same pinned scanner version, if the user approved it) and the repo's own verify commands, then print a `Claim | Command | Exit Code & Output` table.
 
 ALWAYS output standalone audits in this format:
 

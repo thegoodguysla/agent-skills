@@ -178,7 +178,7 @@ Dave McClure's Pirate Metrics framework maps cleanly to lean startup stages:
 | Metric | Formula | Good Benchmark |
 |--------|---------|----------------|
 | Average revenue per user (ARPU) | Total revenue / Active users | Depends on pricing model |
-| Lifetime value (LTV) | ARPU multiplied by average lifespan | 3x+ CAC |
+| Lifetime value (LTV) | ARPU x gross margin x average lifespan | 3x+ CAC |
 | Conversion to paid | Paid users / Total active users | 2-5% freemium; 15-30% free trial |
 | Net revenue retention | (Starting MRR + expansion - contraction - churn) / Starting MRR | 100%+ for B2B SaaS |
 
