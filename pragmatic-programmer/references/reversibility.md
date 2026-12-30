@@ -117,6 +117,8 @@ class KafkaMessageBroker:
         consumer = KafkaConsumer(topic, bootstrap_servers=self.servers, group_id=group_id,
                                  enable_auto_commit=False)
         for msg in consumer:
+            # In production, after N failed tries send the message to a dead-letter
+            # topic and commit, so one bad message can't stall the group
             handler(json.loads(msg.value))
             consumer.commit()
 

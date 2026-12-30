@@ -14,7 +14,7 @@ Audit, score, and harden the repository machinery around your coding agents — 
 
 ## Core Principle
 
-**Autonomy is earned by verification, never granted by prompt optimism.** A repository's maturity on the Autonomy Ladder (Level 0 to Level 5) is capped by its weakest safety gate: polished `AGENTS.md` files cannot compensate for missing CI, hardcoded secrets, broken MCP servers, or tests an agent can silently weaken to go green. Every audit starts with deterministic facts on disk — ideally by running `npx @wondelai/harness-audit` — pairs them with a qualitative inspection of instruction signal-to-noise and test strength, and closes every fix with a command-and-output verification ledger.
+**Autonomy is earned by verification, never granted by prompt optimism.** A repository's maturity on the Autonomy Ladder (Level 0 to Level 5) is capped by its weakest safety gate: polished `AGENTS.md` files cannot compensate for missing CI, hardcoded secrets, broken MCP servers, or tests an agent can silently weaken to go green. Every audit starts with deterministic facts on disk — by hand, or with the optional scanner once the user approves it — pairs them with a qualitative inspection of instruction signal-to-noise and test strength, and closes every fix with a command-and-output verification ledger.
 
 Two framing rules govern every audit and remediation:
 
@@ -41,8 +41,8 @@ Two framing rules govern every audit and remediation:
 **Why it works:** LLMs naturally flatter a codebase or fixate on whichever file was opened last. A deterministic scan measures every station uniformly, flags silent tool traps (such as backticked `` `@AGENTS.md` `` or retired Codex `approval_policy = "untrusted"`), and applies gating caps honestly.
 
 **Key insights:**
-- Run `npx @wondelai/harness-audit --format json` (or `--format terminal`) when shell execution is available; it runs 30 deterministic checks locally with zero runtime dependencies and zero telemetry.
-- When running in a restricted or read-only environment without `npx`, execute the exact same 6-station inspection manually using file reads and grep.
+- Default to the 6-station inspection done by hand with file reads and grep. The optional scanner (`npx @wondelai/harness-audit`, 30 deterministic checks, no telemetry) downloads a third-party package, so run it only after the user approves, and pin the version they approve (`npx @wondelai/harness-audit@<version>`).
+- Every command in the table below carries the same condition: user approval and a pinned version.
 - Always separate **repo artifacts** (observable on disk) from **org & workflow practices** (PR review queues, spec-first discipline, revert tracking — captured via `--interview` or 3–5 targeted questions).
 
 **Tool commands:**
@@ -104,7 +104,7 @@ See [references/stations-and-checks.md](references/stations-and-checks.md) when 
 **Core concept:** Audit read-only first, fix blockers in cap-clearing order (secrets & broken configs → CI & verify loop → single-source intent → oracle protection → parallel isolation), and never clobber existing team conventions.
 
 **Protocol:**
-1. **Run the scan** (`npx @wondelai/harness-audit --format json` or manual 6-station inspection) plus a qualitative read of `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, and 2–3 real test files.
+1. **Run the scan** (manual 6-station inspection, or the pinned scanner if the user approved it) plus a qualitative read of `AGENTS.md`, `CLAUDE.md`, `.claude/settings.json`, and 2–3 real test files.
 2. **Present the scored audit** in the fixed format below, highlighting active level caps before individual warnings.
 3. **Remediate safely** (only after user confirmation or when explicitly asked to fix):
    - Read every existing instruction/config file end to end and merge surgically — never blindly overwrite.

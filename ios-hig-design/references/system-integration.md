@@ -253,7 +253,7 @@ func application(_ application: UIApplication,
 
 - Parse URLs robustly (handle malformed links)
 - Navigate to appropriate screen
-- Show content immediately (don't require login first)
+- Show public content immediately (don't require login first); for account paths such as /user/*, keep the link target, send the user through sign-in, then on to it
 - Fall back gracefully if content unavailable
 
 ---

@@ -423,7 +423,11 @@ If building is too complex:
 ```javascript
 // On quiz completion
 async function handleQuizComplete(data) {
-  const { answers, scores, contact } = data;
+  const { answers, contact } = data;
+  // Never trust scores sent by the browser: anyone can post a fake result.
+  // scoreOnServer checks every answer against its question's allowed options
+  // (rejecting the request on any unknown value), then runs calculateScore and getTier.
+  const scores = scoreOnServer(answers, QUESTIONS);
 
   // 1. Generate PDF
   const pdf = await generatePDF({ scores, contact });

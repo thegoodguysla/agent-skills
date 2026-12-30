@@ -124,7 +124,7 @@
 
 ## Dynamic Results Copy Templates
 
-### Low Score (0-40%)
+### Low Score (0-39%)
 
 **Tone:** Encouraging, not judgmental. Focus on potential.
 
@@ -145,7 +145,7 @@ Many of our most successful clients started exactly where you are now.
 [Social proof: name/result from similar starting point]
 ```
 
-### Medium Score (41-70%)
+### Medium Score (40-69%)
 
 **Tone:** Acknowledging progress, highlighting opportunity.
 
@@ -168,7 +168,7 @@ Your recommended next steps:
 You're in a great position to accelerate your progress.
 ```
 
-### High Score (71-100%)
+### High Score (70-100%)
 
 **Tone:** Celebratory, but with advanced opportunities.
 
