@@ -45,7 +45,7 @@ A form submission microinteraction covers the moment from when the user taps "Su
 | **Network error** | Yellow banner, retry button | "Connection lost. Your data is saved locally." | Until retry succeeds |
 
 **Loops & Modes:**
-- Auto-save loop: draft saved to local storage every 30 seconds (open loop)
+- Auto-save loop: every 30 seconds, save an allowlist of non-sensitive fields (name, company, preferences) to local storage (open loop). Never save passwords, tokens, payment or ID numbers. Clear the draft on submit, logout and after 24 hours
 - Long loop: after 3+ submissions, hide optional tooltips and field hints
 - No modes (single-purpose interaction)
 
@@ -54,7 +54,7 @@ A form submission microinteraction covers the moment from when the user taps "Su
 | Edge Case | Handling |
 |-----------|---------|
 | User double-clicks submit | Disable button on first click; debounce server request |
-| User navigates away mid-submission | Show "Unsaved changes" dialog; save draft to local storage |
+| User navigates away mid-submission | Show "Unsaved changes" dialog; save only the allowlisted non-sensitive fields to local storage |
 | Session expires during submission | Queue submission; re-authenticate and retry |
 | Very long form (20+ fields) | Show progress indicator; validate sections independently |
 | Paste of formatted text | Strip formatting; accept plain text only |
@@ -64,7 +64,7 @@ A form submission microinteraction covers the moment from when the user taps "Su
 
 | Platform | Key Detail |
 |----------|-----------|
-| **Web** | Use `<form>` native validation as baseline; enhance with JS. Preserve form data in `sessionStorage`. |
+| **Web** | Use `<form>` native validation as baseline; enhance with JS. Preserve non-sensitive form fields in `sessionStorage` (never passwords, tokens or payment details), and clear them on submit. |
 | **iOS** | Use `UITextFieldDelegate` for per-field validation. Keyboard "Return" key should move to next field, not submit. |
 | **Android** | `TextInputLayout` with `setError()` for inline validation. Handle back button to save draft. |
 

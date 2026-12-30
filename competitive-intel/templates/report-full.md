@@ -41,3 +41,7 @@ Five findings in FULL (vs three in LITE), same format: bold sentence + evidence.
 - Fallback sources used, if any, and which fields they fed
 - Data pull dates and location/language settings
 - Framework definitions: Compound Score pillar table, design rubric summary
+
+## Section 10: The closing block (1 page)
+
+Use the standard closing block from engine.md section 7, unchanged in structure: the honest read, the one hard thing (or the all-DIY verdict), and the door with the single booking link. It is the report's last page, per engine.md.

@@ -147,9 +147,10 @@ The autouse reset matters as much as the setter: without it, one test's fake con
 
 ```python
 def quote_price(items, country, *, config=None, flags=None, db=None):
-    config = config or Config.instance()
-    flags = flags or FeatureFlags.instance()
-    db = db or get_db()
+    # 'is None', not 'or': a falsy fake (empty dict, mock with __bool__) must not be swapped for the real thing
+    config = config if config is not None else Config.instance()
+    flags = flags if flags is not None else FeatureFlags.instance()
+    db = db if db is not None else get_db()
     ...
 ```
 

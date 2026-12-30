@@ -171,13 +171,14 @@ Plot each component on a graph with Instability (I) on the x-axis and Abstractne
 
 ```
 A (Abstractness)
-1 |  * Zone of Uselessness
-  |    \
+1 |* (0,1) ideal       * (1,1) Zone of Uselessness
+  |   \
   |      \  <-- Main Sequence
-  |        \
-  |          \
-0 |____________* Zone of Pain
-  0          1
+  |         \
+  |            \
+0 |* (0,0)        * (1,0) ideal
+  | Zone of Pain
+  0               1
     I (Instability)
 ```
 
@@ -188,7 +189,7 @@ A (Abstractness)
 **The Main Sequence:** Components should fall near the line from (0,1) to (1,0). Stable components should be abstract. Unstable components should be concrete.
 
 **Distance from the Main Sequence:**
-D = |A + I - 1|, where D ranges from 0 (on the line) to ~0.7 (in a zone).
+D = |A + I - 1|, where D ranges from 0 (on the line) to 1 (at the corner of either zone).
 
 Components with high D values warrant investigation.
 

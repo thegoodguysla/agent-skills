@@ -266,9 +266,9 @@ the checklist, and destructive actions offer undo.
 
 **Invoke:** Use `seo-geo-content` on the top 3 pages from the visibility report, then `content-fact-check`.
 
-**Decide with the user:** Which three pages first? Approve each rewrite.
+**Decide with the user:** Which three pages first? Approve each rewrite, then give an explicit go-ahead before each one is published.
 
-**Artifact:** Extend docs/WEBSITE.md `## Page Briefs` with the rewrites and their fact-check reports. Update the tracker.
+**Artifact:** Extend docs/WEBSITE.md `## Page Briefs` with the rewrites and their fact-check reports. Log each published change in docs/EXPERIMENTS.md (Rule 8). Update the tracker.
 
 **Done when:** Three pages are rewritten, fact checked and live.
 

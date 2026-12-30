@@ -254,7 +254,8 @@ SparkleHome is a residential cleaning company in Austin, Texas. They focus on pr
 │ Speed-to-lead: │                   │                         │
 │ 3 minutes      │                   │                         │
 │ (auto SMS +    │                   │                         │
-│ email)         │                   │                         │
+│ email; SMS only│                   │                         │
+│ with consent)  │                   │                         │
 ├────────────────┴───────────────────┴─────────────────────────┤
 │                         AFTER                                 │
 │                    (Target: Customer)                         │

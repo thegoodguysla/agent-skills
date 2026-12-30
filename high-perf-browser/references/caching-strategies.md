@@ -201,7 +201,8 @@ function isCacheable(request, response) {
   return request.method === 'GET'
     && response.status === 200  // not 206 partial content or other 2xx
     && !request.headers.has('Authorization')
-    && !/no-store|private/.test(cc)
+    && /\bpublic\b/i.test(cc)          // only responses explicitly marked public
+    && !/no-store|private/i.test(cc)   // directives are case-insensitive
     && url.origin === self.location.origin
     && CACHEABLE.some(re => re.test(url.pathname));
 }

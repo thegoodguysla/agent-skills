@@ -313,6 +313,12 @@ def create_app():
     catalog = PostgresProductCatalog(db_pool)
     email_service = SendGridEmailService(email_client)
 
+    # A cancel updates an existing order, so success is 200, not the 201 of a create
+    class JsonCancelPresenter(JsonOrderPresenter):
+        def present_success(self, response):
+            super().present_success(response)
+            self.status_code = 200
+
     # Framework wiring: one presenter per request, so requests never share output
     app = Flask(__name__)
 
@@ -325,7 +331,7 @@ def create_app():
 
     @app.post("/orders/<order_id>/cancel")
     def cancel_order(order_id):
-        presenter = JsonOrderPresenter()
+        presenter = JsonCancelPresenter()
         # Pass the actor so the use case can check that this customer owns the order
         CancelOrderInteractor(order_repo, email_service, presenter).execute(
             CancelOrderRequest(order_id=order_id, actor_id=current_user_id())

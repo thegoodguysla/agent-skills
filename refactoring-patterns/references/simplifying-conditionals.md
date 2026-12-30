@@ -54,7 +54,8 @@ function calculateCharge(date, quantity, plan) {
 }
 
 function isSummer(date) {
-  return date.getMonth() >= 6 && date.getMonth() <= 8;
+  // getMonth() is 0-indexed: 5 = June, 7 = August
+  return date.getMonth() >= 5 && date.getMonth() <= 7;
 }
 
 function summerCharge(quantity, plan) {

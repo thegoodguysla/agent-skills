@@ -139,7 +139,7 @@ See [references/characterization-tests.md](references/characterization-tests.md)
 
 | Context | Application | Example |
 |---------|-------------|---------|
-| Constructor opens a DB connection | Parameterize Constructor | `def __init__(self, conn=None): self.conn = conn or connect()` |
+| Constructor opens a DB connection | Parameterize Constructor | `def __init__(self, conn=None): self.conn = conn if conn is not None else connect()` |
 | Static `Billing.charge()` called everywhere | Introduce Instance Delegator | Instance `charge()` delegates to the static; tests override it |
 | 900-line method hoarding locals | Break Out Method Object | `new RateCalculation(order, rates).run()` — locals become fields |
 

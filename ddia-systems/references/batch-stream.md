@@ -151,7 +151,7 @@ Event sourcing (immutable log):
 | **EventStoreDB** | Purpose-built event store | Projections, subscriptions, optimistic concurrency |
 | **Apache Kafka** | Distributed log | High throughput, log compaction, exactly-once semantics |
 | **PostgreSQL** | Relational DB as event store | ACID transactions on event writes; LISTEN/NOTIFY for subscribers |
-| **DynamoDB Streams** | Change stream | Automatic change capture from DynamoDB tables |
+| **DynamoDB (append-only events table)** | Key-value store as event store | Partition key = aggregate id, sort key = version; a conditional write gives optimistic concurrency. Add DynamoDB Streams only to deliver changes to consumers: stream records expire after 24 hours, so Streams is never the event history |
 
 ---
 

@@ -246,6 +246,9 @@ Every response requires a different approach. Train SDRs to categorize and handl
 > Hi [Referred Name], [Original Contact] suggested I reach out to you. [One sentence about why.]
 >
 > Would you have 15 minutes this week for a quick conversation?
+>
+> [Your company, postal address]
+> If you'd rather not hear from me, reply "no thanks" and I won't email again.
 
 **After "not interested":**
 

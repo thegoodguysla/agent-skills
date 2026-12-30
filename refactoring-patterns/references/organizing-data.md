@@ -251,7 +251,24 @@ class Person:
 person.name = "   Bob   "  # no validation, no trimming
 ```
 
-**After:**
+**After (step 1, behavior unchanged):** the setter only stores the value, so every test still passes.
+
+```python
+class Person:
+    def __init__(self, name):
+        self._name = name
+
+    @property
+    def name(self):
+        return self._name
+
+    @name.setter
+    def name(self, value):
+        self._name = value
+```
+
+**Then (step 2, a separate, deliberate behavior change):** with all writes going through the setter, add validation and trimming in its own commit, with tests for the new rule.
+
 ```python
 class Person:
     def __init__(self, name):
@@ -416,6 +433,10 @@ class Employee {
     return this._type.calculatePay(this);
   }
 
+  canApproveExpenses() {
+    return this._type.canApproveExpenses();  // existing callers keep working
+  }
+
   promoteToManager() {
     this._type = new ManagerType();
   }
@@ -423,10 +444,12 @@ class Employee {
 
 class EngineerType {
   calculatePay(employee) { return employee.basePay; }
+  canApproveExpenses() { return false; }
 }
 
 class ManagerType {
   calculatePay(employee) { return employee.basePay + employee.bonus; }
+  canApproveExpenses() { return true; }
 }
 ```
 
