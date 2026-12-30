@@ -170,7 +170,8 @@ class ApproveExpenseInteractor:
 # Humble: Repository that just maps and persists (minimal logic)
 class SqlExpenseRepository:
     def save(self, expense: Expense) -> None:
-        # Optimistic lock: fails instead of silently overwriting a concurrent approval
+        # Optimistic lock: fails instead of silently overwriting a concurrent approval.
+        # expense.version is the version the repository read with the expense (find_by_id maps it)
         cur = self._conn.execute(
             "UPDATE expenses SET status = %s, approved_by = %s, version = version + 1 "
             "WHERE id = %s AND version = %s",

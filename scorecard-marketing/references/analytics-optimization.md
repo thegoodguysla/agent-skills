@@ -159,9 +159,9 @@ Example insight: "LinkedIn traffic has 40% higher completion rate but 20% lower 
 
 | Segment | Score Range | Characteristics | Follow-up Strategy |
 |---------|-------------|-----------------|-------------------|
-| **Low scorers** | 0-33% | Need fundamentals | Educational content, introductory offers |
-| **Mid scorers** | 34-66% | Have foundation, gaps to fill | Specific solutions, consultation |
-| **High scorers** | 67-100% | Advanced, optimization focused | Premium offers, strategic services |
+| **Low scorers** | 0-39% | Need fundamentals | Educational content, introductory offers |
+| **Mid scorers** | 40-69% | Have foundation, gaps to fill | Specific solutions, consultation |
+| **High scorers** | 70-100% | Advanced, optimization focused | Premium offers, strategic services |
 
 ### Category-Level Segmentation
 

@@ -42,11 +42,13 @@ prompts) and stop when you reach it.
 
 1. For each prompt and run, record: engine, model, whether the brand is named, its rank in the
    answer, the other firms named, the cited URLs, and the search queries the engine ran.
-2. Match the brand only on its real name together with its domain or founder, never on a
-   look-alike name.
+2. Count the brand as named when its exact name appears, the same rule `ai-visibility-report`
+   uses, so weekly numbers compare with the baseline. Only when another company shares the name,
+   confirm with the domain, founder or category, and note it.
 3. Summarize: share of answers over the unbranded prompts only (named in X of Y samples, always with the sample count; the branded trust prompt is reported on its own line), the top
    cited domains, the firms named most, and new fan-out queries.
-4. Compare with last week and write three lines at the top: what moved, the most winnable cited
+4. Save the run as a dated block in `docs/AI-SEARCH.md` `## Weekly Results` and compare it with
+   the previous block. Write three lines at the top: what moved, the most winnable cited
    source next, and the real cost.
 5. Feed new fan-out queries back to `ai-prompt-research` and winnable cited sources to
    `ai-citation-backlinks`.

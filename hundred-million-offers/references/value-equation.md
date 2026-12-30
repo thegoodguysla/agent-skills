@@ -138,10 +138,11 @@ Rate your offer on each lever (1-10) and calculate the composite:
 Time Delay and Effort are scored so that 10 means fast and easy, so the formula divides by 11 minus the score: a Time Delay score of 8 (fast) becomes 3 in the denominator. A perfect score on all four levers yields (10 x 10) / (1 x 1) = 100. A poor offer scored Dream 2, Likelihood 2, Time Delay 3 (slow) and Effort 3 (hard) yields (2 x 2) / (8 x 8) = 0.06.
 
 **Interpretation:**
-- 50-100: Grand Slam Offer territory. You can charge premium prices.
-- 20-49: Strong offer. Room to optimize one or two levers.
-- 5-19: Average offer. Multiple levers need work.
-- Below 5: Weak offer. Likely competing on price. Needs fundamental redesign.
+Because the formula multiplies and divides, scores climb steeply near the top: all four levers at 9 give 20.3, at 8 give 7.1, at 7 give 3.1, at 6 give 1.4.
+- 20 and up: Grand Slam Offer territory (every lever around 9 or better). You can charge premium prices.
+- 7-19: Strong offer (levers around 8). Room to optimize one or two levers.
+- 2-6.9: Average offer (levers around 6 to 7). Multiple levers need work.
+- Below 2: Weak offer. Likely competing on price. Needs fundamental redesign.
 
 ## Lever Interaction Effects
 

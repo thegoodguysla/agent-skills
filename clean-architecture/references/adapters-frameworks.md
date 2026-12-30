@@ -172,6 +172,7 @@ class PostgresOrderRepository(OrderRepository):
             items=items,
             customer_id=row["customer_id"],
             status=OrderStatus(row["status"]),
+            version=row["version"],
         )
 ```
 

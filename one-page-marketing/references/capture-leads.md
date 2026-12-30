@@ -159,7 +159,7 @@ Speed-to-lead is the time between when a lead fills out a form and when they rec
 ### Speed-to-Lead Implementation
 
 1. **Instant:** Automated email delivering the lead magnet within seconds of opt-in
-2. **Within 5 minutes:** Automated SMS or email with a personal touch ("Thanks for downloading! Any questions?")
+2. **Within 5 minutes:** Automated SMS or email with a personal touch ("Thanks for downloading! Any questions?"). Send automated SMS only to people who ticked a separate, unticked-by-default SMS consent box at opt-in, and include "Reply STOP to opt out" (US TCPA and carrier rules; check local law elsewhere)
 3. **Within 1 hour:** For high-value leads, a phone call from your sales team
 4. **Within 24 hours:** Follow-up email with additional value related to the lead magnet topic
 

@@ -36,15 +36,17 @@ and URL everywhere.
 1. **Preflight:** search each directory for an existing listing first. Never create duplicates.
 2. **Pick the batch:** directories cited in your `ai-answer-check` first, then high authority, then
    the long tail. 20 to 40 per batch.
-3. **One approval:** show the owner the list (name, authority, free or paid, link type) and the
-   exact copy. Approval covers that list and that copy only.
+3. **One approval:** show the owner the list (name, authority, free or paid, link type, whether
+   it needs a new account through Google sign-in) and the exact copy. Nothing is submitted before
+   that approval, and it covers that list, that copy and those sign-ins only.
 4. **Submit** in the owner's signed-in browser. Sign in with Google where offered; never create a
    password account without asking. Stop and mark the row instead of pushing through on a CAPTCHA,
    a payment or "expedite" upsell, a phone check or a login wall. One blocked form never stops the
    batch.
 5. **Hand back once:** a table of live, submitted and blocked rows, and one list of what needs a
    human (CAPTCHAs, uploads, verification emails).
-6. **Reconcile weekly:** compare referring domains with the tracker and re-check `submitted` rows
+6. **Reconcile weekly:** compare referring domains with the tracker (`docs/AI-SEARCH.md` `## Listings`, one row per
+   directory: name, status, date, listing URL) and re-check `submitted` rows
    older than 14 days, on the directory itself.
 
 ## Rules

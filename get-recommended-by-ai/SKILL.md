@@ -42,7 +42,8 @@ get listed where the answers come from, and measure every week.
 2. **One decision at a time,** with options and a recommendation. Record every choice.
 3. **Never invent** visibility numbers, reviews, clients or results. Show sample counts on every
    share of answer.
-4. **Drafts, not posts.** Listings, outreach and content are prepared; a person approves and sends.
+4. **Nothing goes out unapproved.** Outreach and content are drafts a person sends. Directory
+   listings are submitted only after the owner approves the batch, its copy and any sign-ins.
 
 ## Phases
 

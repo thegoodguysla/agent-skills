@@ -40,6 +40,7 @@ class Order:
         self._items = items
         self._customer_id = customer_id
         self._status = OrderStatus.PENDING
+        self.version = 0  # optimistic-lock version: 0 until first saved
 
     @classmethod
     def create(cls, items: list[OrderItem], customer_id: str) -> "Order":
@@ -47,10 +48,12 @@ class Order:
         return cls(order_id=str(uuid4()), items=items, customer_id=customer_id)
 
     @classmethod
-    def rehydrate(cls, order_id: str, items: list[OrderItem], customer_id: str, status: OrderStatus) -> "Order":
-        # Rebuild a saved order with its stored status (used by repositories, not by callers)
+    def rehydrate(cls, order_id: str, items: list[OrderItem], customer_id: str, status: OrderStatus,
+                  version: int) -> "Order":
+        # Rebuild a saved order with its stored status and version (used by repositories, not by callers)
         order = cls(order_id=order_id, items=items, customer_id=customer_id)
         order._status = status
+        order.version = version
         return order
 
     @property

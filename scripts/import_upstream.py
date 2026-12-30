@@ -61,6 +61,24 @@ def refuse_dirty_tree() -> None:
         raise SystemExit("Commit or stash your changes first: import_upstream.py replaces imported folders.")
 
 
+
+def copy_skill_text(src: pathlib.Path, dest: pathlib.Path) -> None:
+    """Copy only SKILL.md and references/*.md as regular files; refuse any symlink.
+
+    The upstream clone is third-party content: a symlink there could point at a local
+    file and copy it into the public library.
+    """
+    files = [src / "SKILL.md"] + sorted((src / "references").glob("*.md"))
+    for f in [src, src / "references", *files]:
+        if f.is_symlink():
+            raise SystemExit(f"refusing symlink in upstream clone: {f}")
+    for f in files:
+        if not f.is_file():
+            continue
+        target = dest / f.relative_to(src)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(f.read_bytes())
+
 def main(src: str) -> None:
     refuse_dirty_tree()
     src_dir = pathlib.Path(src)
@@ -76,7 +94,7 @@ def main(src: str) -> None:
                 print(f"skipped {skill.name}: local folder is not an upstream import, left untouched")
                 continue
             shutil.rmtree(dest)
-        shutil.copytree(skill, dest)
+        copy_skill_text(skill, dest)
         for f in dest.rglob("*.md"):
             t = transform(f.read_text())
             if f.name == "SKILL.md" and f.parent == dest:

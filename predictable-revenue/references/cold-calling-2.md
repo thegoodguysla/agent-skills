@@ -42,6 +42,9 @@ The referral email is the core innovation. You email someone senior at the targe
 > Thanks,
 > [Your name]
 > [Title, Company]
+> [Company postal address]
+>
+> If this isn't relevant, reply "no thanks" and I won't email again.
 
 ### Template Rules
 
@@ -54,6 +57,7 @@ The referral email is the core innovation. You email someone senior at the targe
 | One clear ask | "Point me to the right person" — nothing else |
 | Specific value prop | Generic emails feel like spam |
 | No HTML formatting | Plain text feels personal |
+| Opt-out line and postal address | Required for commercial email in the US (CAN-SPAM); honor every opt-out at once |
 
 ## Email Subject Line Best Practices
 
