@@ -44,7 +44,7 @@ Name your primary business model, install that model's metric tree, write a defi
 | Customer churn | customers lost ÷ customers at period start | The leak that caps growth |
 | Revenue churn (gross/net) | MRR lost ÷ MRR at period start (gross); (MRR lost − expansion) ÷ MRR at period start (net) | Net churn below 0% means the base grows itself |
 | LTV | ARPA × gross margin ÷ churn rate | What a customer is worth, honestly margined |
-| CAC | sales + marketing spend ÷ new customers | What a customer costs, fully loaded |
+| CAC | (sales + marketing spend) ÷ new customers | What a customer costs, fully loaded |
 | LTV:CAC | LTV ÷ CAC | >3 is the standard health line |
 | CAC payback | CAC ÷ (ARPA × gross margin) | Months to recover acquisition; <12 is the heuristic |
 | Trial-to-paid conversion | paying ÷ trials in cohort | Funnel efficiency; watch by channel |

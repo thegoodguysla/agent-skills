@@ -42,8 +42,9 @@ prompts) and stop when you reach it.
 
 1. For each prompt and run, record: engine, model, whether the brand is named, its rank in the
    answer, the other firms named, the cited URLs, and the search queries the engine ran.
-2. Count the brand as named when its exact name appears, the same rule `ai-visibility-report`
-   uses, so weekly numbers compare with the baseline. Only when another company shares the name,
+2. Count the brand as named when its exact name appears in the answer body as a relevant option,
+   the same rule `ai-visibility-report` uses, so weekly numbers compare with the baseline. Report
+   negative mentions and citation-only appearances on their own lines, outside the share. Only when another company shares the name,
    confirm with the domain, founder or category, and note it.
 3. Summarize: share of answers over the unbranded prompts only (named in X of Y samples, always with the sample count; the branded trust prompt is reported on its own line), the top
    cited domains, the firms named most, and new fan-out queries.

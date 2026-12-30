@@ -178,12 +178,15 @@ class TelephoneNumber {
 class Person {
   constructor() {
     this.name = '';
-    this.telephoneNumber = new TelephoneNumber();
+    this._telephoneNumber = new TelephoneNumber();
   }
 
-  get telephone() {
-    return this.telephoneNumber.toString();
-  }
+  // Same public interface as before, delegated to the new class
+  get telephoneNumber() { return this._telephoneNumber.toString(); }
+  get officeAreaCode() { return this._telephoneNumber.areaCode; }
+  set officeAreaCode(v) { this._telephoneNumber.areaCode = v; }
+  get officeNumber() { return this._telephoneNumber.number; }
+  set officeNumber(v) { this._telephoneNumber.number = v; }
 }
 ```
 

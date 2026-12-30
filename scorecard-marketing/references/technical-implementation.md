@@ -319,21 +319,23 @@ const puppeteer = require('puppeteer');
 
 async function generatePDF(data) {
   const browser = await puppeteer.launch();
-  const page = await browser.newPage();
+  try {
+    const page = await browser.newPage();
 
-  // Load HTML template with data
-  const html = renderTemplate('report.html', data);
-  await page.setContent(html, { waitUntil: 'networkidle0' });
+    // Load HTML template with data. renderTemplate must HTML-escape every
+    // contact field (name, company, free-text answers): they come from the form.
+    const html = renderTemplate('report.html', data);
+    await page.setContent(html, { waitUntil: 'networkidle0' });
 
-  // Generate PDF
-  const pdf = await page.pdf({
-    format: 'A4',
-    printBackground: true,
-    margin: { top: '1cm', right: '1cm', bottom: '1cm', left: '1cm' }
-  });
-
-  await browser.close();
-  return pdf;
+    // Generate PDF
+    return await page.pdf({
+      format: 'A4',
+      printBackground: true,
+      margin: { top: '1cm', right: '1cm', bottom: '1cm', left: '1cm' }
+    });
+  } finally {
+    await browser.close();  // also on errors, so failed renders don't leak browsers
+  }
 }
 ```
 
@@ -426,7 +428,8 @@ async function handleQuizComplete(data) {
   const { answers, contact } = data;
   // Never trust scores sent by the browser: anyone can post a fake result.
   // scoreOnServer checks every answer against its question's allowed options
-  // (rejecting the request on any unknown value), then runs calculateScore and getTier.
+  // (rejecting the request on any unknown value), then builds the result from the 0-100 helpers:
+  // { overall: calculateWeightedScore(...), tier: getTier(overall), categories: calculateCategoryScores(...) }.
   const scores = scoreOnServer(answers, QUESTIONS);
 
   // 1. Generate PDF
@@ -504,7 +507,7 @@ useEffect(() => {
 // Save progress to localStorage
 function saveProgress(answers) {
   localStorage.setItem('quiz_progress', JSON.stringify({
-    answers,
+    answers: sanitizeForStorage(answers),  // never store contact details on the device
     timestamp: Date.now()
   }));
 }

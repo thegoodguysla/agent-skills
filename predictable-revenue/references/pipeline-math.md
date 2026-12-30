@@ -18,7 +18,7 @@ Revenue Goal
         = Responses Needed
           / Response Rate
           = Emails Needed
-            / Emails per SDR per Month
+            / Emails per SDR per Year (monthly capacity x 12, same period as the goal)
             = SDRs Needed
 ```
 

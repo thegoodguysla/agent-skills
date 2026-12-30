@@ -106,6 +106,9 @@ Send the referral email template above. This is your primary outreach.
 >
 > Thanks,
 > [Your name]
+> [Company postal address]
+>
+> If this isn't relevant, reply "no thanks" and I won't email again.
 
 **Purpose:** Gentle reminder. Many people intend to respond but forget.
 
@@ -122,6 +125,9 @@ Send the referral email template above. This is your primary outreach.
 > Is there someone on your team I should connect with?
 >
 > [Your name]
+> [Company postal address]
+>
+> If this isn't relevant, reply "no thanks" and I won't email again.
 
 **Purpose:** Demonstrate research and relevance. The trigger event shows this is not a mass email.
 
@@ -138,6 +144,9 @@ Send the referral email template above. This is your primary outreach.
 > Either way, no hard feelings.
 >
 > [Your name]
+> [Company postal address]
+>
+> If this isn't relevant, reply "no thanks" and I won't email again.
 
 **Purpose:** The break-up email often gets the highest response rate in the sequence because it creates subtle urgency and shows respect for their time.
 
@@ -154,6 +163,9 @@ Send the referral email template above. This is your primary outreach.
 > Happy to share more if helpful. Is there a good person to connect with?
 >
 > [Your name]
+> [Company postal address]
+>
+> If this isn't relevant, reply "no thanks" and I won't email again.
 
 **Purpose:** Re-engage with value. Enough time has passed that this feels like a fresh touchpoint.
 
@@ -220,7 +232,7 @@ Every response requires a different approach. Train SDRs to categorize and handl
 | **Positive referral** | "Talk to Jane Smith, she handles that." | Thank them, email Jane with the referral. |
 | **Self-identified** | "That's me, tell me more." | Transition to qualification (ANUM). |
 | **Interested but not now** | "Check back next quarter." | Add to nurture sequence, set reminder. |
-| **Not interested** | "We're all set, thanks." | Respond gracefully, ask if they know anyone else who might benefit. |
+| **Not interested** | "We're all set, thanks." | Treat it as an opt-out: one short thank-you reply, no question, no further emails. |
 | **Objection** | "We already use [Competitor]." | Acknowledge, offer relevant differentiation, ask one question. |
 | **Auto-reply / OOO** | "I'm out until [date]." | Re-send after their return date. |
 | **Negative / hostile** | "Stop emailing me." | Apologize, remove from sequence immediately. Comply with unsubscribe. |
@@ -237,9 +249,9 @@ Every response requires a different approach. Train SDRs to categorize and handl
 
 **After "not interested":**
 
-> Completely understand, [First Name]. Thanks for letting me know.
->
-> Out of curiosity, is there anything on the horizon that might make this relevant in the future? Happy to reconnect down the road if timing changes.
+> Completely understand, [First Name]. Thanks for letting me know, I won't email again.
+
+Send nothing after this reply: "not interested" and "no thanks" are opt-outs. Remove them from every sequence.
 
 ## Tools and Technology
 

@@ -16,13 +16,13 @@ Never describe this framework as "patented". It is proprietary.
 
 ## Scoring each pillar (0-100, then weight)
 
-Authority: domain rank 0-1000 mapped to 0-70 points (rank/1000 x 70, but score relative to the set: highest brand in set gets full 70), referring domains relative to set max (0-20), spam score under 10 (+10, else 0).
+Authority: domain rank relative to the set (brand rank / highest rank in the set x 70, so the top brand gets the full 70), referring domains relative to set max (0-20), spam score under 10 (+10, else 0).
 
 Visibility: organic traffic relative to set max (0-50), ranked keyword count relative to set max (0-30), any top-10 rankings (+20, else 0).
 
 Message: comprehension design score x 4 (0-40), positioning uniqueness within the set: claim shared by 3+ brands = 0, by 2 = 15, unique = 30; named proof backing the claim (+30, partial +15, none 0).
 
-Content Engine: cadence 0/mo = 0, under 2 = 10, 2-4 = 25, 4+ = 40; primary lead magnet exists (+20); 2+ active social channels (+20); 3+ case studies with named results (+20).
+Content Engine: cadence 0/mo = 0, under 2 = 10, 2 to under 4 = 25, 4 or more = 40; primary lead magnet exists (+20); 2+ active social channels (+20); 3+ case studies with named results (+20).
 
 Brand Craft: mean of uniqueness, consistency, comprehension x 10.
 
