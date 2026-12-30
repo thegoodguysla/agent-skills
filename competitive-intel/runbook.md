@@ -13,7 +13,7 @@ Operator guide. Read once per new environment, skim per run.
 
 1. Collect inputs (brand, URL, product description, 0-5 competitors, tier, delivery email if the report is to be sent).
 2. Run phases 1-6 in order per the phase files.
-3. Track estimated API spend as you go; hard cap $5, expected ~$0.40 for 6 brands.
+3. Show the operator the estimated spend and get their OK before the first paid call. Track estimated API spend as you go; hard cap $5, expected ~$0.40 for 6 brands.
 4. Render the report from the matching template + `assets/tgg-report-theme.css`, export PDF (pipeline below).
 5. Log the run: date, client, brand count, endpoints called, estimated spend, fallbacks used, judgment calls.
 6. QA pass before sending: no em dashes, no invented metrics, every claim has a link, "not publicly visible" used correctly, Compound Score footnote present, no "patented" anywhere. Render the PDF and visually inspect at least the cover, comparison table, and CTA pages (pdftoppm to PNG, then view).

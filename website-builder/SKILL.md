@@ -74,7 +74,8 @@ an `llms.txt`, Open Graph images, and fast Core Web Vitals. See `seo-geo-content
 ## 6. Prove it in a real browser before saying "done"
 
 With Playwright: every link and button, every form (empty, invalid, valid, double submit, very long
-input), keyboard-only navigation, 320px, 375px and desktop widths, no horizontal scroll, no console
+input; valid and double submits go only to a test endpoint or a mocked route, never a live CRM,
+email list or payment form), keyboard-only navigation, 320px, 375px and desktop widths, no horizontal scroll, no console
 errors, reduced-motion mode. Take screenshots at mobile and desktop and look at them. Fix and re-run
 until it passes. Then run `steve-jobs-design-review` as a final critic.
 

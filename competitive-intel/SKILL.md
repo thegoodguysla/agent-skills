@@ -19,13 +19,15 @@ A productized, repeatable competitive intelligence workflow built by The Good Gu
 Collect these before starting. Ask only for what is missing.
 
 1. Client brand name
-2. Client URL
+2. Client URL (none yet for a new business: run competitor-only, skip the client columns and the client-site phases, and say so in the methodology)
 3. One-sentence product/service description
 4. 0-5 known competitors (names or URLs)
 5. Report tier: LITE or FULL (default LITE)
 6. Delivery email (optional): if provided, prepare a Gmail draft with the PDF attached per runbook. Sending always requires explicit operator approval.
 
 ## Workflow
+
+Before the first paid DataForSEO call, show the operator the estimated spend (usually under $1, hard cap $5) and wait for their OK.
 
 Execute the six phases in order. Each phase file contains exact instructions, tool calls, and output requirements.
 

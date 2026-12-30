@@ -222,11 +222,13 @@ UNUserNotificationCenter.current().requestAuthorization(
 ATTrackingManager.requestTrackingAuthorization { status in
     switch status {
     case .authorized:
-        // Enable tracking
+        enableTracking()
     case .denied, .restricted:
-        // Disable tracking
+        disableTracking()
     case .notDetermined:
-        // Request hasn't been shown yet
+        break  // request hasn't been shown yet
+    @unknown default:
+        disableTracking()
     }
 }
 ```

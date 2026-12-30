@@ -432,7 +432,18 @@ async function handleQuizComplete(data) {
   // { overall: calculateWeightedScore(...), tier: getTier(overall), categories: calculateCategoryScores(...) }.
   const scores = scoreOnServer(answers, QUESTIONS);
 
-  // 1. Generate PDF: map the data to exactly the fields the report template uses
+  // 1. Save the lead first, so a PDF failure never loses it
+  await crmClient.createContact({
+    email: contact.email,
+    name: contact.name,
+    properties: {
+      scorecard_overall: scores.overall,
+      scorecard_tier: scores.tier.name,
+      ...formatCategoryScores(scores.categories)
+    }
+  });
+
+  // 2. Generate PDF: map the data to exactly the fields the report template uses
   // CONTENT is your own copy table: text per tier and per category score band
   const reportData = {
     name: contact.name,
@@ -450,20 +461,12 @@ async function handleQuizComplete(data) {
     ctaUrl: BOOKING_URL,
   };
   const pdf = await generatePDF(reportData);
-  // Store under a random key (never the email) and share only an expiring signed URL
-  const pdfUrl = await uploadPDF(pdf, crypto.randomUUID(), { signedUrlExpiresIn: '7d' });
-
-  // 2. Send to CRM
-  await crmClient.createContact({
-    email: contact.email,
-    name: contact.name,
-    properties: {
-      scorecard_overall: scores.overall,
-      scorecard_tier: scores.tier.name,
-      scorecard_pdf: pdfUrl,
-      ...formatCategoryScores(scores.categories)
-    }
-  });
+  // Store under a random key (never the email). The CRM keeps the key; links are signed
+  // on demand, so an old CRM record never holds an expired URL
+  const pdfKey = crypto.randomUUID();
+  await uploadPDF(pdf, pdfKey);
+  await crmClient.updateContact(contact.email, { scorecard_pdf_key: pdfKey });
+  const pdfUrl = await signedUrlFor(pdfKey, { expiresIn: '7d' });  // for this email only
 
   // 3. Send email with results
   await emailClient.send({

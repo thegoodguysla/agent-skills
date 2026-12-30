@@ -224,7 +224,7 @@ Done when `docs/CREATE-WEBSITE-PLAN.md` exists with every phase statused and the
 
 **Invoke:** Use `ai-prompt-research` for the buyer questions, `seo-geo-content` for each page's answer block and schema, and `directory-blitz` for the first listing batch.
 
-**Decide with the user:** Which 8 to 12 buyer questions do we track? Approve the fact kit and the first directory batch.
+**Decide with the user:** Which 8 to 12 buyer questions do we track? Approve the fact kit and the first directory batch, and give the explicit go-ahead before the site goes live on the production domain.
 
 **Artifact:** Create docs/AI-SEARCH.md with `## Tracked Prompts`, `## Page Map` and `## Listings`. Update the tracker.
 
