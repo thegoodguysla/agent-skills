@@ -170,10 +170,15 @@ class ApproveExpenseInteractor:
 # Humble: Repository that just maps and persists (minimal logic)
 class SqlExpenseRepository:
     def save(self, expense: Expense) -> None:
-        self._conn.execute(
-            "UPDATE expenses SET status = %s, approved_by = %s WHERE id = %s",
-            (expense.status.value, expense.approver_id, expense.id),
+        # Optimistic lock: fails instead of silently overwriting a concurrent approval
+        cur = self._conn.execute(
+            "UPDATE expenses SET status = %s, approved_by = %s, version = version + 1 "
+            "WHERE id = %s AND version = %s",
+            (expense.status.value, expense.approver_id, expense.id, expense.version),
         )
+        if cur.rowcount == 0:
+            raise ConcurrentUpdateError(expense.id)
+        expense.version += 1
 ```
 
 The Interactor contains the decision logic (testable with a mock repo). The Repository is humble -- it just maps entity state to SQL parameters.

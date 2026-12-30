@@ -138,7 +138,7 @@ See [references/deployment-strategies.md](references/deployment-strategies.md) w
 
 | Context | Pattern | Example |
 |---------|---------|---------|
-| Health endpoints | Deep health check | `/health` reports DB, cache, queue, disk status |
+| Health endpoints | Shallow liveness, deep readiness | `/health/live` only proves the process answers (liveness probe); `/health/ready` reports DB, cache, queue, disk (readiness probe, never liveness) |
 | Service metrics | RED instrumentation | Rate, error rate, p50/p95/p99 latency per endpoint |
 | Distributed tracing | Propagate trace context | Trace ID in headers; correlate logs across services |
 | Alerting | SLO burn rate, not raw thresholds | "Error budget burning 10x" vs. "CPU > 80%" |

@@ -109,7 +109,7 @@ Health checks tell load balancers, orchestrators, and monitoring systems whether
 A shallow health check verifies that the process is running and can respond to HTTP requests. It does not verify dependencies.
 
 ```
-GET /health
+GET /health/live
 200 OK {"status": "up"}
 ```
 

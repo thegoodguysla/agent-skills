@@ -32,8 +32,13 @@ get listed where the answers come from, and measure every week.
 
 ## Operating rules
 
-1. **Resume first.** Read `docs/AI-SEARCH.md` before anything else. If it exists, summarize where
-   the journey stands in 3 to 5 lines and ask which phase to enter.
+1. **Resume first.** Read `docs/AI-SEARCH.md` before anything else. This journey keeps its own
+   `## Journey Status` section there: one line per phase, `not started`, `in progress` or `done`,
+   with the date. Other journeys write to the same file, so only that section says where this one
+   stands. If the file or the section is missing, add the section with every phase `not started`
+   and begin at Phase 1, even when other sections already exist. Otherwise summarize where the
+   journey stands in 3 to 5 lines and ask which phase to enter. Update the section whenever a
+   phase starts or ends.
 2. **One decision at a time,** with options and a recommendation. Record every choice.
 3. **Never invent** visibility numbers, reviews, clients or results. Show sample counts on every
    share of answer.

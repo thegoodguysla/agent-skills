@@ -224,8 +224,8 @@ ALTER TABLE users RENAME COLUMN name TO full_name;
 | Step | Migration | Application Code |
 |------|-----------|-----------------|
 | 1. Expand | `ALTER TABLE users ADD COLUMN full_name VARCHAR(255);` | Writes to both `name` and `full_name` |
-| 2. Backfill | Only after every instance dual-writes, in batches: `UPDATE users SET full_name = name WHERE full_name IS DISTINCT FROM name AND id BETWEEN :lo AND :hi;` (or keep the columns in sync with a trigger) | Reads from `full_name`, falls back to `name`; still writes both |
-| 3. Read new | `ALTER TABLE users ALTER COLUMN name DROP NOT NULL;` (if it was NOT NULL) | Reads only `full_name`, still writes both |
+| 2. Backfill | Only after every instance dual-writes, in batches: `UPDATE users SET full_name = name WHERE full_name IS DISTINCT FROM name AND id BETWEEN :lo AND :hi;` (or keep the columns in sync with a trigger) | Still reads only `name` (the copy is not verified yet); still writes both |
+| 3. Read new | First verify the backfill: `SELECT count(*) FROM users WHERE full_name IS DISTINCT FROM name;` must return 0. Then `ALTER TABLE users ALTER COLUMN name DROP NOT NULL;` (if it was NOT NULL) | Reads only `full_name`, still writes both |
 | 4. Switch | No schema change | Reads and writes only `full_name` |
 | 5. Contract | `ALTER TABLE users DROP COLUMN name;` | Only uses `full_name` |
 

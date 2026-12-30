@@ -336,14 +336,21 @@ Sometimes one application operation involves multiple steps that could be their 
 class PlaceOrderAndSendConfirmation:
     # Composes return-based use cases (see "Alternative: Return-Based Use Cases"),
     # so it can read the result of the first step
-    def __init__(self, place_order: PlaceOrderUseCase, send_confirmation: SendConfirmationUseCase):
+    def __init__(self, place_order: PlaceOrderUseCase, send_confirmation: SendConfirmationUseCase,
+                 retry_queue: RetryQueue):
         self._place_order = place_order
         self._send_confirmation = send_confirmation
+        self._retry_queue = retry_queue
 
     def execute(self, request: PlaceOrderRequest) -> Result[OrderResponse, OrderError]:
         result = self._place_order.execute(request)
         if isinstance(result, Success):
-            self._send_confirmation.execute(SendConfirmationRequest(result.value.order_id))
+            try:
+                self._send_confirmation.execute(SendConfirmationRequest(result.value.order_id))
+            except Exception:
+                # The order is already saved: report success and retry the email later,
+                # or a client retry would place a duplicate order
+                self._retry_queue.enqueue(SendConfirmationRequest(result.value.order_id))
         return result
 ```
 

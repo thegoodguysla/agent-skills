@@ -136,19 +136,24 @@ class PostgresOrderRepository(OrderRepository):
         self._pool = connection_pool
 
     def save(self, order: Order) -> None:
-        # Upsert, so saving an order loaded earlier updates it instead of failing on the key
+        # Upsert with optimistic locking: the update only applies if nobody saved the order
+        # since it was loaded (order.version is the version read by find_by_id, 0 for a new order)
         with self._pool.connection() as conn, conn.transaction():
-            conn.execute(
-                "INSERT INTO orders (id, customer_id, total, status) VALUES (%s, %s, %s, %s) "
-                "ON CONFLICT (id) DO UPDATE SET total = EXCLUDED.total, status = EXCLUDED.status",
-                (order.id, order.customer_id, str(order.calculate_total()), order.status.value),
+            cur = conn.execute(
+                "INSERT INTO orders (id, customer_id, total, status, version) VALUES (%s, %s, %s, %s, 1) "
+                "ON CONFLICT (id) DO UPDATE SET total = EXCLUDED.total, status = EXCLUDED.status, "
+                "version = orders.version + 1 WHERE orders.version = %s",
+                (order.id, order.customer_id, str(order.calculate_total()), order.status.value, order.version),
             )
+            if cur.rowcount == 0:
+                raise ConcurrentUpdateError(order.id)  # someone else saved first: reload and retry
             conn.execute("DELETE FROM order_items WHERE order_id = %s", (order.id,))
             for item in order.items:
                 conn.execute(
                     "INSERT INTO order_items (order_id, product_id, quantity, price) VALUES (%s, %s, %s, %s)",
                     (order.id, item.product_id, item.quantity, str(item.price)),
                 )
+        order.version += 1
 
     def find_by_id(self, order_id: str) -> Order | None:
         with self._pool.connection() as conn:
