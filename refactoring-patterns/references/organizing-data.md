@@ -451,6 +451,11 @@ class ManagerType {
   calculatePay(employee) { return employee.basePay + employee.bonus; }
   canApproveExpenses() { return true; }
 }
+
+class SalespersonType {
+  calculatePay(employee) { return employee.basePay + employee.commission; }
+  canApproveExpenses() { return false; }
+}
 ```
 
 ---

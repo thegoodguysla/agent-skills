@@ -152,11 +152,11 @@ The secondary index is itself partitioned, but independently of the primary data
 ```
 Primary data: partitioned by user_id
 Global index on "color": partitioned by color value
-  Index partition 1: color A-M (all reds across all primary partitions)
-  Index partition 2: color N-Z
+  Index partition 1: color A-M
+  Index partition 2: color N-Z (all reds across all primary partitions)
 
 Query: SELECT * WHERE color = 'red'
-  -> Query index partition 1 only
+  -> Query index partition 2 only
   -> Get list of document IDs
   -> Fetch documents from their primary partitions
 ```

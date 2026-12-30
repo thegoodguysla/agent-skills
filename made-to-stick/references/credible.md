@@ -179,7 +179,9 @@ New companies face a credibility gap. They have no track record, no famous custo
 > "The best project management tool for modern teams."
 
 **After:**
-> "The project management tool that helped Stripe ship 3x faster. Try it free."
+> "The project management tool that helped [real, permissioned customer] ship [their measured result]. Try it free."
+
+Use only a customer who agreed to be named and a number you can source.
 
 ### Sales Email
 

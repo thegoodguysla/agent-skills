@@ -224,9 +224,10 @@ For important decisions requiring attention:
 - Action affects others
 
 ```swift
-// Undo pattern
+// Undo pattern (@Environment(\.undoManager) var undoManager is optional)
 .toolbar {
-    Button("Undo") { undoManager.undo() }
+    Button("Undo") { undoManager?.undo() }
+        .disabled(!(undoManager?.canUndo ?? false))
 }
 
 // Swipe to delete with undo toast

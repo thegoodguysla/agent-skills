@@ -99,7 +99,7 @@ Want to try it with your own data? [CTA]"
 > "Hi, thanks for joining. Today I am going to give you a tour of our platform. Let me start with the dashboard..."
 
 **After:**
-> "Before I show you anything, I want you to think about the last time you needed a report for a meeting and could not find the right numbers in time. That happened to the VP of Sales at Notion last quarter. It cost them a $2M deal. Let me show you why that will never happen to you."
+> "Before I show you anything, I want you to think about the last time you needed a report for a meeting and could not find the right numbers in time. That happened to [a real customer's role, at a company that gave permission] last quarter. It cost them [the deal, with the real figure they approved]. Let me show you why that will never happen to you."
 
 ## Applying SUCCESs to Onboarding Flows
 

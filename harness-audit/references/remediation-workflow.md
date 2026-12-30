@@ -22,7 +22,7 @@ Apply these six rules on every harness upgrade, whether executed interactively o
 Fix findings in strict leverage order rather than alphabetically:
 
 ### Phase A — Clear Critical Security & Config Caps (Unlocks Level 2 → 3)
-1. **Rotate and purge hardcoded credentials** flagged by `harness.secret-hygiene` or `harness.mcp-hygiene`. Update `.gitignore` (`.env`, `.env.local`, `*.pem`, `*.key`, plus `.dev.vars` for Cloudflare Workers) and add `.env.example` with empty or obviously synthetic placeholders.
+1. **Purge hardcoded credentials from the repo and tell the owner to rotate them** (rotation touches live systems, so the owner does it, per rule 2) flagged by `harness.secret-hygiene` or `harness.mcp-hygiene`. Update `.gitignore` (`.env`, `.env.local`, `*.pem`, `*.key`, plus `.dev.vars` for Cloudflare Workers) and add `.env.example` with empty or obviously synthetic placeholders.
 2. **Fix broken tool configs** flagged by `harness.permissions-policy` and `harness.hooks`:
    - Remove retired Codex `approval_policy = "untrusted"` → replace with `approval_policy = "on-request"`.
    - Remove `bypassPermissions` or `--dangerously-skip-permissions` from repo-level settings.

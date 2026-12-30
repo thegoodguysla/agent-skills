@@ -298,7 +298,7 @@ Optional phases follow the same operating rules — load and use each listed ski
 
 Exit checklist:
 
-- [ ] Every phase in `docs/IMPROVE-WEBSITE-PLAN.md` is `done` or `skipped: reason`.
+- [ ] Every phase in `docs/IMPROVE-WEBSITE-PLAN.md` is `done`, `deferred: reason` or `skipped: reason`.
 - [ ] WEBSITE.md, DESIGN.md, POSITIONING.md, and METRICS.md carry every fix as a table row with owner and priority.
 - [ ] Each high-ICE change is a designed A/B test in EXPERIMENTS.md `## Experiment Cards` with a pre-committed metric.
 - [ ] The ONE action per key page is unambiguous and competing CTAs are removed.

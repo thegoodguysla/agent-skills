@@ -80,9 +80,9 @@ Metric That Matters for this journey, pair it with a counter-metric so it can't 
 × 30-day retention), and draw a line in the sand: target, date, pre-committed miss response. Cohort
 and segment (channel, device, plan) — one collapsing segment hides inside a flat average.
 
-**Invoke:** Use the `lean-analytics` skill with the flow steps and analytics from intake. Ask for a step-by-step funnel table with baselines and benchmarks, the OMTM plus counter-metric for this journey, and the biggest leak ranked by absolute lost value.
+**Invoke:** Use the `lean-analytics` skill with the flow steps and analytics from intake. Ask for a step-by-step funnel table with baselines and benchmarks, the OMTM plus counter-metric for this journey, and the biggest leak ranked by recoverable value (gap to benchmark × downstream conversion × value).
 
-**Decide with the user:** (1) Confirm the OMTM and its counter-metric. (2) Which leak to attack first — biggest absolute loss on the money path, not the easiest percentage. (3) If instrumentation is missing, which minimal events to add first — the phase stays `awaiting-evidence` until the numbers exist.
+**Decide with the user:** (1) Confirm the OMTM and its counter-metric. (2) Which leak to attack first: the most recoverable value on the money path, not the biggest raw drop or the easiest percentage. (3) If instrumentation is missing, which minimal events to add first — the phase stays `awaiting-evidence` until the numbers exist.
 
 **Artifact:** Extend docs/METRICS.md `## Funnel` (stage | conversion | benchmark | bottleneck?), `## Stage & One Metric That Matters`, and `## Baselines & Targets`. Update the tracker.
 

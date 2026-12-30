@@ -44,7 +44,7 @@ For each problem on your list, create at least one solution. A solution is a spe
 | "I don't have time to learn" | Done-for-you implementation | Eliminates effort entirely |
 | "I've tried and failed before" | Step-by-step system with checkpoints | Increases Perceived Likelihood |
 | "I don't know if it works for my industry" | Industry-specific case studies and templates | Reduces perceived risk |
-| "I can't afford to pay all at once" | 3-payment plan with same total | Removes financial barrier |
+| "I can't afford to pay all at once" | 3-payment plan (totals a little more than pay-in-full; see pricing-strategy.md) | Removes financial barrier |
 | "What if I get stuck?" | Weekly Q&A calls for 90 days | Reduces Effort & Sacrifice |
 | "I need results fast" | Quick-start guide with Day 1 action plan | Reduces Time Delay |
 
